@@ -1,0 +1,92 @@
+{
+  "reference_total": 54.527229030077166,
+  "unprotected_damage": 63.48297577825664,
+  "rows": [
+    {
+      "option": "Air-defence battery",
+      "upfront": 0.45,
+      "terms_per_year": 0.138,
+      "five_year_cash": 0.65,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Fighter squadron",
+      "upfront": 1.8,
+      "terms_per_year": 0.63,
+      "five_year_cash": 3.0,
+      "feasible_cash_now": false,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Tank company",
+      "upfront": 0.32,
+      "terms_per_year": 0.08600000000000001,
+      "five_year_cash": 0.4,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Interceptor drone",
+      "upfront": 0.02,
+      "terms_per_year": 0.0044,
+      "five_year_cash": 0.02,
+      "feasible_cash_now": true,
+      "fits_current_headroom": true
+    },
+    {
+      "option": "Radar network",
+      "upfront": 0.35,
+      "terms_per_year": 0.116,
+      "five_year_cash": 0.55,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Drone factory",
+      "upfront": 0.6,
+      "terms_per_year": 0.132,
+      "five_year_cash": 0.6,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Runway construction, ordinary terrain",
+      "upfront": 1.0,
+      "terms_per_year": 0.22000000000000003,
+      "five_year_cash": 1.0,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    },
+    {
+      "option": "Runway construction, mountain terrain",
+      "upfront": 1.4,
+      "terms_per_year": 0.308,
+      "five_year_cash": 1.4,
+      "feasible_cash_now": true,
+      "fits_current_headroom": false
+    }
+  ],
+  "thresholds": [
+    {
+      "spend": 3.0,
+      "residual_limit": 51.527229030077166,
+      "avoidance_required": 11.955746748179472,
+      "share_of_unprotected_loss": 0.18832996723311132
+    },
+    {
+      "spend": 5.0,
+      "residual_limit": 49.527229030077166,
+      "avoidance_required": 13.955746748179472,
+      "share_of_unprotected_loss": 0.21983447652054477
+    },
+    {
+      "spend": 7.5,
+      "residual_limit": 47.027229030077166,
+      "avoidance_required": 16.45574674817947,
+      "share_of_unprotected_loss": 0.25921511312983664
+    }
+  ],
+  "current_headroom": 0.048,
+  "annual_budget": 1.5
+}

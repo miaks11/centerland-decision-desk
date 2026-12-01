@@ -1,0 +1,18 @@
+{
+  "cells": 337,
+  "stock_bn": "169.100",
+  "conditional_loss_bn": "64.5175",
+  "net_avoided_if_war_bn": "16.48",
+  "annual_payment_bn": "1.45200",
+  "annual_headroom_bn": ".048",
+  "five_year_cost_bn": "54.52722903",
+  "five_year_expected_saving_bn": "8.95574675",
+  "checks": [
+    "regional identity and value",
+    "cell exposure recomputed from raw fields",
+    "22 distinct matches from published schedule",
+    "decimal treasury and losses",
+    "aggregate thresholds",
+    "hospital appropriation"
+  ]
+}

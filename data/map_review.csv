@@ -1,0 +1,338 @@
+cell,previous_land,reviewed_land,rural_patch_centres,contour_overlap,valuation_rationale,border_flag
+J1,Rural,Rural,13,0,original visible category,mapped
+K1,Rural,Rural,58,0,original visible category,mapped
+L1,Rural,Rural,0,0,original visible category,thin border / inferred
+M1,Rural,Rural,85,0,original visible category,mapped
+N1,Rural,Rural,559,0,original visible category,mapped
+O1,Rural,Rural,36,0,original visible category,mapped
+AA1,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+I2,River,River,0,0,original visible category,thin border / inferred
+J2,Forest,Forest,0,0,original visible category,mapped
+K2,Forest,Forest,0,0,original visible category,mapped
+L2,Forest,Forest,0,0,original visible category,mapped
+M2,Forest,Forest,0,0,original visible category,mapped
+N2,Forest,Forest,0,0,original visible category,mapped
+O2,Rural,Rural,724,0,original visible category,mapped
+P2,Rural,Rural,6,0,original visible category,mapped
+S2,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+T2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+U2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+V2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+W2,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+X2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+Y2,Forest,Forest,0,0,original visible category,mapped
+Z2,Forest,Forest,0,0,original visible category,mapped
+AA2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AB2,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AC2,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+H3,Rural,Rural,92,0,original visible category,mapped
+I3,River,River,0,0,original visible category,mapped
+J3,Mountain,Rural,536,1,rural fill plus contour; higher value,mapped
+K3,Mountain,Rural,286,1,rural fill plus contour; higher value,mapped
+L3,Mountain,Rural,560,1,rural fill plus contour; higher value,mapped
+M3,Forest,Forest,0,0,original visible category,mapped
+N3,Rural,Rural,854,0,original visible category,mapped
+O3,Rural,Rural,870,0,original visible category,mapped
+P3,Airport,Airport,0,0,original visible category,mapped
+Q3,Airport,Airport,0,0,original visible category,mapped
+R3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+S3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+T3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+U3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+V3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+W3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+X3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+Y3,Forest,Forest,0,0,original visible category,mapped
+Z3,Forest,Forest,0,0,original visible category,mapped
+AA3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AB3,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AC3,City,City,0,0,original visible category,mapped
+AD3,City,City,0,0,original visible category,mapped
+H4,Mountain,Rural,332,1,rural fill plus contour; higher value,mapped
+I4,Bridge,Bridge,0,0,original visible category,mapped
+J4,Forest,Forest,0,0,original visible category,mapped
+K4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+L4,Mountain,Rural,298,1,rural fill plus contour; higher value,mapped
+M4,Mountain,Rural,922,1,rural fill plus contour; higher value,mapped
+N4,Rural,Rural,846,0,original visible category,mapped
+O4,Rural,Rural,565,0,original visible category,mapped
+P4,Mountain,Rural,148,1,rural fill plus contour; higher value,mapped
+Q4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+R4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+S4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+T4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+U4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+V4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+W4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+X4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+Y4,Forest,Forest,0,0,original visible category,mapped
+Z4,Forest,Forest,0,0,original visible category,mapped
+AA4,Mountain,Mountain,2,1,contour; no qualifying grey patch,mapped
+AB4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AC4,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AD4,City,City,0,0,original visible category,mapped
+AE4,Forest,Forest,0,0,original visible category,mapped
+AF4,Rural,Rural,0,0,original visible category,mapped
+G5,Rural,Rural,0,0,original visible category,mapped
+H5,River,River,0,0,original visible category,mapped
+I5,River,River,0,0,original visible category,mapped
+J5,Mountain,Rural,244,1,rural fill plus contour; higher value,mapped
+K5,Mountain,Mountain,9,1,contour; no qualifying grey patch,mapped
+L5,Mountain,Rural,438,1,rural fill plus contour; higher value,mapped
+M5,City,City,0,0,original visible category,mapped
+N5,City,City,0,0,original visible category,mapped
+O5,Rural,Rural,869,0,original visible category,mapped
+P5,Forest,Forest,0,0,original visible category,mapped
+Q5,Forest,Forest,0,0,original visible category,mapped
+R5,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+S5,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+T5,Reservoir,Reservoir,0,0,original visible category,mapped
+U5,Reservoir,Reservoir,0,0,original visible category,mapped
+V5,Reservoir,Reservoir,0,0,original visible category,mapped
+W5,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+X5,Mountain,Rural,51,1,rural fill plus contour; higher value,mapped
+Y5,Industrial,Industrial,0,0,original visible category,mapped
+Z5,Industrial,Industrial,0,0,original visible category,mapped
+AA5,Forest,Forest,0,0,original visible category,mapped
+AB5,Forest,Forest,0,0,original visible category,mapped
+AC5,Forest,Forest,0,0,original visible category,mapped
+AD5,Forest,Forest,0,0,original visible category,mapped
+AE5,Forest,Forest,0,0,original visible category,mapped
+AF5,Rural,Rural,499,0,original visible category,mapped
+F6,Forest,Forest,0,0,original visible category,mapped
+G6,River,River,0,0,original visible category,mapped
+H6,River,River,0,0,original visible category,mapped
+I6,Rural,Rural,812,0,original visible category,mapped
+J6,City,City,0,0,original visible category,mapped
+K6,Mountain,Rural,753,1,rural fill plus contour; higher value,mapped
+L6,Mountain,Rural,585,1,rural fill plus contour; higher value,mapped
+M6,Mountain,Rural,620,1,rural fill plus contour; higher value,mapped
+N6,City,City,0,0,original visible category,mapped
+O6,Rural,Rural,731,0,original visible category,mapped
+P6,Mountain,Rural,299,1,rural fill plus contour; higher value,mapped
+Q6,Forest,Forest,0,0,original visible category,mapped
+R6,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+S6,Mountain,Rural,62,1,rural fill plus contour; higher value,mapped
+T6,Industrial,Industrial,0,0,original visible category,mapped
+U6,Industrial,Industrial,0,0,original visible category,mapped
+V6,Industrial,Industrial,0,0,original visible category,mapped
+W6,Mountain,Rural,417,1,rural fill plus contour; higher value,mapped
+X6,Mountain,Rural,600,1,rural fill plus contour; higher value,mapped
+Y6,Rural,Rural,691,0,original visible category,mapped
+Z6,Industrial,Industrial,0,0,original visible category,mapped
+AA6,Mountain,Rural,368,1,rural fill plus contour; higher value,mapped
+AB6,Forest,Forest,0,0,original visible category,mapped
+AC6,Mountain,Rural,243,1,rural fill plus contour; higher value,mapped
+AD6,Forest,Forest,0,0,original visible category,mapped
+AE6,Forest,Forest,0,0,original visible category,mapped
+AF6,Rural,Rural,28,0,original visible category,mapped
+B7,Rural,Rural,0,0,original visible category,mapped
+C7,Rural,Rural,0,0,original visible category,mapped
+D7,Forest,Forest,0,0,original visible category,thin border / inferred
+E7,Rural,Rural,199,0,original visible category,mapped
+F7,Mountain,Rural,658,1,rural fill plus contour; higher value,mapped
+G7,River,River,0,0,original visible category,mapped
+H7,Rural,Rural,861,0,original visible category,mapped
+I7,Rural,Rural,871,0,original visible category,mapped
+J7,Mountain,Rural,456,1,rural fill plus contour; higher value,mapped
+K7,Forest,Forest,0,0,original visible category,mapped
+L7,Forest,Forest,0,0,original visible category,mapped
+M7,Mountain,Rural,242,1,rural fill plus contour; higher value,mapped
+N7,Mountain,Rural,870,1,rural fill plus contour; higher value,mapped
+O7,Rural,Rural,900,0,original visible category,mapped
+P7,City,City,0,0,original visible category,mapped
+Q7,City,City,0,0,original visible category,mapped
+R7,Mountain,Rural,559,1,rural fill plus contour; higher value,mapped
+S7,Mountain,Rural,660,1,rural fill plus contour; higher value,mapped
+T7,Rural,Rural,899,0,original visible category,mapped
+U7,River,River,0,0,original visible category,mapped
+V7,Rural,Rural,870,0,original visible category,mapped
+W7,Rural,Rural,894,0,original visible category,mapped
+X7,Rural,Rural,897,0,original visible category,mapped
+Y7,Rural,Rural,896,0,original visible category,mapped
+Z7,Mountain,Rural,604,1,rural fill plus contour; higher value,mapped
+AA7,Mountain,Mountain,1,1,contour; no qualifying grey patch,mapped
+AB7,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AC7,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AD7,Forest,Forest,0,0,original visible category,mapped
+AE7,Forest,Forest,0,0,original visible category,mapped
+A8,Rural,Rural,0,0,original visible category,mapped
+B8,Forest,Forest,0,0,original visible category,mapped
+C8,Rural,Rural,812,0,original visible category,mapped
+D8,Rural,Rural,812,0,original visible category,mapped
+E8,Rural,Rural,839,0,original visible category,mapped
+F8,Rural,Rural,729,0,original visible category,mapped
+G8,Bridge,Bridge,0,0,original visible category,mapped
+H8,Rural,Rural,739,0,original visible category,mapped
+I8,Rural,Rural,812,0,original visible category,mapped
+J8,Mountain,Rural,835,1,rural fill plus contour; higher value,mapped
+K8,Mountain,Rural,343,1,rural fill plus contour; higher value,mapped
+L8,Forest,Forest,0,0,original visible category,mapped
+M8,Mountain,Rural,370,1,rural fill plus contour; higher value,mapped
+N8,Mountain,Rural,840,1,rural fill plus contour; higher value,mapped
+O8,City,City,0,0,original visible category,mapped
+P8,City,City,0,0,original visible category,mapped
+Q8,City,City,0,0,original visible category,mapped
+R8,City,City,0,0,original visible category,mapped
+S8,Rural,Rural,812,0,original visible category,mapped
+T8,Rural,Rural,742,0,original visible category,mapped
+U8,Bridge,Bridge,0,0,original visible category,mapped
+V8,Bridge,Bridge,0,0,original visible category,mapped
+W8,Rural,Rural,730,0,original visible category,mapped
+X8,City,City,0,0,original visible category,mapped
+Y8,City,City,0,0,original visible category,mapped
+Z8,Mountain,Rural,497,1,rural fill plus contour; higher value,mapped
+AA8,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AB8,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AC8,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AD8,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AE8,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+A9,Rural,Rural,216,0,original visible category,mapped
+B9,Rural,Rural,868,0,original visible category,mapped
+C9,Rural,Rural,840,0,original visible category,mapped
+D9,Industrial,Industrial,0,0,original visible category,mapped
+E9,Industrial,Industrial,0,0,original visible category,mapped
+F9,Rural,Rural,555,0,original visible category,mapped
+G9,River,River,0,0,original visible category,mapped
+H9,River,River,0,0,original visible category,mapped
+I9,Rural,Rural,812,0,original visible category,mapped
+J9,Industrial,Industrial,0,0,original visible category,mapped
+K9,Industrial,Industrial,0,0,original visible category,mapped
+L9,Mountain,Rural,639,1,rural fill plus contour; higher value,mapped
+M9,Mountain,Rural,764,1,rural fill plus contour; higher value,mapped
+N9,Rural,Rural,870,0,original visible category,mapped
+O9,City,City,0,0,original visible category,mapped
+P9,City,City,0,0,original visible category,mapped
+Q9,Rural,Rural,836,0,original visible category,mapped
+R9,Rural,Rural,958,0,original visible category,mapped
+S9,Rural,Rural,840,0,original visible category,mapped
+T9,Rural,Rural,867,0,original visible category,mapped
+U9,Rural,Rural,253,0,original visible category,mapped
+V9,River,River,0,0,original visible category,mapped
+W9,City,City,0,0,original visible category,mapped
+X9,City,City,0,0,original visible category,mapped
+Y9,City,City,0,0,original visible category,mapped
+Z9,City,City,0,0,original visible category,mapped
+AA9,Mountain,Rural,50,1,rural fill plus contour; higher value,mapped
+AB9,Forest,Forest,0,0,original visible category,mapped
+AC9,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AD9,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+A10,Forest,Forest,0,0,original visible category,mapped
+B10,Forest,Forest,0,0,original visible category,mapped
+C10,Forest,Forest,0,0,original visible category,mapped
+D10,Rural,Rural,551,0,original visible category,mapped
+E10,Rural,Rural,540,0,original visible category,mapped
+F10,Rural,Rural,839,0,original visible category,mapped
+G10,Rural,Rural,840,0,original visible category,mapped
+H10,River,River,0,0,original visible category,mapped
+I10,River,River,0,0,original visible category,mapped
+J10,Rural,Rural,570,0,original visible category,mapped
+K10,Rural,Rural,570,0,original visible category,mapped
+L10,Rural,Rural,840,0,original visible category,mapped
+M10,Rural,Rural,895,0,original visible category,mapped
+N10,Rural,Rural,812,0,original visible category,mapped
+O10,Rural,Rural,870,0,original visible category,mapped
+P10,Rural,Rural,870,0,original visible category,mapped
+Q10,Rural,Rural,812,0,original visible category,mapped
+R10,Forest,Forest,0,0,original visible category,mapped
+S10,Forest,Forest,0,0,original visible category,mapped
+T10,Rural,Rural,649,0,original visible category,mapped
+U10,Forest,Forest,0,0,original visible category,thin border / inferred
+X10,City,City,0,0,original visible category,thin border / inferred
+Y10,City,City,0,0,original visible category,mapped
+Z10,Rural,Rural,665,0,original visible category,mapped
+AA10,Mountain,Rural,368,1,rural fill plus contour; higher value,mapped
+AB10,Forest,Forest,0,0,original visible category,mapped
+AC10,Forest,Forest,0,0,original visible category,mapped
+AD10,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+A11,Rural,Rural,674,0,original visible category,mapped
+B11,Rural,Rural,869,0,original visible category,mapped
+C11,Airport,Airport,0,0,original visible category,mapped
+D11,Airport,Airport,0,0,original visible category,mapped
+E11,Airport,Airport,0,0,original visible category,mapped
+F11,Rural,Rural,868,0,original visible category,mapped
+G11,Rural,Rural,868,0,original visible category,mapped
+H11,Rural,Rural,865,0,original visible category,mapped
+I11,River,River,0,0,original visible category,mapped
+J11,Rural,Rural,870,0,original visible category,mapped
+K11,Industrial,Industrial,0,0,original visible category,mapped
+L11,Rural,Rural,870,0,original visible category,mapped
+M11,Rural,Rural,924,0,original visible category,mapped
+N11,Rural,Rural,870,0,original visible category,mapped
+O11,Industrial,Industrial,0,0,original visible category,mapped
+P11,Industrial,Industrial,0,0,original visible category,mapped
+Q11,Rural,Rural,841,0,original visible category,mapped
+R11,Forest,Forest,0,0,original visible category,mapped
+S11,Forest,Forest,0,0,original visible category,mapped
+T11,Forest,Forest,0,0,original visible category,mapped
+Z11,Rural,Rural,0,0,original visible category,thin border / inferred
+AA11,Forest,Forest,0,0,original visible category,mapped
+AB11,Forest,Forest,0,0,original visible category,mapped
+AC11,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+AD11,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+A12,Rural,Rural,457,0,original visible category,mapped
+B12,Rural,Rural,839,0,original visible category,mapped
+C12,Rural,Rural,597,0,original visible category,mapped
+D12,Capital,Capital,0,0,original visible category,mapped
+E12,Capital,Capital,0,0,original visible category,mapped
+F12,Rural,Rural,839,0,original visible category,mapped
+G12,Rural,Rural,839,0,original visible category,mapped
+H12,River,River,0,0,original visible category,mapped
+I12,River,River,0,0,original visible category,mapped
+J12,Rural,Rural,840,0,original visible category,mapped
+K12,Industrial,Industrial,0,0,original visible category,mapped
+L12,Industrial,Industrial,0,0,original visible category,mapped
+M12,Rural,Rural,868,0,original visible category,mapped
+N12,Rural,Rural,812,0,original visible category,mapped
+O12,Rural,Rural,822,0,original visible category,mapped
+P12,Industrial,Industrial,0,0,original visible category,mapped
+Q12,Industrial,Industrial,0,0,original visible category,mapped
+R12,Rural,Rural,383,0,original visible category,mapped
+S12,Rural,Rural,8,0,original visible category,mapped
+AB12,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+AC12,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+A13,Rural,Rural,244,0,original visible category,mapped
+B13,Rural,Rural,869,0,original visible category,mapped
+C13,Capital,Capital,0,0,original visible category,mapped
+D13,Capital,Capital,0,0,original visible category,mapped
+E13,Capital,Capital,0,0,original visible category,mapped
+F13,Capital,Capital,0,0,original visible category,mapped
+G13,Bridge,Bridge,0,0,original visible category,mapped
+H13,Bridge,Bridge,0,0,original visible category,mapped
+I13,Rural,Rural,751,0,original visible category,mapped
+J13,Rural,Rural,656,0,original visible category,mapped
+K13,Rural,Rural,544,0,original visible category,mapped
+L13,Rural,Rural,648,0,original visible category,mapped
+M13,Rural,Rural,832,0,original visible category,mapped
+N13,Rural,Rural,374,0,original visible category,mapped
+O13,Rural,Rural,5,0,original visible category,mapped
+Q13,Rural,Rural,0,0,original visible category,thin border / inferred
+A14,Rural,Rural,0,0,original visible category,thin border / inferred
+B14,Mountain,Rural,152,1,rural fill plus contour; higher value,mapped
+C14,Capital,Capital,0,0,original visible category,mapped
+D14,Capital,Capital,0,0,original visible category,mapped
+E14,Capital,Capital,0,0,original visible category,mapped
+F14,Mountain,Rural,129,1,rural fill plus contour; higher value,mapped
+G14,River,River,0,0,original visible category,mapped
+H14,Rural,Rural,416,0,original visible category,mapped
+I14,Rural,Rural,792,0,original visible category,mapped
+J14,Forest,Forest,0,0,original visible category,mapped
+K14,Forest,Forest,0,0,original visible category,mapped
+L14,Rural,Rural,0,0,original visible category,mapped
+M14,Rural,Rural,0,0,original visible category,thin border / inferred
+C15,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+D15,Capital,Capital,0,0,original visible category,mapped
+E15,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+F15,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+G15,River,River,0,0,original visible category,mapped
+H15,River,River,0,0,original visible category,mapped
+I15,Rural,Rural,812,0,original visible category,mapped
+J15,Rural,Rural,831,0,original visible category,mapped
+K15,Forest,Forest,0,0,original visible category,mapped
+D16,Mountain,Mountain,0,1,contour; no qualifying grey patch,thin border / inferred
+E16,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+F16,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+G16,Mountain,Mountain,0,1,contour; no qualifying grey patch,mapped
+H16,River,River,0,0,original visible category,mapped
+I16,River,River,0,0,original visible category,mapped
+J16,Rural,Rural,0,0,original visible category,mapped

@@ -1,0 +1,338 @@
+cell,column,row,land,site,value_m,zone,damage_probability_if_war,conditional_loss_m,map_review
+J1,J,1,Rural,,200,Very low,0.1,20.0,mapped
+K1,K,1,Rural,,200,Very low,0.1,20.0,mapped
+L1,L,1,Rural,,200,Very low,0.1,20.0,thin border / inferred
+M1,M,1,Rural,,200,Low,0.15,30.0,mapped
+N1,N,1,Rural,,200,Low,0.15,30.0,mapped
+O1,O,1,Rural,,200,Low,0.15,30.0,mapped
+AA1,AA,1,Mountain,,50,Very high,0.8,40.0,thin border / inferred
+I2,I,2,River,,0,Water overlay,,0,thin border / inferred
+J2,J,2,Forest,,100,Very low,0.1,10.0,mapped
+K2,K,2,Forest,,100,Very low,0.1,10.0,mapped
+L2,L,2,Forest,,100,Very low,0.1,10.0,mapped
+M2,M,2,Forest,,100,Low,0.15,15.0,mapped
+N2,N,2,Forest,,100,Low,0.15,15.0,mapped
+O2,O,2,Rural,,200,Low,0.15,30.0,mapped
+P2,P,2,Rural,,200,Low,0.15,30.0,mapped
+S2,S,2,Mountain,,50,Medium,0.25,12.5,thin border / inferred
+T2,T,2,Mountain,,50,Medium,0.25,12.5,mapped
+U2,U,2,Mountain,,50,Medium,0.25,12.5,mapped
+V2,V,2,Mountain,,50,Medium,0.25,12.5,mapped
+W2,W,2,Mountain,,50,Medium,0.25,12.5,thin border / inferred
+X2,X,2,Mountain,,50,Medium,0.25,12.5,mapped
+Y2,Y,2,Forest,,100,Very high,0.8,80.0,mapped
+Z2,Z,2,Forest,,100,Very high,0.8,80.0,mapped
+AA2,AA,2,Mountain,,50,Very high,0.8,40.0,mapped
+AB2,AB,2,Mountain,,50,Very high,0.8,40.0,mapped
+AC2,AC,2,Mountain,,50,Very high,0.8,40.0,thin border / inferred
+H3,H,3,Rural,,200,Very low,0.1,20.0,mapped
+I3,I,3,River,,0,Water overlay,,0,mapped
+J3,J,3,Mountain,,50,Very low,0.1,5.0,mapped
+K3,K,3,Mountain,,50,Very low,0.1,5.0,mapped
+L3,L,3,Mountain,,50,Very low,0.1,5.0,mapped
+M3,M,3,Forest,,100,Low,0.15,15.0,mapped
+N3,N,3,Rural,,200,Low,0.15,30.0,mapped
+O3,O,3,Rural,,200,Low,0.15,30.0,mapped
+P3,P,3,Airport,northern airstrip,1200,Low,0.15,180.0,mapped
+Q3,Q,3,Airport,northern airstrip,1200,Low,0.15,180.0,mapped
+R3,R,3,Mountain,,50,Low,0.15,7.5,mapped
+S3,S,3,Mountain,,50,Medium,0.25,12.5,mapped
+T3,T,3,Mountain,,50,Medium,0.25,12.5,mapped
+U3,U,3,Mountain,,50,Medium,0.25,12.5,mapped
+V3,V,3,Mountain,,50,Medium,0.25,12.5,mapped
+W3,W,3,Mountain,,50,Medium,0.25,12.5,mapped
+X3,X,3,Mountain,,50,Medium,0.25,12.5,mapped
+Y3,Y,3,Forest,,100,Very high,0.8,80.0,mapped
+Z3,Z,3,Forest,,100,Very high,0.8,80.0,mapped
+AA3,AA,3,Mountain,,50,Very high,0.8,40.0,mapped
+AB3,AB,3,Mountain,,50,Very high,0.8,40.0,mapped
+AC3,AC,3,City,border town,1600,Very high,0.8,1280.0,mapped
+AD3,AD,3,City,border town,1600,Very high,0.8,1280.0,mapped
+H4,H,4,Mountain,,50,Very low,0.1,5.0,mapped
+I4,I,4,Bridge,north bridge,2000,High,0.4,800.0,mapped
+J4,J,4,Forest,,100,Very low,0.1,10.0,mapped
+K4,K,4,Mountain,,50,Very low,0.1,5.0,mapped
+L4,L,4,Mountain,,50,Very low,0.1,5.0,mapped
+M4,M,4,Mountain,,50,Low,0.15,7.5,mapped
+N4,N,4,Rural,,200,Low,0.15,30.0,mapped
+O4,O,4,Rural,,200,Low,0.15,30.0,mapped
+P4,P,4,Mountain,,50,Low,0.15,7.5,mapped
+Q4,Q,4,Mountain,,50,Low,0.15,7.5,mapped
+R4,R,4,Mountain,,50,Low,0.15,7.5,mapped
+S4,S,4,Mountain,,50,Medium,0.25,12.5,mapped
+T4,T,4,Mountain,,50,Medium,0.25,12.5,mapped
+U4,U,4,Mountain,,50,Medium,0.25,12.5,mapped
+V4,V,4,Mountain,,50,Medium,0.25,12.5,mapped
+W4,W,4,Mountain,,50,Medium,0.25,12.5,mapped
+X4,X,4,Mountain,,50,Medium,0.25,12.5,mapped
+Y4,Y,4,Forest,,100,Very high,0.8,80.0,mapped
+Z4,Z,4,Forest,,100,Very high,0.8,80.0,mapped
+AA4,AA,4,Mountain,,50,Very high,0.8,40.0,mapped
+AB4,AB,4,Mountain,,50,Very high,0.8,40.0,mapped
+AC4,AC,4,Mountain,,50,Very high,0.8,40.0,mapped
+AD4,AD,4,City,border town,1600,Very high,0.8,1280.0,mapped
+AE4,AE,4,Forest,,100,Very high,0.8,80.0,mapped
+AF4,AF,4,Rural,,200,Very high,0.8,160.0,mapped
+G5,G,5,Rural,,200,Very low,0.1,20.0,mapped
+H5,H,5,River,,0,Water overlay,,0,mapped
+I5,I,5,River,,0,Water overlay,,0,mapped
+J5,J,5,Mountain,,50,Very low,0.1,5.0,mapped
+K5,K,5,Mountain,,50,Very low,0.1,5.0,mapped
+L5,L,5,Mountain,,50,Very low,0.1,5.0,mapped
+M5,M,5,City,university,1600,Low,0.15,240.0,mapped
+N5,N,5,City,university,1600,Low,0.15,240.0,mapped
+O5,O,5,Rural,,200,Low,0.15,30.0,mapped
+P5,P,5,Forest,,100,Low,0.15,15.0,mapped
+Q5,Q,5,Forest,,100,Low,0.15,15.0,mapped
+R5,R,5,Mountain,,50,Low,0.15,7.5,mapped
+S5,S,5,Mountain,,50,Medium,0.25,12.5,mapped
+T5,T,5,Reservoir,reservoir,1600,Medium,0.25,400.0,mapped
+U5,U,5,Reservoir,reservoir,1600,Medium,0.25,400.0,mapped
+V5,V,5,Reservoir,reservoir,1600,Medium,0.25,400.0,mapped
+W5,W,5,Mountain,,50,Medium,0.25,12.5,mapped
+X5,X,5,Mountain,,50,Medium,0.25,12.5,mapped
+Y5,Y,5,Industrial,steel works,2400,Very high,0.8,1920.0,mapped
+Z5,Z,5,Industrial,steel works,2400,Very high,0.8,1920.0,mapped
+AA5,AA,5,Forest,,100,Very high,0.8,80.0,mapped
+AB5,AB,5,Forest,,100,Very high,0.8,80.0,mapped
+AC5,AC,5,Forest,,100,Very high,0.8,80.0,mapped
+AD5,AD,5,Forest,,100,Very high,0.8,80.0,mapped
+AE5,AE,5,Forest,,100,Very high,0.8,80.0,mapped
+AF5,AF,5,Rural,,200,Very high,0.8,160.0,mapped
+F6,F,6,Forest,,100,High,0.4,40.0,mapped
+G6,G,6,River,,0,Water overlay,,0,mapped
+H6,H,6,River,,0,Water overlay,,0,mapped
+I6,I,6,Rural,,200,Very low,0.1,20.0,mapped
+J6,J,6,City,castle,1600,Very low,0.1,160.0,mapped
+K6,K,6,Mountain,,50,Very low,0.1,5.0,mapped
+L6,L,6,Mountain,,50,Very low,0.1,5.0,mapped
+M6,M,6,Mountain,,50,Low,0.15,7.5,mapped
+N6,N,6,City,university,1600,Low,0.15,240.0,mapped
+O6,O,6,Rural,,200,Low,0.15,30.0,mapped
+P6,P,6,Mountain,,50,Low,0.15,7.5,mapped
+Q6,Q,6,Forest,,100,Low,0.15,15.0,mapped
+R6,R,6,Mountain,,50,Low,0.15,7.5,mapped
+S6,S,6,Mountain,,50,Medium,0.25,12.5,mapped
+T6,T,6,Industrial,dam,2400,Medium,0.25,600.0,mapped
+U6,U,6,Industrial,dam,2400,Medium,0.25,600.0,mapped
+V6,V,6,Industrial,dam,2400,Medium,0.25,600.0,mapped
+W6,W,6,Mountain,,50,Medium,0.25,12.5,mapped
+X6,X,6,Mountain,,50,Medium,0.25,12.5,mapped
+Y6,Y,6,Rural,,200,Very high,0.8,160.0,mapped
+Z6,Z,6,Industrial,steel works,2400,Very high,0.8,1920.0,mapped
+AA6,AA,6,Mountain,,50,Very high,0.8,40.0,mapped
+AB6,AB,6,Forest,,100,Very high,0.8,80.0,mapped
+AC6,AC,6,Mountain,,50,Very high,0.8,40.0,mapped
+AD6,AD,6,Forest,,100,Very high,0.8,80.0,mapped
+AE6,AE,6,Forest,,100,Very high,0.8,80.0,mapped
+AF6,AF,6,Rural,,200,Very high,0.8,160.0,mapped
+B7,B,7,Rural,,200,High,0.4,80.0,mapped
+C7,C,7,Rural,,200,High,0.4,80.0,mapped
+D7,D,7,Forest,,100,High,0.4,40.0,thin border / inferred
+E7,E,7,Rural,,200,High,0.4,80.0,mapped
+F7,F,7,Mountain,,50,High,0.4,20.0,mapped
+G7,G,7,River,,0,Water overlay,,0,mapped
+H7,H,7,Rural,,200,Very low,0.1,20.0,mapped
+I7,I,7,Rural,,200,Very low,0.1,20.0,mapped
+J7,J,7,Mountain,,50,Very low,0.1,5.0,mapped
+K7,K,7,Forest,,100,Very low,0.1,10.0,mapped
+L7,L,7,Forest,,100,Very low,0.1,10.0,mapped
+M7,M,7,Mountain,,50,Low,0.15,7.5,mapped
+N7,N,7,Mountain,,50,Low,0.15,7.5,mapped
+O7,O,7,Rural,,200,Low,0.15,30.0,mapped
+P7,P,7,City,midtown,1600,Low,0.15,240.0,mapped
+Q7,Q,7,City,midtown,1600,Low,0.15,240.0,mapped
+R7,R,7,Mountain,,50,Low,0.15,7.5,mapped
+S7,S,7,Mountain,,50,Medium,0.25,12.5,mapped
+T7,T,7,Rural,,200,Medium,0.25,50.0,mapped
+U7,U,7,River,,0,Water overlay,,0,mapped
+V7,V,7,Rural,,200,Medium,0.25,50.0,mapped
+W7,W,7,Rural,,200,Medium,0.25,50.0,mapped
+X7,X,7,Rural,,200,Medium,0.25,50.0,mapped
+Y7,Y,7,Rural,,200,Very high,0.8,160.0,mapped
+Z7,Z,7,Mountain,,50,Very high,0.8,40.0,mapped
+AA7,AA,7,Mountain,,50,Very high,0.8,40.0,mapped
+AB7,AB,7,Mountain,,50,Very high,0.8,40.0,mapped
+AC7,AC,7,Mountain,,50,Very high,0.8,40.0,mapped
+AD7,AD,7,Forest,,100,Very high,0.8,80.0,mapped
+AE7,AE,7,Forest,,100,Very high,0.8,80.0,mapped
+A8,A,8,Rural,,200,High,0.4,80.0,mapped
+B8,B,8,Forest,,100,High,0.4,40.0,mapped
+C8,C,8,Rural,,200,High,0.4,80.0,mapped
+D8,D,8,Rural,,200,High,0.4,80.0,mapped
+E8,E,8,Rural,,200,High,0.4,80.0,mapped
+F8,F,8,Rural,,200,High,0.4,80.0,mapped
+G8,G,8,Bridge,central bridge,2000,High,0.4,800.0,mapped
+H8,H,8,Rural,,200,Very low,0.1,20.0,mapped
+I8,I,8,Rural,,200,Very low,0.1,20.0,mapped
+J8,J,8,Mountain,,50,Very low,0.1,5.0,mapped
+K8,K,8,Mountain,,50,Very low,0.1,5.0,mapped
+L8,L,8,Forest,,100,Very low,0.1,10.0,mapped
+M8,M,8,Mountain,,50,Low,0.15,7.5,mapped
+N8,N,8,Mountain,,50,Low,0.15,7.5,mapped
+O8,O,8,City,midtown,1600,Low,0.15,240.0,mapped
+P8,P,8,City,midtown,1600,Low,0.15,240.0,mapped
+Q8,Q,8,City,midtown,1600,Low,0.15,240.0,mapped
+R8,R,8,City,midtown,1600,Low,0.15,240.0,mapped
+S8,S,8,Rural,,200,Low,0.15,30.0,mapped
+T8,T,8,Rural,,200,Low,0.15,30.0,mapped
+U8,U,8,Bridge,east bridge,2000,High,0.4,800.0,mapped
+V8,V,8,Bridge,east bridge,2000,High,0.4,800.0,mapped
+W8,W,8,Rural,,200,High,0.4,80.0,mapped
+X8,X,8,City,east city,1600,High,0.4,640.0,mapped
+Y8,Y,8,City,east city,1600,High,0.4,640.0,mapped
+Z8,Z,8,Mountain,,50,High,0.4,20.0,mapped
+AA8,AA,8,Mountain,,50,High,0.4,20.0,mapped
+AB8,AB,8,Mountain,,50,Medium,0.25,12.5,mapped
+AC8,AC,8,Mountain,,50,Medium,0.25,12.5,mapped
+AD8,AD,8,Mountain,,50,Medium,0.25,12.5,mapped
+AE8,AE,8,Mountain,,50,Medium,0.25,12.5,mapped
+A9,A,9,Rural,,200,High,0.4,80.0,mapped
+B9,B,9,Rural,,200,High,0.4,80.0,mapped
+C9,C,9,Rural,,200,High,0.4,80.0,mapped
+D9,D,9,Industrial,oil refinery,2400,High,0.4,960.0,mapped
+E9,E,9,Industrial,oil refinery,2400,High,0.4,960.0,mapped
+F9,F,9,Rural,,200,High,0.4,80.0,mapped
+G9,G,9,River,,0,Water overlay,,0,mapped
+H9,H,9,River,,0,Water overlay,,0,mapped
+I9,I,9,Rural,,200,Very low,0.1,20.0,mapped
+J9,J,9,Industrial,data centre,2400,Very high,0.8,1920.0,mapped
+K9,K,9,Industrial,data centre,2400,Very high,0.8,1920.0,mapped
+L9,L,9,Mountain,,50,Very low,0.1,5.0,mapped
+M9,M,9,Mountain,,50,Low,0.15,7.5,mapped
+N9,N,9,Rural,,200,Low,0.15,30.0,mapped
+O9,O,9,City,midtown,1600,Low,0.15,240.0,mapped
+P9,P,9,City,midtown,1600,Low,0.15,240.0,mapped
+Q9,Q,9,Rural,,200,Low,0.15,30.0,mapped
+R9,R,9,Rural,,200,Low,0.15,30.0,mapped
+S9,S,9,Rural,,200,Low,0.15,30.0,mapped
+T9,T,9,Rural,,200,Low,0.15,30.0,mapped
+U9,U,9,Rural,,200,Low,0.15,30.0,mapped
+V9,V,9,River,,0,Water overlay,,0,mapped
+W9,W,9,City,east city,1600,High,0.4,640.0,mapped
+X9,X,9,City,east city,1600,High,0.4,640.0,mapped
+Y9,Y,9,City,east city,1600,High,0.4,640.0,mapped
+Z9,Z,9,City,east city,1600,High,0.4,640.0,mapped
+AA9,AA,9,Mountain,,50,High,0.4,20.0,mapped
+AB9,AB,9,Forest,,100,Medium,0.25,25.0,mapped
+AC9,AC,9,Mountain,,50,Medium,0.25,12.5,mapped
+AD9,AD,9,Mountain,,50,Medium,0.25,12.5,mapped
+A10,A,10,Forest,,100,High,0.4,40.0,mapped
+B10,B,10,Forest,,100,High,0.4,40.0,mapped
+C10,C,10,Forest,,100,High,0.4,40.0,mapped
+D10,D,10,Rural,,200,High,0.4,80.0,mapped
+E10,E,10,Rural,,200,High,0.4,80.0,mapped
+F10,F,10,Rural,,200,High,0.4,80.0,mapped
+G10,G,10,Rural,,200,Low,0.15,30.0,mapped
+H10,H,10,River,,0,Water overlay,,0,mapped
+I10,I,10,River,,0,Water overlay,,0,mapped
+J10,J,10,Rural,,200,Low,0.15,30.0,mapped
+K10,K,10,Rural,,200,Medium,0.25,50.0,mapped
+L10,L,10,Rural,,200,Medium,0.25,50.0,mapped
+M10,M,10,Rural,,200,Medium,0.25,50.0,mapped
+N10,N,10,Rural,,200,Medium,0.25,50.0,mapped
+O10,O,10,Rural,,200,Medium,0.25,50.0,mapped
+P10,P,10,Rural,,200,Medium,0.25,50.0,mapped
+Q10,Q,10,Rural,,200,Medium,0.25,50.0,mapped
+R10,R,10,Forest,,100,Medium,0.25,25.0,mapped
+S10,S,10,Forest,,100,Medium,0.25,25.0,mapped
+T10,T,10,Rural,,200,Medium,0.25,50.0,mapped
+U10,U,10,Forest,,100,Medium,0.25,25.0,thin border / inferred
+X10,X,10,City,east city,1600,High,0.4,640.0,thin border / inferred
+Y10,Y,10,City,east city,1600,High,0.4,640.0,mapped
+Z10,Z,10,Rural,,200,High,0.4,80.0,mapped
+AA10,AA,10,Mountain,,50,High,0.4,20.0,mapped
+AB10,AB,10,Forest,,100,Medium,0.25,25.0,mapped
+AC10,AC,10,Forest,,100,Medium,0.25,25.0,mapped
+AD10,AD,10,Mountain,,50,Medium,0.25,12.5,mapped
+A11,A,11,Rural,,200,High,0.4,80.0,mapped
+B11,B,11,Rural,,200,High,0.4,80.0,mapped
+C11,C,11,Airport,capital airport,1200,High,0.4,480.0,mapped
+D11,D,11,Airport,capital airport,1200,High,0.4,480.0,mapped
+E11,E,11,Airport,capital airport,1200,High,0.4,480.0,mapped
+F11,F,11,Rural,,200,High,0.4,80.0,mapped
+G11,G,11,Rural,,200,Low,0.15,30.0,mapped
+H11,H,11,Rural,,200,Low,0.15,30.0,mapped
+I11,I,11,River,,0,Water overlay,,0,mapped
+J11,J,11,Rural,,200,Low,0.15,30.0,mapped
+K11,K,11,Industrial,power station,2400,Very high,0.8,1920.0,mapped
+L11,L,11,Rural,,200,Medium,0.25,50.0,mapped
+M11,M,11,Rural,,200,Medium,0.25,50.0,mapped
+N11,N,11,Rural,,200,Medium,0.25,50.0,mapped
+O11,O,11,Industrial,mine,2400,Medium,0.25,600.0,mapped
+P11,P,11,Industrial,mine,2400,Medium,0.25,600.0,mapped
+Q11,Q,11,Rural,,200,Medium,0.25,50.0,mapped
+R11,R,11,Forest,,100,Medium,0.25,25.0,mapped
+S11,S,11,Forest,,100,Medium,0.25,25.0,mapped
+T11,T,11,Forest,,100,Medium,0.25,25.0,mapped
+Z11,Z,11,Rural,,200,High,0.4,80.0,thin border / inferred
+AA11,AA,11,Forest,,100,High,0.4,40.0,mapped
+AB11,AB,11,Forest,,100,Medium,0.25,25.0,mapped
+AC11,AC,11,Mountain,,50,Medium,0.25,12.5,mapped
+AD11,AD,11,Mountain,,50,Medium,0.25,12.5,thin border / inferred
+A12,A,12,Rural,,200,High,0.4,80.0,mapped
+B12,B,12,Rural,,200,High,0.4,80.0,mapped
+C12,C,12,Rural,,200,High,0.4,80.0,mapped
+D12,D,12,Capital,capital,3200,High,0.4,1280.0,mapped
+E12,E,12,Capital,capital,3200,High,0.4,1280.0,mapped
+F12,F,12,Rural,,200,High,0.4,80.0,mapped
+G12,G,12,Rural,,200,Low,0.15,30.0,mapped
+H12,H,12,River,,0,Water overlay,,0,mapped
+I12,I,12,River,,0,Water overlay,,0,mapped
+J12,J,12,Rural,,200,Low,0.15,30.0,mapped
+K12,K,12,Industrial,power station,2400,Very high,0.8,1920.0,mapped
+L12,L,12,Industrial,power station,2400,Very high,0.8,1920.0,mapped
+M12,M,12,Rural,,200,Medium,0.25,50.0,mapped
+N12,N,12,Rural,,200,Medium,0.25,50.0,mapped
+O12,O,12,Rural,,200,Medium,0.25,50.0,mapped
+P12,P,12,Industrial,mine,2400,Medium,0.25,600.0,mapped
+Q12,Q,12,Industrial,mine,2400,Medium,0.25,600.0,mapped
+R12,R,12,Rural,,200,Medium,0.25,50.0,mapped
+S12,S,12,Rural,,200,Medium,0.25,50.0,mapped
+AB12,AB,12,Mountain,,50,Medium,0.25,12.5,thin border / inferred
+AC12,AC,12,Mountain,,50,Medium,0.25,12.5,thin border / inferred
+A13,A,13,Rural,,200,High,0.4,80.0,mapped
+B13,B,13,Rural,,200,High,0.4,80.0,mapped
+C13,C,13,Capital,capital,3200,High,0.4,1280.0,mapped
+D13,D,13,Capital,capital,3200,High,0.4,1280.0,mapped
+E13,E,13,Capital,capital,3200,High,0.4,1280.0,mapped
+F13,F,13,Capital,capital,3200,High,0.4,1280.0,mapped
+G13,G,13,Bridge,capital bridge,2000,High,0.4,800.0,mapped
+H13,H,13,Bridge,capital bridge,2000,High,0.4,800.0,mapped
+I13,I,13,Rural,,200,Low,0.15,30.0,mapped
+J13,J,13,Rural,,200,Low,0.15,30.0,mapped
+K13,K,13,Rural,,200,Medium,0.25,50.0,mapped
+L13,L,13,Rural,,200,Medium,0.25,50.0,mapped
+M13,M,13,Rural,,200,Medium,0.25,50.0,mapped
+N13,N,13,Rural,,200,Medium,0.25,50.0,mapped
+O13,O,13,Rural,,200,Medium,0.25,50.0,mapped
+Q13,Q,13,Rural,,200,Medium,0.25,50.0,thin border / inferred
+A14,A,14,Rural,,200,High,0.4,80.0,thin border / inferred
+B14,B,14,Mountain,,50,High,0.4,20.0,mapped
+C14,C,14,Capital,capital,3200,High,0.4,1280.0,mapped
+D14,D,14,Capital,capital,3200,High,0.4,1280.0,mapped
+E14,E,14,Capital,capital,3200,High,0.4,1280.0,mapped
+F14,F,14,Mountain,,50,High,0.4,20.0,mapped
+G14,G,14,River,,0,Water overlay,,0,mapped
+H14,H,14,Rural,,200,Low,0.15,30.0,mapped
+I14,I,14,Rural,,200,Low,0.15,30.0,mapped
+J14,J,14,Forest,,100,Low,0.15,15.0,mapped
+K14,K,14,Forest,,100,Medium,0.25,25.0,mapped
+L14,L,14,Rural,,200,Medium,0.25,50.0,mapped
+M14,M,14,Rural,,200,Medium,0.25,50.0,thin border / inferred
+C15,C,15,Mountain,,50,High,0.4,20.0,mapped
+D15,D,15,Capital,capital,3200,High,0.4,1280.0,mapped
+E15,E,15,Mountain,,50,High,0.4,20.0,mapped
+F15,F,15,Mountain,,50,High,0.4,20.0,mapped
+G15,G,15,River,,0,Water overlay,,0,mapped
+H15,H,15,River,,0,Water overlay,,0,mapped
+I15,I,15,Rural,,200,Low,0.15,30.0,mapped
+J15,J,15,Rural,,200,Low,0.15,30.0,mapped
+K15,K,15,Forest,,100,Medium,0.25,25.0,mapped
+D16,D,16,Mountain,,50,High,0.4,20.0,thin border / inferred
+E16,E,16,Mountain,,50,High,0.4,20.0,mapped
+F16,F,16,Mountain,,50,High,0.4,20.0,mapped
+G16,G,16,Mountain,,50,Low,0.15,7.5,mapped
+H16,H,16,River,,0,Water overlay,,0,mapped
+I16,I,16,River,,0,Water overlay,,0,mapped
+J16,J,16,Rural,,200,Low,0.15,30.0,mapped

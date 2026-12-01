@@ -1,0 +1,6 @@
+stakeholder,prior_weight,2027,2028,2029,2030,2031,case_evidence,credibility_judgement
+Public,0.10,0.05,0.04,0.03,0.02,0.02,"Over 30 peaceful years. Among citizens of neighbouring countries, 72% oppose military intervention abroad.","Polls measure preferences and give limited information about leaders' intentions."
+General,0.25,0.25,0.20,0.15,0.10,0.10,"45,000 people in the largest eastern exercise in over a decade","Direct knowledge of readiness. A military exercise has more than one explanation."
+Finance,0.25,0.15,0.14,0.13,0.12,0.11,"58% of international trade is with neighbours. The prime minister privately doubts an election-only explanation.","Trade raises the cost of war. Private information qualifies the optimistic forecast."
+Intelligence,0.35,0.05,0.10,0.25,0.30,0.35,"No credible evidence of imminent preparation. New capabilities expected in 2029.","Timing evidence earns the highest weight. Capability alone cannot establish intent."
+Industry,0.05,0.60,0.55,0.50,0.45,0.40,"Regional spending rose 35% in three years and negotiations stopped. Much spending replaced ageing equipment.","Sales incentives and replacement spending weaken the inference. Retain as a stress case."

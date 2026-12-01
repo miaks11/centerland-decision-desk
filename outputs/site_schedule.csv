@@ -1,0 +1,671 @@
+policy,cell,site,year,payment
+Central,Y5,steel works,2027,terms
+Central,Z5,steel works,2027,terms
+Central,Z6,steel works,2027,terms
+Central,J9,data centre,2027,terms
+Central,K9,data centre,2027,terms
+Central,K11,power station,2027,terms
+Central,K12,power station,2027,terms
+Central,L12,power station,2027,terms
+Central,AC3,border town,2027,terms
+Central,AD3,border town,2027,terms
+Central,AD4,border town,2027,terms
+Central,D12,capital,2027,terms
+Central,E12,capital,2027,terms
+Central,C13,capital,2027,terms
+Central,D13,capital,2027,terms
+Central,E13,capital,2027,terms
+Central,F13,capital,2027,terms
+Central,C14,capital,2027,terms
+Central,D14,capital,2027,terms
+Central,E14,capital,2027,terms
+Central,D15,capital,2027,terms
+Central,D9,oil refinery,2027,terms
+Cash only,Y5,steel works,2027,cash
+Cash only,Z5,steel works,2027,cash
+Cash only,Z6,steel works,2027,cash
+Cash only,J9,data centre,2027,cash
+Cash only,K9,data centre,2027,cash
+Cash only,K11,power station,2028,cash
+Cash only,K12,power station,2028,cash
+Cash only,L12,power station,2028,cash
+Cash only,AC3,border town,2028,cash
+Cash only,AD3,border town,2028,cash
+Cash only,AD4,border town,2029,cash
+Minimax regret,Y5,steel works,2027,cash
+Minimax regret,Z5,steel works,2027,terms
+Minimax regret,Z6,steel works,2027,terms
+Minimax regret,J9,data centre,2027,terms
+Minimax regret,K9,data centre,2027,terms
+Minimax regret,K11,power station,2027,terms
+Minimax regret,K12,power station,2027,terms
+Minimax regret,L12,power station,2027,terms
+Minimax regret,AC3,border town,2027,terms
+Minimax regret,AD3,border town,2027,terms
+Minimax regret,AD4,border town,2027,terms
+Minimax regret,D12,capital,2027,terms
+Minimax regret,E12,capital,2027,terms
+Minimax regret,C13,capital,2027,terms
+Minimax regret,D13,capital,2027,terms
+Minimax regret,E13,capital,2027,terms
+Minimax regret,F13,capital,2027,terms
+Minimax regret,C14,capital,2027,terms
+Minimax regret,D14,capital,2027,terms
+Worst cost,Y5,steel works,2027,terms
+Worst cost,Z5,steel works,2027,terms
+Worst cost,Z6,steel works,2027,terms
+Worst cost,J9,data centre,2027,terms
+Worst cost,K9,data centre,2027,terms
+Worst cost,K11,power station,2027,terms
+Worst cost,K12,power station,2027,terms
+Worst cost,L12,power station,2027,terms
+Worst cost,AC3,border town,2027,terms
+Worst cost,AD3,border town,2027,terms
+Worst cost,AD4,border town,2027,terms
+Worst cost,D12,capital,2027,terms
+Worst cost,E12,capital,2027,terms
+Worst cost,C13,capital,2027,terms
+Worst cost,D13,capital,2027,terms
+Worst cost,E13,capital,2027,terms
+Worst cost,F13,capital,2027,terms
+Worst cost,C14,capital,2027,terms
+Worst cost,D14,capital,2027,terms
+Worst cost,E14,capital,2027,terms
+Worst cost,D15,capital,2027,terms
+Worst cost,D9,oil refinery,2027,terms
+Log pool optimum,Y5,steel works,2027,terms
+Log pool optimum,Z5,steel works,2027,terms
+Log pool optimum,Z6,steel works,2027,terms
+Log pool optimum,J9,data centre,2027,terms
+Log pool optimum,K9,data centre,2027,terms
+Log pool optimum,K11,power station,2027,terms
+Log pool optimum,K12,power station,2027,terms
+Log pool optimum,L12,power station,2027,terms
+Log pool optimum,AC3,border town,2027,terms
+Log pool optimum,AD3,border town,2027,terms
+Log pool optimum,AD4,border town,2027,terms
+Log pool optimum,D12,capital,2027,terms
+Log pool optimum,E12,capital,2027,terms
+Log pool optimum,C13,capital,2027,terms
+Log pool optimum,D13,capital,2027,terms
+Log pool optimum,E13,capital,2027,terms
+Log pool optimum,F13,capital,2027,terms
+Log pool optimum,C14,capital,2027,terms
+Log pool optimum,D14,capital,2027,terms
+Log pool optimum,E14,capital,2027,terms
+Log pool optimum,D15,capital,2027,terms
+Log pool optimum,D9,oil refinery,2027,terms
+Half optimum,Y5,steel works,2027,cash
+Half optimum,Z5,steel works,2027,cash
+Half optimum,Z6,steel works,2027,cash
+Half optimum,J9,data centre,2027,cash
+Half optimum,K9,data centre,2027,terms
+Half optimum,K11,power station,2027,terms
+Half optimum,K12,power station,2027,terms
+Half optimum,L12,power station,2027,terms
+High optimum,Y5,steel works,2027,terms
+High optimum,Z5,steel works,2027,terms
+High optimum,Z6,steel works,2027,terms
+High optimum,J9,data centre,2027,terms
+High optimum,K9,data centre,2027,terms
+High optimum,K11,power station,2027,terms
+High optimum,K12,power station,2027,terms
+High optimum,L12,power station,2027,terms
+High optimum,AC3,border town,2027,terms
+High optimum,AD3,border town,2027,terms
+High optimum,AD4,border town,2027,terms
+High optimum,D12,capital,2027,terms
+High optimum,E12,capital,2027,terms
+High optimum,C13,capital,2027,terms
+High optimum,D13,capital,2027,terms
+High optimum,E13,capital,2027,terms
+High optimum,F13,capital,2027,terms
+High optimum,C14,capital,2027,terms
+High optimum,D14,capital,2027,terms
+High optimum,E14,capital,2027,terms
+High optimum,D15,capital,2027,terms
+High optimum,D9,oil refinery,2027,terms
+General optimum,Y5,steel works,2027,terms
+General optimum,Z5,steel works,2027,terms
+General optimum,Z6,steel works,2027,terms
+General optimum,J9,data centre,2027,terms
+General optimum,K9,data centre,2027,terms
+General optimum,K11,power station,2027,terms
+General optimum,K12,power station,2027,terms
+General optimum,L12,power station,2027,terms
+General optimum,AC3,border town,2027,terms
+General optimum,AD3,border town,2027,terms
+General optimum,AD4,border town,2027,terms
+General optimum,D12,capital,2027,terms
+General optimum,E12,capital,2027,terms
+General optimum,C13,capital,2027,terms
+General optimum,D13,capital,2027,terms
+General optimum,E13,capital,2027,terms
+General optimum,F13,capital,2027,terms
+General optimum,C14,capital,2027,terms
+General optimum,D14,capital,2027,terms
+General optimum,E14,capital,2027,terms
+General optimum,D15,capital,2027,terms
+General optimum,D9,oil refinery,2027,terms
+Finance optimum,Y5,steel works,2027,terms
+Finance optimum,Z5,steel works,2027,terms
+Finance optimum,Z6,steel works,2027,terms
+Finance optimum,J9,data centre,2027,terms
+Finance optimum,K9,data centre,2027,terms
+Finance optimum,K11,power station,2027,terms
+Finance optimum,K12,power station,2027,terms
+Finance optimum,L12,power station,2027,terms
+Finance optimum,AC3,border town,2027,terms
+Finance optimum,AD3,border town,2027,terms
+Finance optimum,AD4,border town,2027,terms
+Finance optimum,D12,capital,2027,terms
+Finance optimum,E12,capital,2027,terms
+Finance optimum,C13,capital,2027,terms
+Finance optimum,D13,capital,2027,terms
+Finance optimum,E13,capital,2027,terms
+Finance optimum,F13,capital,2027,terms
+Finance optimum,C14,capital,2027,terms
+Finance optimum,D14,capital,2027,terms
+Finance optimum,E14,capital,2027,terms
+Finance optimum,D15,capital,2027,terms
+Intelligence optimum,Y5,steel works,2027,terms
+Intelligence optimum,Z5,steel works,2027,terms
+Intelligence optimum,Z6,steel works,2027,terms
+Intelligence optimum,J9,data centre,2027,terms
+Intelligence optimum,K9,data centre,2027,terms
+Intelligence optimum,K11,power station,2027,terms
+Industry optimum,Y5,steel works,2027,terms
+Industry optimum,Z5,steel works,2027,terms
+Industry optimum,Z6,steel works,2027,terms
+Industry optimum,J9,data centre,2027,terms
+Industry optimum,K9,data centre,2027,terms
+Industry optimum,K11,power station,2027,terms
+Industry optimum,K12,power station,2027,terms
+Industry optimum,L12,power station,2027,terms
+Industry optimum,AC3,border town,2027,terms
+Industry optimum,AD3,border town,2027,terms
+Industry optimum,AD4,border town,2027,terms
+Industry optimum,D12,capital,2027,terms
+Industry optimum,E12,capital,2027,terms
+Industry optimum,C13,capital,2027,terms
+Industry optimum,D13,capital,2027,terms
+Industry optimum,E13,capital,2027,terms
+Industry optimum,F13,capital,2027,terms
+Industry optimum,C14,capital,2027,terms
+Industry optimum,D14,capital,2027,terms
+Industry optimum,E14,capital,2027,terms
+Industry optimum,D15,capital,2027,terms
+Industry optimum,D9,oil refinery,2027,terms
+Omit Public,Y5,steel works,2027,terms
+Omit Public,Z5,steel works,2027,terms
+Omit Public,Z6,steel works,2027,terms
+Omit Public,J9,data centre,2027,terms
+Omit Public,K9,data centre,2027,terms
+Omit Public,K11,power station,2027,terms
+Omit Public,K12,power station,2027,terms
+Omit Public,L12,power station,2027,terms
+Omit Public,AC3,border town,2027,terms
+Omit Public,AD3,border town,2027,terms
+Omit Public,AD4,border town,2027,terms
+Omit Public,D12,capital,2027,terms
+Omit Public,E12,capital,2027,terms
+Omit Public,C13,capital,2027,terms
+Omit Public,D13,capital,2027,terms
+Omit Public,E13,capital,2027,terms
+Omit Public,F13,capital,2027,terms
+Omit Public,C14,capital,2027,terms
+Omit Public,D14,capital,2027,terms
+Omit Public,E14,capital,2027,terms
+Omit Public,D15,capital,2027,terms
+Omit Public,D9,oil refinery,2027,terms
+Omit General,Y5,steel works,2027,terms
+Omit General,Z5,steel works,2027,terms
+Omit General,Z6,steel works,2027,terms
+Omit General,J9,data centre,2027,terms
+Omit General,K9,data centre,2027,terms
+Omit General,K11,power station,2027,terms
+Omit General,K12,power station,2027,terms
+Omit General,L12,power station,2027,terms
+Omit General,AC3,border town,2027,terms
+Omit General,AD3,border town,2027,terms
+Omit General,AD4,border town,2027,terms
+Omit General,D12,capital,2027,terms
+Omit General,E12,capital,2027,terms
+Omit General,C13,capital,2027,terms
+Omit General,D13,capital,2027,terms
+Omit General,E13,capital,2027,terms
+Omit General,F13,capital,2027,terms
+Omit General,C14,capital,2027,terms
+Omit General,D14,capital,2027,terms
+Omit General,E14,capital,2027,terms
+Omit General,D15,capital,2027,terms
+Omit General,D9,oil refinery,2027,terms
+Omit Finance,Y5,steel works,2027,terms
+Omit Finance,Z5,steel works,2027,terms
+Omit Finance,Z6,steel works,2027,terms
+Omit Finance,J9,data centre,2027,terms
+Omit Finance,K9,data centre,2027,terms
+Omit Finance,K11,power station,2027,terms
+Omit Finance,K12,power station,2027,terms
+Omit Finance,L12,power station,2027,terms
+Omit Finance,AC3,border town,2027,terms
+Omit Finance,AD3,border town,2027,terms
+Omit Finance,AD4,border town,2027,terms
+Omit Finance,D12,capital,2027,terms
+Omit Finance,E12,capital,2027,terms
+Omit Finance,C13,capital,2027,terms
+Omit Finance,D13,capital,2027,terms
+Omit Finance,E13,capital,2027,terms
+Omit Finance,F13,capital,2027,terms
+Omit Finance,C14,capital,2027,terms
+Omit Finance,D14,capital,2027,terms
+Omit Finance,E14,capital,2027,terms
+Omit Finance,D15,capital,2027,terms
+Omit Finance,D9,oil refinery,2027,terms
+Omit Intelligence,Y5,steel works,2027,terms
+Omit Intelligence,Z5,steel works,2027,terms
+Omit Intelligence,Z6,steel works,2027,terms
+Omit Intelligence,J9,data centre,2027,terms
+Omit Intelligence,K9,data centre,2027,terms
+Omit Intelligence,K11,power station,2027,terms
+Omit Intelligence,K12,power station,2027,terms
+Omit Intelligence,L12,power station,2027,terms
+Omit Intelligence,AC3,border town,2027,terms
+Omit Intelligence,AD3,border town,2027,terms
+Omit Intelligence,AD4,border town,2027,terms
+Omit Intelligence,D12,capital,2027,terms
+Omit Intelligence,E12,capital,2027,terms
+Omit Intelligence,C13,capital,2027,terms
+Omit Intelligence,D13,capital,2027,terms
+Omit Intelligence,E13,capital,2027,terms
+Omit Intelligence,F13,capital,2027,terms
+Omit Intelligence,C14,capital,2027,terms
+Omit Intelligence,D14,capital,2027,terms
+Omit Intelligence,E14,capital,2027,terms
+Omit Intelligence,D15,capital,2027,terms
+Omit Intelligence,D9,oil refinery,2027,terms
+Omit Industry,Y5,steel works,2027,terms
+Omit Industry,Z5,steel works,2027,terms
+Omit Industry,Z6,steel works,2027,terms
+Omit Industry,J9,data centre,2027,terms
+Omit Industry,K9,data centre,2027,terms
+Omit Industry,K11,power station,2027,terms
+Omit Industry,K12,power station,2027,terms
+Omit Industry,L12,power station,2027,terms
+Omit Industry,AC3,border town,2027,terms
+Omit Industry,AD3,border town,2027,terms
+Omit Industry,AD4,border town,2027,terms
+Omit Industry,D12,capital,2027,terms
+Omit Industry,E12,capital,2027,terms
+Omit Industry,C13,capital,2027,terms
+Omit Industry,D13,capital,2027,terms
+Omit Industry,E13,capital,2027,terms
+Omit Industry,F13,capital,2027,terms
+Omit Industry,C14,capital,2027,terms
+Omit Industry,D14,capital,2027,terms
+Omit Industry,E14,capital,2027,terms
+Omit Industry,D15,capital,2027,terms
+Omit Industry,D9,oil refinery,2027,terms
+Room 0.1,Y5,steel works,2027,terms
+Room 0.1,Z5,steel works,2027,terms
+Room 0.1,Z6,steel works,2027,terms
+Room 0.1,J9,data centre,2027,terms
+Room 0.1,K9,data centre,2027,terms
+Room 0.1,K11,power station,2027,terms
+Room 0.1,K12,power station,2027,terms
+Room 0.1,L12,power station,2027,terms
+Room 0.1,AC3,border town,2027,terms
+Room 0.1,AD3,border town,2027,terms
+Room 0.1,AD4,border town,2027,terms
+Room 0.1,D12,capital,2027,terms
+Room 0.1,E12,capital,2027,terms
+Room 0.1,C13,capital,2027,terms
+Room 0.1,D13,capital,2027,terms
+Room 0.1,E13,capital,2027,terms
+Room 0.1,F13,capital,2027,terms
+Room 0.1,C14,capital,2027,terms
+Room 0.1,D14,capital,2027,terms
+Room 0.1,E14,capital,2027,terms
+Room 0.1,D15,capital,2027,terms
+Room 0.1,D9,oil refinery,2027,terms
+Room 0.1,E9,oil refinery,2027,terms
+Room 0.1,I4,north bridge,2027,terms
+Room 0.25,Y5,steel works,2027,terms
+Room 0.25,Z5,steel works,2027,terms
+Room 0.25,Z6,steel works,2027,terms
+Room 0.25,J9,data centre,2027,terms
+Room 0.25,K9,data centre,2027,terms
+Room 0.25,K11,power station,2027,terms
+Room 0.25,K12,power station,2027,terms
+Room 0.25,L12,power station,2027,terms
+Room 0.25,AC3,border town,2027,terms
+Room 0.35,Y5,steel works,2027,terms
+Room 0.35,Z5,steel works,2027,terms
+Room 0.35,Z6,steel works,2027,terms
+Room 0.35,J9,data centre,2027,terms
+Room 0.35,K9,data centre,2027,terms
+Room 0.35,K11,power station,2027,terms
+Room 0.35,K12,power station,2027,terms
+Room 0.35,L12,power station,2027,terms
+Room 0.35,AC3,border town,2027,terms
+Room 0.35,AD3,border town,2027,terms
+Room 0.35,AD4,border town,2027,terms
+Room 0.5,Y5,steel works,2027,terms
+Room 0.5,Z5,steel works,2027,terms
+Room 0.5,Z6,steel works,2027,terms
+Room 0.5,J9,data centre,2027,terms
+Room 0.5,K9,data centre,2027,terms
+Room 0.5,K11,power station,2027,terms
+Room 0.5,K12,power station,2027,terms
+Room 0.5,L12,power station,2027,terms
+Room 0.5,AC3,border town,2027,terms
+Room 0.5,AD3,border town,2027,terms
+Room 0.5,AD4,border town,2027,terms
+Room 0.5,D12,capital,2027,terms
+Room 0.5,E12,capital,2027,terms
+Room 0.75,Y5,steel works,2027,terms
+Room 0.75,Z5,steel works,2027,terms
+Room 0.75,Z6,steel works,2027,terms
+Room 0.75,J9,data centre,2027,terms
+Room 0.75,K9,data centre,2027,terms
+Room 0.75,K11,power station,2027,terms
+Room 0.75,K12,power station,2027,terms
+Room 0.75,L12,power station,2027,terms
+Room 0.75,AC3,border town,2027,terms
+Room 0.75,AD3,border town,2027,terms
+Room 0.75,AD4,border town,2027,terms
+Room 0.75,D12,capital,2027,terms
+Room 0.75,E12,capital,2027,terms
+Room 0.75,C13,capital,2027,terms
+Room 0.75,D13,capital,2027,terms
+Room 0.75,E13,capital,2027,terms
+Room 0.75,F13,capital,2027,terms
+Room 1,Y5,steel works,2027,terms
+Room 1,Z5,steel works,2027,terms
+Room 1,Z6,steel works,2027,terms
+Room 1,J9,data centre,2027,terms
+Room 1,K9,data centre,2027,terms
+Room 1,K11,power station,2027,terms
+Room 1,K12,power station,2027,terms
+Room 1,L12,power station,2027,terms
+Room 1,AC3,border town,2027,terms
+Room 1,AD3,border town,2027,terms
+Room 1,AD4,border town,2027,terms
+Room 1,D12,capital,2027,terms
+Room 1,E12,capital,2027,terms
+Room 1,C13,capital,2027,terms
+Room 1,D13,capital,2027,terms
+Room 1,E13,capital,2027,terms
+Room 1,F13,capital,2027,terms
+Room 1,C14,capital,2027,terms
+Room 1,D14,capital,2027,terms
+Room 1,E14,capital,2027,terms
+Room 1,D15,capital,2027,terms
+Cash limit 0.5,Y5,steel works,2027,cash
+Cash limit 1,Y5,steel works,2027,cash
+Cash limit 1,Z5,steel works,2027,cash
+Cash limit 1,Z6,steel works,2027,cash
+Cash limit 1.5,Y5,steel works,2027,cash
+Cash limit 1.5,Z5,steel works,2027,cash
+Cash limit 1.5,Z6,steel works,2027,cash
+Cash limit 1.5,J9,data centre,2027,cash
+Cash limit 1.5,K9,data centre,2027,cash
+Cash limit 2,Y5,steel works,2027,cash
+Cash limit 2,Z5,steel works,2027,cash
+Cash limit 2,Z6,steel works,2027,cash
+Cash limit 2,J9,data centre,2027,cash
+Cash limit 2,K9,data centre,2027,terms
+Cash limit 2,K11,power station,2027,terms
+Cash limit 2.5,Y5,steel works,2027,cash
+Cash limit 2.5,Z5,steel works,2027,cash
+Cash limit 2.5,Z6,steel works,2027,cash
+Cash limit 2.5,J9,data centre,2027,cash
+Cash limit 2.5,K9,data centre,2027,terms
+Cash limit 2.5,K11,power station,2027,terms
+Cash limit 2.5,K12,power station,2027,terms
+Cash limit 2.5,L12,power station,2028,cash
+Cash limit 3,Y5,steel works,2027,cash
+Cash limit 3,Z5,steel works,2027,cash
+Cash limit 3,Z6,steel works,2027,terms
+Cash limit 3,J9,data centre,2027,terms
+Cash limit 3,K9,data centre,2027,terms
+Cash limit 3,K11,power station,2027,terms
+Cash limit 3,K12,power station,2027,terms
+Cash limit 3,L12,power station,2027,terms
+Cash limit 3,AC3,border town,2027,cash
+Cash limit 3.5,Y5,steel works,2027,cash
+Cash limit 3.5,Z5,steel works,2027,cash
+Cash limit 3.5,Z6,steel works,2027,cash
+Cash limit 3.5,J9,data centre,2027,terms
+Cash limit 3.5,K9,data centre,2027,terms
+Cash limit 3.5,K11,power station,2027,terms
+Cash limit 3.5,K12,power station,2027,terms
+Cash limit 3.5,L12,power station,2027,terms
+Cash limit 3.5,AC3,border town,2027,terms
+Cash limit 3.5,AD3,border town,2028,cash
+Cash limit 3.5,AD4,border town,2028,cash
+Cash limit 4,Y5,steel works,2027,cash
+Cash limit 4,Z5,steel works,2027,cash
+Cash limit 4,Z6,steel works,2027,cash
+Cash limit 4,J9,data centre,2027,terms
+Cash limit 4,K9,data centre,2027,terms
+Cash limit 4,K11,power station,2027,terms
+Cash limit 4,K12,power station,2027,terms
+Cash limit 4,L12,power station,2027,terms
+Cash limit 4,AC3,border town,2027,terms
+Cash limit 4,AD3,border town,2027,terms
+Cash limit 4,AD4,border town,2027,terms
+Cash limit 4,D12,capital,2027,terms
+Cash limit 4.5,Y5,steel works,2027,terms
+Cash limit 4.5,Z5,steel works,2027,terms
+Cash limit 4.5,Z6,steel works,2027,terms
+Cash limit 4.5,J9,data centre,2027,terms
+Cash limit 4.5,K9,data centre,2027,terms
+Cash limit 4.5,K11,power station,2027,terms
+Cash limit 4.5,K12,power station,2027,terms
+Cash limit 4.5,L12,power station,2027,terms
+Cash limit 4.5,AC3,border town,2027,cash
+Cash limit 4.5,AD3,border town,2027,cash
+Cash limit 4.5,AD4,border town,2027,cash
+Cash limit 4.5,D12,capital,2027,terms
+Cash limit 4.5,E12,capital,2028,cash
+Cash limit 4.5,C13,capital,2028,cash
+Cash limit 5,Y5,steel works,2027,cash
+Cash limit 5,Z5,steel works,2027,cash
+Cash limit 5,Z6,steel works,2027,terms
+Cash limit 5,J9,data centre,2027,terms
+Cash limit 5,K9,data centre,2027,terms
+Cash limit 5,K11,power station,2027,terms
+Cash limit 5,K12,power station,2027,terms
+Cash limit 5,L12,power station,2027,terms
+Cash limit 5,AC3,border town,2027,terms
+Cash limit 5,AD3,border town,2027,terms
+Cash limit 5,AD4,border town,2027,terms
+Cash limit 5,D12,capital,2027,terms
+Cash limit 5,E12,capital,2027,terms
+Cash limit 5,C13,capital,2027,terms
+Cash limit 5,D13,capital,2027,terms
+Cash limit 5.5,Y5,steel works,2027,cash
+Cash limit 5.5,Z5,steel works,2027,cash
+Cash limit 5.5,Z6,steel works,2027,terms
+Cash limit 5.5,J9,data centre,2027,terms
+Cash limit 5.5,K9,data centre,2027,terms
+Cash limit 5.5,K11,power station,2027,terms
+Cash limit 5.5,K12,power station,2027,terms
+Cash limit 5.5,L12,power station,2027,terms
+Cash limit 5.5,AC3,border town,2027,terms
+Cash limit 5.5,AD3,border town,2027,terms
+Cash limit 5.5,AD4,border town,2027,terms
+Cash limit 5.5,D12,capital,2027,terms
+Cash limit 5.5,E12,capital,2027,terms
+Cash limit 5.5,C13,capital,2027,terms
+Cash limit 5.5,D13,capital,2027,terms
+Cash limit 5.5,E13,capital,2028,cash
+Cash limit 5.5,F13,capital,2028,cash
+Cash limit 6,Y5,steel works,2027,cash
+Cash limit 6,Z5,steel works,2027,terms
+Cash limit 6,Z6,steel works,2027,terms
+Cash limit 6,J9,data centre,2027,terms
+Cash limit 6,K9,data centre,2027,terms
+Cash limit 6,K11,power station,2027,terms
+Cash limit 6,K12,power station,2027,terms
+Cash limit 6,L12,power station,2027,terms
+Cash limit 6,AC3,border town,2027,terms
+Cash limit 6,AD3,border town,2027,terms
+Cash limit 6,AD4,border town,2027,terms
+Cash limit 6,D12,capital,2027,terms
+Cash limit 6,E12,capital,2027,terms
+Cash limit 6,C13,capital,2027,terms
+Cash limit 6,D13,capital,2027,terms
+Cash limit 6,E13,capital,2027,terms
+Cash limit 6,F13,capital,2027,terms
+Cash limit 6,C14,capital,2027,terms
+Cash limit 6.5,Y5,steel works,2027,cash
+Cash limit 6.5,Z5,steel works,2027,terms
+Cash limit 6.5,Z6,steel works,2027,terms
+Cash limit 6.5,J9,data centre,2027,terms
+Cash limit 6.5,K9,data centre,2027,terms
+Cash limit 6.5,K11,power station,2027,terms
+Cash limit 6.5,K12,power station,2027,terms
+Cash limit 6.5,L12,power station,2027,terms
+Cash limit 6.5,AC3,border town,2027,terms
+Cash limit 6.5,AD3,border town,2027,terms
+Cash limit 6.5,AD4,border town,2027,terms
+Cash limit 6.5,D12,capital,2027,terms
+Cash limit 6.5,E12,capital,2027,terms
+Cash limit 6.5,C13,capital,2027,terms
+Cash limit 6.5,D13,capital,2027,terms
+Cash limit 6.5,E13,capital,2027,terms
+Cash limit 6.5,F13,capital,2027,terms
+Cash limit 6.5,C14,capital,2027,terms
+Cash limit 6.5,D14,capital,2027,terms
+Cash limit 7,Y5,steel works,2027,terms
+Cash limit 7,Z5,steel works,2027,terms
+Cash limit 7,Z6,steel works,2027,terms
+Cash limit 7,J9,data centre,2027,terms
+Cash limit 7,K9,data centre,2027,terms
+Cash limit 7,K11,power station,2027,terms
+Cash limit 7,K12,power station,2027,terms
+Cash limit 7,L12,power station,2027,terms
+Cash limit 7,AC3,border town,2027,terms
+Cash limit 7,AD3,border town,2027,terms
+Cash limit 7,AD4,border town,2027,terms
+Cash limit 7,D12,capital,2027,terms
+Cash limit 7,E12,capital,2027,terms
+Cash limit 7,C13,capital,2027,terms
+Cash limit 7,D13,capital,2027,terms
+Cash limit 7,E13,capital,2027,terms
+Cash limit 7,F13,capital,2027,terms
+Cash limit 7,C14,capital,2027,terms
+Cash limit 7,D14,capital,2027,terms
+Cash limit 7,E14,capital,2027,terms
+Cash limit 7,D15,capital,2027,terms
+Cash limit 7.5,Y5,steel works,2027,terms
+Cash limit 7.5,Z5,steel works,2027,terms
+Cash limit 7.5,Z6,steel works,2027,terms
+Cash limit 7.5,J9,data centre,2027,terms
+Cash limit 7.5,K9,data centre,2027,terms
+Cash limit 7.5,K11,power station,2027,terms
+Cash limit 7.5,K12,power station,2027,terms
+Cash limit 7.5,L12,power station,2027,terms
+Cash limit 7.5,AC3,border town,2027,terms
+Cash limit 7.5,AD3,border town,2027,terms
+Cash limit 7.5,AD4,border town,2027,terms
+Cash limit 7.5,D12,capital,2027,terms
+Cash limit 7.5,E12,capital,2027,terms
+Cash limit 7.5,C13,capital,2027,terms
+Cash limit 7.5,D13,capital,2027,terms
+Cash limit 7.5,E13,capital,2027,terms
+Cash limit 7.5,F13,capital,2027,terms
+Cash limit 7.5,C14,capital,2027,terms
+Cash limit 7.5,D14,capital,2027,terms
+Cash limit 7.5,E14,capital,2027,terms
+Cash limit 7.5,D15,capital,2027,terms
+Cash limit 7.5,D9,oil refinery,2027,terms
+Risk band 2,Y5,steel works,2027,cash
+Risk band 2,Z5,steel works,2027,cash
+Risk band 2,Z6,steel works,2027,cash
+Risk band 2,J9,data centre,2027,cash
+Risk band 2,K9,data centre,2027,cash
+Risk band 3,Y5,steel works,2027,cash
+Risk band 3,Z5,steel works,2027,cash
+Risk band 3,Z6,steel works,2027,cash
+Risk band 3,J9,data centre,2027,cash
+Risk band 3,K9,data centre,2027,terms
+Risk band 3,K11,power station,2027,terms
+Risk band 3,K12,power station,2027,terms
+Risk band 3,L12,power station,2027,terms
+Risk band 4,Y5,steel works,2027,cash
+Risk band 4,Z5,steel works,2027,cash
+Risk band 4,Z6,steel works,2027,cash
+Risk band 4,J9,data centre,2027,terms
+Risk band 4,K9,data centre,2027,terms
+Risk band 4,K11,power station,2027,terms
+Risk band 4,K12,power station,2027,terms
+Risk band 4,L12,power station,2027,terms
+Risk band 4,AC3,border town,2027,terms
+Risk band 4,AD3,border town,2027,terms
+Risk band 4,AD4,border town,2027,terms
+Risk band 4,D12,capital,2027,terms
+Risk band 5,Y5,steel works,2027,terms
+Risk band 5,Z5,steel works,2027,terms
+Risk band 5,Z6,steel works,2027,terms
+Risk band 5,J9,data centre,2027,terms
+Risk band 5,K9,data centre,2027,terms
+Risk band 5,K11,power station,2027,terms
+Risk band 5,K12,power station,2027,terms
+Risk band 5,L12,power station,2027,terms
+Risk band 5,AC3,border town,2027,cash
+Risk band 5,AD3,border town,2027,terms
+Risk band 5,AD4,border town,2027,terms
+Risk band 5,D12,capital,2027,terms
+Risk band 5,E12,capital,2027,terms
+Risk band 5,C13,capital,2027,terms
+Risk band 5,D13,capital,2027,terms
+Risk band 5,E13,capital,2027,terms
+Risk band 5,F13,capital,2027,terms
+Risk band 5,C14,capital,2027,terms
+Risk band 5,D14,capital,2027,terms
+Risk band 6,Y5,steel works,2027,terms
+Risk band 6,Z5,steel works,2027,terms
+Risk band 6,Z6,steel works,2027,terms
+Risk band 6,J9,data centre,2027,terms
+Risk band 6,K9,data centre,2027,terms
+Risk band 6,K11,power station,2027,terms
+Risk band 6,K12,power station,2027,terms
+Risk band 6,L12,power station,2027,terms
+Risk band 6,AC3,border town,2027,terms
+Risk band 6,AD3,border town,2027,terms
+Risk band 6,AD4,border town,2027,terms
+Risk band 6,D12,capital,2027,terms
+Risk band 6,E12,capital,2027,terms
+Risk band 6,C13,capital,2027,terms
+Risk band 6,D13,capital,2027,terms
+Risk band 6,E13,capital,2027,terms
+Risk band 6,F13,capital,2027,terms
+Risk band 6,C14,capital,2027,terms
+Risk band 6,D14,capital,2027,terms
+Risk band 6,E14,capital,2027,terms
+Risk band 6,D15,capital,2027,terms
+Risk band 7,Y5,steel works,2027,terms
+Risk band 7,Z5,steel works,2027,terms
+Risk band 7,Z6,steel works,2027,terms
+Risk band 7,J9,data centre,2027,terms
+Risk band 7,K9,data centre,2027,terms
+Risk band 7,K11,power station,2027,terms
+Risk band 7,K12,power station,2027,terms
+Risk band 7,L12,power station,2027,terms
+Risk band 7,AC3,border town,2027,terms
+Risk band 7,AD3,border town,2027,terms
+Risk band 7,AD4,border town,2027,terms
+Risk band 7,D12,capital,2027,terms
+Risk band 7,E12,capital,2027,terms
+Risk band 7,C13,capital,2027,terms
+Risk band 7,D13,capital,2027,terms
+Risk band 7,E13,capital,2027,terms
+Risk band 7,F13,capital,2027,terms
+Risk band 7,C14,capital,2027,terms
+Risk band 7,D14,capital,2027,terms
+Risk band 7,E14,capital,2027,terms
+Risk band 7,D15,capital,2027,terms
+Risk band 7,D9,oil refinery,2027,terms

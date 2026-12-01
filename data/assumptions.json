@@ -1,0 +1,47 @@
+{
+  "years": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "official": {
+    "annual_budget_bn": 1.5,
+    "health_allocation_bn": 1.0,
+    "diplomacy_annual_bn": 1.0,
+    "diplomacy_reduction": 0.15,
+    "hardening_unit_bn": 0.3,
+    "hardening_loss_reduction": 0.5,
+    "hardening_opex_bn": 0.0,
+    "instalment_fee": 0.1,
+    "pass_price_bn": 3.0,
+    "pass_financed_bn": 3.3,
+    "pass_duration": 3,
+    "pass_reductions": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "oil_annual_revenue_bn": 0.35,
+    "referendum_share": 0.83
+  },
+  "judgement": {
+    "hospital_floor_bn_per_year": 1,
+    "refinery_consent_constraint": true,
+    "discount_rate": 0,
+    "rollover": false,
+    "base_damage_severity": 1,
+    "base_recovery_fraction": 1,
+    "base_damage_common_shock_probability": 0.25,
+    "simulation_seed": 20261128,
+    "base_paths": 1048576,
+    "stress_paths": 65536,
+    "uncertainty_seed": 412026,
+    "uncertainty_draws": 65536,
+    "annual_onset": "Separate marginal probabilities each year, in accordance with case p.12.",
+    "forecast_rubric": "data/rubric.json",
+    "base_pass": "Complete the project and its payments by 2031.",
+    "scope": "Economic optimisation of civilian site reinforcement, fixed national pass, financing and diplomacy. Military catalogue is audited financially."
+  }
+}

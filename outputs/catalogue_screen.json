@@ -72,19 +72,31 @@
       "spend": 3.0,
       "residual_limit": 51.527229030077166,
       "avoidance_required": 11.955746748179472,
-      "share_of_unprotected_loss": 0.18832996723311132
+      "share_of_unprotected_loss": 0.18832996723311132,
+      "loss_limit_at_half": 54.96612292473611,
+      "loss_limit_at_high": 50.10722903007716,
+      "central_loss_limit_entire_band": 50.10722903007716,
+      "binding_multiplier": 1.5
     },
     {
       "spend": 5.0,
       "residual_limit": 49.527229030077166,
       "avoidance_required": 13.955746748179472,
-      "share_of_unprotected_loss": 0.21983447652054477
+      "share_of_unprotected_loss": 0.21983447652054477,
+      "loss_limit_at_half": 50.96612292473611,
+      "loss_limit_at_high": 48.77389569674383,
+      "central_loss_limit_entire_band": 48.77389569674383,
+      "binding_multiplier": 1.5
     },
     {
       "spend": 7.5,
       "residual_limit": 47.027229030077166,
       "avoidance_required": 16.45574674817947,
-      "share_of_unprotected_loss": 0.25921511312983664
+      "share_of_unprotected_loss": 0.25921511312983664,
+      "loss_limit_at_half": 45.96612292473611,
+      "loss_limit_at_high": 47.10722903007716,
+      "central_loss_limit_entire_band": 45.96612292473611,
+      "binding_multiplier": 0.5
     }
   ],
   "current_headroom": 0.048,

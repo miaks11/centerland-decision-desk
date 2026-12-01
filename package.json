@@ -1,0 +1,8 @@
+{
+  "name": "centerland-case-export",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Export the fully editable Centerland presentation from the shared slide scene",
+  "dependencies": { "pptxgenjs": "4.0.1" },
+  "scripts": { "slides": "node src/powerpoint_portable.cjs" }
+}

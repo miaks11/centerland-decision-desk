@@ -1,0 +1,1191 @@
+{
+  "first_year": 2027,
+  "budget": 1.5,
+  "grid": 0.002,
+  "no_report_cost": 54.527229030077166,
+  "results": [
+    {
+      "accuracy": 0.8,
+      "gross": 0.0,
+      "ceiling": 0.0,
+      "binding": "economic value",
+      "at_ceiling": {
+        "fee": 0.0,
+        "portfolio_cost": 54.527229030077166,
+        "net_gain": 0.0,
+        "branches": [
+          {
+            "total": 40.347060321054016,
+            "spend": 7.260000000000004,
+            "damage": 33.08706032105401,
+            "sites": 22,
+            "cash": [
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008
+            ],
+            "damage_year": [
+              6.6019045631734,
+              6.303940461103297,
+              6.8856326667942716,
+              6.5876685647241695,
+              6.707914065258873
+            ],
+            "new_sites": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D9",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          },
+          {
+            "total": 68.70739773910032,
+            "spend": 7.260000000000004,
+            "damage": 61.4473977391003,
+            "sites": 22,
+            "cash": [
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008
+            ],
+            "damage_year": [
+              12.260679903036314,
+              11.707317999191838,
+              12.787603524046503,
+              12.234241620202027,
+              12.457554692623622
+            ],
+            "new_sites": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D9",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "next_grid": null
+    },
+    {
+      "accuracy": 0.9,
+      "gross": 0.023309008996491798,
+      "ceiling": 0.023309008996491798,
+      "binding": "economic value",
+      "at_ceiling": {
+        "fee": 0.023309008996491798,
+        "portfolio_cost": 54.503920021080674,
+        "net_gain": 0.0,
+        "branches": [
+          {
+            "total": 35.573719400053314,
+            "spend": 6.930000000000004,
+            "damage": 28.643719400053314,
+            "sites": 21,
+            "cash": [
+              1.3860000000000008,
+              1.3860000000000008,
+              1.3860000000000008,
+              1.3860000000000008,
+              1.3860000000000008
+            ],
+            "damage_year": [
+              5.715318918590662,
+              5.457369132536264,
+              5.960944492672082,
+              5.702994706617684,
+              5.80709214963662
+            ],
+            "new_sites": [
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              21,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          },
+          {
+            "total": 73.43412064210803,
+            "spend": 7.260000000000004,
+            "damage": 66.17412064210802,
+            "sites": 22,
+            "cash": [
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008,
+              1.4520000000000008
+            ],
+            "damage_year": [
+              13.203809126346801,
+              12.607880922206597,
+              13.771265333588543,
+              13.175337129448335,
+              13.415828130517747
+            ],
+            "new_sites": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D9",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "next_grid": null
+    },
+    {
+      "accuracy": 1.0,
+      "gross": 0.20527652633526827,
+      "ceiling": 0.114,
+      "binding": "first-year appropriation",
+      "at_ceiling": {
+        "fee": 0.114,
+        "portfolio_cost": 54.40763197715158,
+        "net_gain": 0.005597052925584531,
+        "branches": [
+          {
+            "total": 30.513061462368054,
+            "spend": 2.5500000000000003,
+            "damage": 27.963061462368053,
+            "sites": 8,
+            "cash": [
+              1.23,
+              0.33,
+              0.33,
+              0.33,
+              0.33
+            ],
+            "damage_year": [
+              5.579506347115247,
+              5.327686196913999,
+              5.819295144402355,
+              5.567474994201108,
+              5.669098779735345
+            ],
+            "new_sites": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          },
+          {
+            "total": 78.3022024919351,
+            "spend": 7.260000000000003,
+            "damage": 71.0422024919351,
+            "sites": 22,
+            "cash": [
+              1.3860000000000008,
+              1.4685000000000008,
+              1.4685000000000008,
+              1.4685000000000008,
+              1.4685000000000008
+            ],
+            "damage_year": [
+              14.288297296476655,
+              13.508443845221352,
+              14.754927143130582,
+              14.116432638694647,
+              14.374101568411872
+            ],
+            "new_sites": [
+              21,
+              1,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              21,
+              1,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D9",
+                  "year": 1,
+                  "mode": "terms"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "next_grid": {
+        "fee": 0.116,
+        "portfolio_cost": 54.501871275031164,
+        "net_gain": -0.09064224495399777,
+        "branches": [
+          {
+            "total": 30.513061462368054,
+            "spend": 2.5500000000000003,
+            "damage": 27.963061462368053,
+            "sites": 8,
+            "cash": [
+              1.23,
+              0.33,
+              0.33,
+              0.33,
+              0.33
+            ],
+            "damage_year": [
+              5.579506347115247,
+              5.327686196913999,
+              5.819295144402355,
+              5.567474994201108,
+              5.669098779735345
+            ],
+            "new_sites": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "cash"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                }
+              ]
+            }
+          },
+          {
+            "total": 78.49068108769427,
+            "spend": 7.260000000000005,
+            "damage": 71.23068108769426,
+            "sites": 22,
+            "cash": [
+              1.3200000000000007,
+              1.4850000000000008,
+              1.4850000000000008,
+              1.4850000000000008,
+              1.4850000000000008
+            ],
+            "damage_year": [
+              14.476775892235816,
+              13.508443845221352,
+              14.754927143130582,
+              14.116432638694647,
+              14.374101568411872
+            ],
+            "new_sites": [
+              20,
+              2,
+              0,
+              0,
+              0
+            ],
+            "financed": [
+              20,
+              2,
+              0,
+              0,
+              0
+            ],
+            "pass_year": null,
+            "talks": [],
+            "plan": {
+              "name": "Intelligence paid in 2027",
+              "diplomacy": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pass_start": null,
+              "pass_terms": "cash",
+              "sites": [
+                {
+                  "cell": "Y5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z5",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "Z6",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "J9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K9",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K11",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "K12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "L12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AC3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD3",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "AD4",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E12",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "F13",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "C14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "E14",
+                  "year": 0,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D15",
+                  "year": 1,
+                  "mode": "terms"
+                },
+                {
+                  "cell": "D9",
+                  "year": 1,
+                  "mode": "terms"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

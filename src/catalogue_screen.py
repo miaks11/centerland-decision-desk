@@ -34,6 +34,16 @@ def screen():
              avoidance_required=saved+spend, share_of_unprotected_loss=(saved+spend)/baseline)
         for spend in (3.,5.,7.5)
     ]
+    # A fixed portfolio with central damage D costs S + kD at risk scale k.
+    # The best civil bill is a minimum of such lines and is concave in k.
+    # The difference is convex, so its maximum is attained at an endpoint.
+    low, high = .5, 1.5
+    for row in thresholds:
+        limits = [(study['benchmarks'][case] - row['spend']) / k
+                  for case, k in [('Half', low), ('High', high)]]
+        row['loss_limit_at_half'], row['loss_limit_at_high'] = limits
+        row['central_loss_limit_entire_band'] = min(limits)
+        row['binding_multiplier'] = (low, high)[limits.index(min(limits))]
     assert sum(not row['feasible_cash_now'] for row in rows) == 1
     assert thresholds[-1]['residual_limit'] < reference['damage']
     return dict(reference_total=reference['total'], unprotected_damage=baseline, rows=rows,

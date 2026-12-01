@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "count": 16,
+  "checks": [
+    "offline schedule and cost match exact central model",
+    "live 32-state loss distribution reconciles to the analytical mean",
+    "live half-risk search selects eight and reconciles to full scenario optimum",
+    "funded report and gross value are distinguished in the published scenario",
+    "decision-timing reference scenarios show the effect of signed contracts",
+    "changing a credibility grade recomputes source weight",
+    "manual zero conflict risk changes choice to no investment",
+    "logarithmic pooling reconciles to Python",
+    "map includes all regions and corrected rural overlap",
+    "clicking the map shows the official D13 hazard",
+    "published and live distributions are labelled and displayed",
+    "CSV export contains the five visible ledger rows",
+    "mobile viewport has no horizontal page overflow",
+    "local exact service reaches the independently reconciled baseline",
+    "custom prices, severity, risk preferences, oil and health solve within budget; full model bounds browser menu",
+    "no JavaScript runtime errors"
+  ]
+}

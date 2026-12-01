@@ -1,0 +1,338 @@
+cell,review,land_reviewed,land_colour_mode,land_matching_samples,land_classified_samples,zone_reviewed,zone_colour_mode,zone_matching_samples,zone_classified_samples
+J1,mapped,Rural,Rural,87,101,Very low,Very low,94,94
+K1,mapped,Rural,Rural,195,196,Very low,Very low,165,165
+L1,thin border / inferred,Rural,Rural,10,11,Very low,Very low,6,6
+M1,mapped,Rural,Rural,193,200,Low,Low,225,225
+N1,mapped,Rural,Rural,785,789,Low,Low,810,810
+O1,mapped,Rural,Rural,118,121,Low,Low,103,103
+AA1,thin border / inferred,Mountain,,0,0,Very high,,0,0
+I2,thin border / inferred,River,River,5,9,Water overlay,Water overlay,6,6
+J2,mapped,Forest,Forest,945,961,Very low,Very low,970,970
+K2,mapped,Forest,Forest,1049,1049,Very low,Very low,1056,1056
+L2,mapped,Forest,Forest,919,945,Very low,Very low,907,907
+M2,mapped,Forest,Forest,1056,1056,Low,Low,1056,1056
+N2,mapped,Forest,Forest,1056,1056,Low,Low,1056,1056
+O2,mapped,Rural,Rural,952,955,Low,Low,938,940
+P2,mapped,Rural,Rural,75,80,Low,Low,59,69
+S2,thin border / inferred,Mountain,Rural,0,1,Medium,,0,0
+T2,mapped,Mountain,Mountain,158,293,Medium,Medium,447,449
+U2,mapped,Mountain,Rural,89,319,Medium,Medium,479,484
+V2,mapped,Mountain,Rural,17,61,Medium,Medium,75,75
+W2,thin border / inferred,Mountain,,0,0,Medium,,0,0
+X2,mapped,Mountain,Rural,0,13,Medium,Medium,27,28
+Y2,mapped,Forest,Forest,319,353,Very high,Very high,339,339
+Z2,mapped,Forest,Rural,114,627,Very high,Very high,724,724
+AA2,mapped,Mountain,Mountain,438,724,Very high,Very high,1003,1003
+AB2,mapped,Mountain,Mountain,234,374,Very high,Very high,447,447
+AC2,thin border / inferred,Mountain,Industrial,0,2,Very high,,0,0
+H3,mapped,Rural,Rural,200,206,Very low,Very low,215,215
+I3,mapped,River,River,685,701,Water overlay,Water overlay,697,697
+J3,mapped,Rural,Rural,978,978,Very low,Very low,1056,1056
+K3,mapped,Rural,Rural,979,979,Very low,Very low,1056,1056
+L3,mapped,Rural,Rural,981,981,Very low,Very low,1024,1024
+M3,mapped,Forest,Forest,1056,1056,Low,Low,1056,1056
+N3,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+O3,mapped,Rural,Rural,1056,1056,Low,Low,992,992
+P3,mapped,Airport,Airport,234,399,Low,Low,208,354
+Q3,mapped,Airport,Airport,18,33,Low,Low,19,26
+R3,mapped,Mountain,Rural,10,141,Low,Low,221,221
+S3,mapped,Mountain,Mountain,311,620,Medium,Medium,882,916
+T3,mapped,Mountain,Mountain,809,927,Medium,Medium,1056,1056
+U3,mapped,Mountain,Mountain,694,831,Medium,Medium,1056,1056
+V3,mapped,Mountain,Mountain,533,779,Medium,Medium,1056,1056
+W3,mapped,Mountain,Mountain,467,695,Medium,Medium,856,884
+X3,mapped,Mountain,Rural,223,638,Medium,Medium,1049,1049
+Y3,mapped,Forest,Rural,168,981,Very high,Very high,992,992
+Z3,mapped,Forest,Rural,78,894,Very high,Very high,1024,1024
+AA3,mapped,Mountain,Mountain,424,794,Very high,Very high,1023,1023
+AB3,mapped,Mountain,Mountain,799,899,Very high,Very high,928,928
+AC3,mapped,City,City,848,848,Very high,Very high,818,818
+AD3,mapped,City,City,67,98,Very high,Very high,69,91
+H4,mapped,Rural,Rural,762,791,Very low,Very low,827,827
+I4,mapped,Bridge,River,297,924,High,High,544,544
+J4,mapped,Forest,Forest,947,1014,Very low,Very low,1018,1018
+K4,mapped,Mountain,Rural,0,1003,Very low,Very low,1056,1056
+L4,mapped,Rural,Rural,959,959,Very low,Very low,1025,1025
+M4,mapped,Rural,Rural,1056,1056,Low,Low,1023,1056
+N4,mapped,Rural,Rural,1056,1056,Low,Low,1023,1056
+O4,mapped,Rural,Rural,891,994,Low,Low,800,841
+P4,mapped,Rural,Rural,755,877,Low,Low,762,783
+Q4,mapped,Mountain,Rural,27,643,Low,Low,775,835
+R4,mapped,Mountain,Rural,343,694,Low,Low,1024,1024
+S4,mapped,Mountain,Mountain,624,829,Medium,Medium,1024,1056
+T4,mapped,Mountain,Mountain,675,834,Medium,Medium,925,955
+U4,mapped,Mountain,Mountain,687,905,Medium,Medium,759,787
+V4,mapped,Mountain,Mountain,602,838,Medium,Medium,972,1001
+W4,mapped,Mountain,Mountain,447,746,Medium,Medium,1024,1056
+X4,mapped,Mountain,Rural,113,602,Medium,Medium,1054,1056
+Y4,mapped,Forest,Forest,602,995,Very high,Very high,961,961
+Z4,mapped,Forest,Forest,743,966,Very high,Very high,992,992
+AA4,mapped,Mountain,Rural,0,641,Very high,Very high,1024,1024
+AB4,mapped,Mountain,Rural,1,491,Very high,Very high,992,992
+AC4,mapped,Mountain,Rural,13,636,Very high,Very high,850,864
+AD4,mapped,City,City,760,928,Very high,Very high,680,705
+AE4,mapped,Forest,Forest,542,587,Very high,Very high,526,532
+AF4,mapped,Rural,Rural,11,13,Very high,Very high,9,9
+G5,mapped,Rural,Rural,26,30,Very low,Very low,33,33
+H5,mapped,River,River,868,955,Water overlay,Water overlay,865,884
+I5,mapped,River,River,674,842,Water overlay,Water overlay,652,680
+J5,mapped,Rural,Rural,853,938,Very low,Very low,892,892
+K5,mapped,Mountain,Rural,0,956,Very low,Very low,1056,1056
+L5,mapped,Rural,Rural,1000,1000,Very low,Very low,1024,1024
+M5,mapped,City,City,1056,1056,Low,Low,990,1056
+N5,mapped,City,City,341,477,Low,Low,318,408
+O5,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+P5,mapped,Forest,Forest,860,1026,Low,Low,1056,1056
+Q5,mapped,Forest,Rural,45,742,Low,Low,1024,1056
+R5,mapped,Mountain,Mountain,693,862,Low,Low,1024,1024
+S5,mapped,Mountain,Rural,319,661,Medium,Medium,992,1024
+T5,mapped,Reservoir,Reservoir,1056,1056,Medium,Medium,988,1051
+U5,mapped,Reservoir,Reservoir,477,632,Medium,Medium,274,420
+V5,mapped,Reservoir,Reservoir,1056,1056,Medium,Medium,900,989
+W5,mapped,Mountain,Rural,1,702,Medium,Medium,1024,1056
+X5,mapped,Rural,Rural,867,867,Medium,Medium,992,1056
+Y5,mapped,Industrial,Industrial,1056,1056,Very high,Very high,930,930
+Z5,mapped,Industrial,Industrial,436,527,Very high,Very high,282,337
+AA5,mapped,Forest,Forest,1056,1056,Very high,Very high,1023,1023
+AB5,mapped,Forest,Forest,1056,1056,Very high,Very high,1023,1023
+AC5,mapped,Forest,Forest,1056,1056,Very high,Very high,1022,1022
+AD5,mapped,Forest,Forest,1056,1056,Very high,Very high,992,992
+AE5,mapped,Forest,Forest,1024,1024,Very high,Very high,1024,1024
+AF5,mapped,Rural,Rural,748,759,Very high,Very high,719,721
+F6,mapped,Forest,Forest,117,145,High,High,140,151
+G6,mapped,River,River,1046,1047,Water overlay,Water overlay,1052,1052
+H6,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+I6,mapped,Rural,Rural,1056,1056,Very low,Very low,1024,1024
+J6,mapped,City,City,348,497,Very low,Very low,433,433
+K6,mapped,Rural,Rural,1030,1030,Very low,Very low,1056,1056
+L6,mapped,Rural,Rural,1015,1015,Very low,Very low,1024,1024
+M6,mapped,Rural,Rural,956,998,Low,Low,976,978
+N6,mapped,City,City,735,949,Low,Low,723,765
+O6,mapped,Rural,Rural,992,1030,Low,Low,980,990
+P6,mapped,Rural,Rural,948,948,Low,Low,1051,1056
+Q6,mapped,Forest,Rural,251,947,Low,Low,1024,1056
+R6,mapped,Mountain,Rural,0,685,Low,Low,1024,1024
+S6,mapped,Rural,Rural,847,847,Medium,Medium,992,1024
+T6,mapped,Industrial,Industrial,1056,1056,Medium,Medium,1021,1054
+U6,mapped,Industrial,Industrial,440,548,Medium,Medium,302,398
+V6,mapped,Industrial,Industrial,1056,1056,Medium,Medium,988,1056
+W6,mapped,Rural,Rural,942,942,Medium,Medium,1024,1056
+X6,mapped,Rural,Rural,998,998,Medium,Medium,1056,1056
+Y6,mapped,Rural,Rural,954,1016,Very high,Very high,821,836
+Z6,mapped,Industrial,Industrial,839,959,Very high,Very high,696,749
+AA6,mapped,Rural,Rural,878,923,Very high,Very high,930,946
+AB6,mapped,Forest,Forest,906,946,Very high,Very high,1023,1023
+AC6,mapped,Rural,Rural,762,772,Very high,Very high,1024,1024
+AD6,mapped,Forest,Forest,984,1005,Very high,Very high,1024,1024
+AE6,mapped,Forest,Forest,995,1006,Very high,Very high,1007,1007
+AF6,mapped,Rural,Rural,136,143,Very high,Very high,105,107
+B7,mapped,Rural,Rural,82,87,High,High,96,120
+C7,mapped,Rural,Rural,51,58,High,High,59,86
+D7,thin border / inferred,Forest,Industrial,4,17,High,High,10,18
+E7,mapped,Rural,Rural,366,374,High,High,399,423
+F7,mapped,Rural,Rural,899,909,High,High,945,956
+G7,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+H7,mapped,Rural,Rural,1054,1054,Very low,Very low,1056,1056
+I7,mapped,Rural,Rural,1056,1056,Very low,Very low,1056,1056
+J7,mapped,Rural,Rural,797,955,Very low,Very low,777,777
+K7,mapped,Forest,Forest,1043,1044,Very low,Very low,1056,1056
+L7,mapped,Forest,Forest,563,1047,Very low,Very low,1024,1024
+M7,mapped,Rural,Rural,988,988,Low,Low,1054,1056
+N7,mapped,Rural,Rural,1056,1056,Low,Low,1023,1056
+O7,mapped,Rural,Rural,1056,1056,Low,Low,992,992
+P7,mapped,City,City,1056,1056,Low,Low,1021,1056
+Q7,mapped,City,City,1056,1056,Low,Low,961,1024
+R7,mapped,Rural,Rural,973,973,Low,Low,1024,1024
+S7,mapped,Rural,Rural,1006,1006,Medium,Medium,1023,1056
+T7,mapped,Rural,Rural,1056,1056,Medium,Medium,960,962
+U7,mapped,River,River,779,912,Water overlay,Water overlay,737,766
+V7,mapped,Rural,Rural,1056,1056,Medium,Medium,990,991
+W7,mapped,Rural,Rural,1056,1056,Medium,Medium,1024,1056
+X7,mapped,Rural,Rural,1056,1056,Medium,Medium,1056,1056
+Y7,mapped,Rural,Rural,1056,1056,Very high,Very high,960,960
+Z7,mapped,Rural,Rural,986,986,Very high,Very high,960,960
+AA7,mapped,Mountain,Rural,8,746,Very high,Very high,1023,1023
+AB7,mapped,Mountain,Rural,286,653,Very high,Very high,992,992
+AC7,mapped,Mountain,Mountain,449,690,Very high,Very high,1024,1024
+AD7,mapped,Forest,Rural,74,759,Very high,Very high,1024,1024
+AE7,mapped,Forest,Forest,317,475,Very high,Very high,438,439
+A8,mapped,Rural,Rural,13,16,High,High,21,25
+B8,mapped,Forest,Forest,1028,1037,High,High,1003,1006
+C8,mapped,Rural,Rural,1056,1056,High,High,1056,1056
+D8,mapped,Rural,Rural,1056,1056,High,High,1056,1056
+E8,mapped,Rural,Rural,1056,1056,High,High,1056,1056
+F8,mapped,Rural,Rural,1030,1047,High,High,1028,1028
+G8,mapped,Bridge,River,330,924,High,High,558,558
+H8,mapped,Rural,Rural,1025,1051,Very low,Very low,1022,1022
+I8,mapped,Rural,Rural,1056,1056,Very low,Very low,1056,1056
+J8,mapped,Rural,Rural,1056,1056,Very low,Very low,1056,1056
+K8,mapped,Rural,Rural,962,962,Very low,Very low,1056,1056
+L8,mapped,Forest,Forest,744,1042,Very low,Very low,1024,1024
+M8,mapped,Rural,Rural,958,958,Low,Low,1056,1056
+N8,mapped,Rural,Rural,1056,1056,Low,Low,992,992
+O8,mapped,City,City,1056,1056,Low,Low,990,990
+P8,mapped,City,City,341,488,Low,Low,376,477
+Q8,mapped,City,City,1056,1056,Low,Low,1024,1056
+R8,mapped,City,City,1056,1056,Low,Low,960,960
+S8,mapped,Rural,Rural,1056,1056,Low,Low,1024,1056
+T8,mapped,Rural,Rural,1024,1051,Low,Low,954,954
+U8,mapped,Bridge,River,330,925,High,High,577,577
+V8,mapped,Bridge,River,330,924,High,High,592,592
+W8,mapped,Rural,Rural,1032,1049,High,High,950,1014
+X8,mapped,City,City,1056,1056,High,High,990,1056
+Y8,mapped,City,City,1056,1056,High,High,900,964
+Z8,mapped,Rural,Rural,961,961,High,High,1024,1024
+AA8,mapped,Mountain,Rural,27,732,High,High,992,992
+AB8,mapped,Mountain,Mountain,450,720,Medium,Medium,1024,1056
+AC8,mapped,Mountain,Mountain,756,914,Medium,Medium,1056,1056
+AD8,mapped,Mountain,Rural,308,724,Medium,Medium,1024,1024
+AE8,mapped,Mountain,Rural,0,47,Medium,Medium,21,26
+A9,mapped,Rural,Rural,379,386,High,High,403,419
+B9,mapped,Rural,Rural,1056,1056,High,High,1024,1024
+C9,mapped,Rural,Rural,1056,1056,High,High,1024,1025
+D9,mapped,Industrial,Industrial,802,833,High,High,689,752
+E9,mapped,Industrial,Industrial,795,824,High,High,657,766
+F9,mapped,Rural,Rural,879,1000,High,High,829,850
+G9,mapped,River,River,665,826,Water overlay,Water overlay,659,700
+H9,mapped,River,River,809,904,Water overlay,Water overlay,792,814
+I9,mapped,Rural,Rural,1056,1056,Very low,Very low,1024,1024
+J9,mapped,Industrial,Industrial,825,862,Very high,Very high,703,729
+K9,mapped,Industrial,Industrial,806,845,Very high,Very high,710,739
+L9,mapped,Rural,Rural,1002,1004,Very low,Very low,1024,1024
+M9,mapped,Rural,Rural,1014,1014,Low,Low,1056,1056
+N9,mapped,Rural,Rural,1056,1056,Low,Low,992,992
+O9,mapped,City,City,1009,1034,Low,Low,996,1004
+P9,mapped,City,City,734,939,Low,Low,704,756
+Q9,mapped,Rural,Rural,1028,1044,Low,Low,962,993
+R9,mapped,Rural,Rural,1056,1056,Low,Low,1022,1023
+S9,mapped,Rural,Rural,1056,1056,Low,Low,1024,1056
+T9,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+U9,mapped,Rural,Rural,655,854,Low,Low,479,514
+V9,mapped,River,River,194,365,Water overlay,Water overlay,158,199
+W9,mapped,City,City,575,575,High,High,513,560
+X9,mapped,City,City,1015,1015,High,High,993,996
+Y9,mapped,City,City,344,468,High,High,287,371
+Z9,mapped,City,City,1056,1056,High,High,930,961
+AA9,mapped,Rural,Rural,830,830,High,High,992,992
+AB9,mapped,Forest,Rural,10,744,Medium,Medium,1024,1056
+AC9,mapped,Mountain,Mountain,668,839,Medium,Medium,1055,1055
+AD9,mapped,Mountain,Mountain,391,659,Medium,Medium,794,794
+A10,mapped,Forest,Forest,882,909,High,High,889,905
+B10,mapped,Forest,Forest,1056,1056,High,High,1026,1026
+C10,mapped,Forest,Forest,1056,1056,High,High,1056,1056
+D10,mapped,Rural,Rural,833,975,High,High,768,807
+E10,mapped,Rural,Rural,812,962,High,High,767,805
+F10,mapped,Rural,Rural,1056,1056,High,High,1056,1056
+G10,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+H10,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+I10,mapped,River,River,1056,1056,Water overlay,Water overlay,1024,1024
+J10,mapped,Rural,Rural,820,946,Low,Low,760,791
+K10,mapped,Rural,Rural,824,972,Medium,Medium,768,802
+L10,mapped,Rural,Rural,1056,1056,Medium,Medium,1056,1056
+M10,mapped,Rural,Rural,1056,1056,Medium,Medium,1056,1056
+N10,mapped,Rural,Rural,1056,1056,Medium,Medium,1052,1052
+O10,mapped,Rural,Rural,1056,1056,Medium,Medium,990,1056
+P10,mapped,Rural,Rural,1056,1056,Medium,Medium,990,1056
+Q10,mapped,Rural,Rural,1056,1056,Medium,Medium,1024,1056
+R10,mapped,Forest,Forest,1056,1056,Medium,Medium,1056,1056
+S10,mapped,Forest,Forest,1056,1056,Medium,Medium,1024,1056
+T10,mapped,Rural,Rural,882,890,Medium,Medium,836,838
+U10,thin border / inferred,Forest,Forest,4,8,Medium,,0,0
+X10,thin border / inferred,City,Rural,0,10,High,Very low,0,11
+Y10,mapped,City,City,129,314,High,High,130,182
+Z10,mapped,Rural,Rural,886,920,High,High,834,906
+AA10,mapped,Rural,Rural,951,951,High,High,992,992
+AB10,mapped,Forest,Rural,275,909,Medium,Medium,1024,1056
+AC10,mapped,Forest,Rural,0,659,Medium,Medium,1056,1056
+AD10,mapped,Mountain,Mountain,292,410,Medium,Medium,414,418
+A11,mapped,Rural,Rural,880,885,High,High,871,885
+B11,mapped,Rural,Rural,1056,1056,High,High,992,992
+C11,mapped,Airport,Airport,992,1056,High,High,960,1022
+D11,mapped,Airport,Airport,309,473,High,High,320,407
+E11,mapped,Airport,Airport,1023,1056,High,High,930,1021
+F11,mapped,Rural,Rural,1056,1056,High,High,1024,1024
+G11,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+H11,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+I11,mapped,River,River,1056,1056,Water overlay,Water overlay,992,992
+J11,mapped,Rural,Rural,1056,1056,Low,Low,1024,1056
+K11,mapped,Industrial,Industrial,1056,1056,Very high,Very high,960,960
+L11,mapped,Rural,Rural,1056,1056,Medium,Medium,1022,1023
+M11,mapped,Rural,Rural,1056,1056,Medium,Medium,1023,1023
+N11,mapped,Rural,Rural,1056,1056,Medium,Medium,961,962
+O11,mapped,Industrial,Industrial,1056,1056,Medium,Medium,990,993
+P11,mapped,Industrial,Industrial,440,526,Medium,Medium,269,350
+Q11,mapped,Rural,Rural,1056,1056,Medium,Medium,993,1026
+R11,mapped,Forest,Forest,1056,1056,Medium,Medium,1055,1056
+S11,mapped,Forest,Forest,1055,1056,Medium,Medium,1021,1047
+T11,mapped,Forest,Forest,169,190,Medium,Medium,134,136
+Z11,thin border / inferred,Rural,,0,0,High,,0,0
+AA11,mapped,Forest,Forest,292,328,High,High,269,286
+AB11,mapped,Forest,Forest,385,790,Medium,Medium,829,861
+AC11,mapped,Mountain,Rural,249,522,Medium,Medium,728,730
+AD11,thin border / inferred,Mountain,Rural,12,36,Medium,Medium,29,29
+A12,mapped,Rural,Rural,654,661,High,High,674,692
+B12,mapped,Rural,Rural,1056,1056,High,High,1024,1028
+C12,mapped,Rural,Rural,927,1005,High,High,803,834
+D12,mapped,Capital,Capital,759,911,High,High,757,794
+E12,mapped,Capital,Capital,858,968,High,High,781,891
+F12,mapped,Rural,Rural,1056,1056,High,High,1052,1052
+G12,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+H12,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+I12,mapped,River,River,1056,1056,Water overlay,Water overlay,1024,1024
+J12,mapped,Rural,Rural,1056,1056,Low,Low,1024,1056
+K12,mapped,Industrial,Industrial,429,499,Very high,Very high,376,424
+L12,mapped,Industrial,Industrial,1056,1056,Very high,Very high,900,900
+M12,mapped,Rural,Rural,1056,1056,Medium,Medium,1056,1056
+N12,mapped,Rural,Rural,1056,1056,Medium,Medium,1052,1052
+O12,mapped,Rural,Rural,1042,1043,Medium,Medium,917,919
+P12,mapped,Industrial,Industrial,516,639,Medium,Medium,386,440
+Q12,mapped,Industrial,Industrial,1011,1011,Medium,Medium,936,968
+R12,mapped,Rural,Rural,581,589,Medium,Medium,560,567
+S12,mapped,Rural,Rural,97,105,Medium,Medium,87,93
+AB12,thin border / inferred,Mountain,Industrial,0,1,Medium,,0,0
+AC12,thin border / inferred,Mountain,Rural,2,5,Medium,,0,0
+A13,mapped,Rural,Rural,412,420,High,High,440,453
+B13,mapped,Rural,Rural,1056,1056,High,High,1024,1024
+C13,mapped,Capital,Capital,1056,1056,High,High,1024,1056
+D13,mapped,Capital,Capital,362,506,High,High,382,465
+E13,mapped,Capital,Capital,1056,1056,High,High,1056,1056
+F13,mapped,Capital,Capital,1025,1025,High,High,941,983
+G13,mapped,Bridge,River,297,891,High,High,612,612
+H13,mapped,Bridge,River,297,891,High,High,623,623
+I13,mapped,Rural,Rural,1028,1047,Low,Low,1033,1033
+J13,mapped,Rural,Rural,931,1011,Low,Low,872,882
+K13,mapped,Rural,Rural,807,960,Medium,Medium,730,781
+L13,mapped,Rural,Rural,929,1013,Medium,Medium,872,882
+M13,mapped,Rural,Rural,1022,1027,Medium,Medium,1020,1020
+N13,mapped,Rural,Rural,612,618,Medium,Medium,594,598
+O13,mapped,Rural,Rural,70,74,Medium,Medium,61,63
+Q13,thin border / inferred,Rural,Industrial,0,2,Medium,,0,0
+A14,thin border / inferred,Rural,Rural,4,7,High,,0,0
+B14,mapped,Rural,Rural,440,453,High,High,471,490
+C14,mapped,Capital,Capital,1053,1053,High,High,960,990
+D14,mapped,Capital,Capital,747,934,High,High,745,763
+E14,mapped,Capital,Capital,1048,1048,High,High,924,988
+F14,mapped,Rural,Rural,890,895,High,High,1040,1040
+G14,mapped,River,River,689,843,Water overlay,Water overlay,656,705
+H14,mapped,Rural,Rural,747,921,Low,Low,612,648
+I14,mapped,Rural,Rural,1049,1053,Low,Low,1056,1056
+J14,mapped,Forest,Forest,1056,1056,Low,Low,1056,1056
+K14,mapped,Forest,Forest,590,623,Medium,Medium,547,547
+L14,mapped,Rural,Industrial,0,1,Medium,,0,0
+M14,thin border / inferred,Rural,,0,0,Medium,,0,0
+C15,mapped,Mountain,Rural,0,202,High,High,237,252
+D15,mapped,Capital,Capital,997,997,High,High,957,960
+E15,mapped,Mountain,Rural,289,683,High,High,1024,1026
+F15,mapped,Mountain,Rural,195,645,High,High,1056,1056
+G15,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+H15,mapped,River,River,1056,1056,Water overlay,Water overlay,1056,1056
+I15,mapped,Rural,Rural,1056,1056,Low,Low,1056,1056
+J15,mapped,Rural,Rural,1056,1056,Low,Low,1055,1055
+K15,mapped,Forest,Forest,254,285,Medium,Medium,223,223
+D16,thin border / inferred,Mountain,Mountain,16,31,High,High,25,30
+E16,mapped,Mountain,Mountain,328,413,High,High,487,502
+F16,mapped,Mountain,Mountain,412,741,High,High,946,959
+G16,mapped,Mountain,Rural,18,542,Low,Low,759,759
+H16,mapped,River,River,485,500,Water overlay,Water overlay,497,497
+I16,mapped,River,River,210,227,Water overlay,Water overlay,203,203
+J16,mapped,Rural,Rural,8,12,Low,Low,7,7

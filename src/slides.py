@@ -37,25 +37,28 @@ def mk():
     pg.new(INK)
     txt(pg,41,28,'BARTLEY & ASSOCIATES   /   ECONOMICS WORLD CUP FINALS   /   2027–31',10,'Bold','#B9DBCA')
     txt(pg,39,76,'Centerland Decision Desk',45,'Times-Roman',WHITE)
-    pg.para(41,104,'How should Centerland protect its economy within five annual budgets? Our Python decision system tests when to start civilian works, how to pay and what to do when forecasts or budgets change.',876,15.2,19,'Body',WHITE)
+    pg.para(41,104,'How can Centerland limit war damage on $1.50bn a year? Our Python tool uses the official 334-region map to compare where to invest, when work starts and how to pay.',876,15.2,19,'Body',WHITE)
     txt(pg,41,155,'The working application after a Python solve',15,'Bold','#B9DBCA')
     pic(pg,'assets/dashboard-public.png',41,168,446,314)
     for dx,dy,n in [(93,169,'1'),(172,88,'2'),(390,271,'3')]:
         pg.rect(41+dx,168+dy,13,13,GOLD)
         txt(pg,47.5+dx,177.7+dy,n,8.5,'Bold',INK,'center')
     txt(pg,41,499,'1  Set risk and budgets     2  Solve in Python     3  Read the ledger',10.7,'Bold','#D3E5DB')
-    txt(pg,515,155,'When the first budget falls, timing pays',19.2,'Times-Roman',WHITE)
-    pg.para(515,179,'Stress test: $1.25bn in 2027, then $1.50bn a year. Same risk, same hospital funding, same investment options.',399,12.4,16,'Body',WHITE)
+    txt(pg,515,155,'RECOMMENDATION AT THE OFFICIAL BUDGET',10.6,'Bold','#B9DBCA')
+    txt(pg,514,199,'$8.96bn',39,'Times-Roman',WHITE)
+    pg.para(515,219,'Expected five-year net saving versus no action. Finance 22 sites in 2027 and keep the hospital budget intact.',399,12.4,16,'Body',WHITE)
+    pg.rule(515,250,908,250,'#4D7470',.8)
     shock=json.loads((OUT/'budget_benchmarks.json').read_text())[3]
+    txt(pg,515,270,'FINDING 1 OF 3   /   WHEN TIMING PAYS',10.6,'Bold','#B9DBCA')
+    txt(pg,514,309,f"${round(shock['gain']*1000)}m less",34,'Times-Roman',GOLD)
+    pg.para(515,329,'If the 2027 budget falls to $1.25bn and returns to $1.50bn, allowing later starts lowers cost at the same risk and hospital funding.',399,12.4,16,'Body',WHITE)
     cols=[257,136]
-    pg.rect(515,226,sum(cols),70.5,PAPER)
-    pg.table(515,226,['Civil policy','Five-year cost'],[
+    pg.rect(515,362,sum(cols),66,PAPER)
+    pg.table(515,362,['Civil policy','Five-year cost'],[
         ['Best with all site starts in 2027',cash(shock['early']['cost'],3)],
-        ['Decision Desk can start sites later',cash(shock['full']['cost'],3)]],cols,23.5,12,highlight=(1,),right=(1,))
-    txt(pg,515,320,'Five-year cost = public spending + expected damage',10.2,'Body','#D3E5DB')
-    txt(pg,514,367,f"${round(shock['gain']*1000)}m less",34,'Times-Roman',GOLD)
-    pg.para(515,388,'Start 18 sites now and three next year. The best 2027-only site schedule starts nine and pays for four years of talks. Under the original budget, both approaches tie.',398,12.8,16,'Body',WHITE)
-    pg.para(515,453,'Original budget: finance 22 sites. Save $8.96bn in expected cost against no action and keep the hospital allocation in full.',399,12,16,'Body','#D3E5DB')
+        ['Decision Desk can start sites later',cash(shock['full']['cost'],3)]],cols,22,12,highlight=(1,),right=(1,))
+    txt(pg,515,444,'Five-year cost = public spending + expected damage',10.2,'Body','#D3E5DB')
+    pg.para(515,467,'Start 18 sites in 2027 and three in 2028 under the cut. At the official budget the two methods tie.',399,12.3,16,'Body',WHITE)
     pg.rule(41,509,918,509,'#4D7470',.8)
     txt(pg,41,527,'EWC case inputs. Entrant set the research priorities and requested revisions. ChatGPT assisted substantially with analysis, code, tests and writing.',9.5,'Body','#D3E5DB')
     txt(pg,920,527,'1 / 10',9,'Bold','#D3E5DB','right')
@@ -158,11 +161,11 @@ def mk():
     pg.rule(464,145,464,430,LINE,1)
     take(pg,'Reinforcing the closed refinery is a separate choice. If both refinery cells retain less than 83.3% of mapped industrial value, a bridge gives the higher marginal return.',450)
     bottom(pg,7,'Case pp. 13, 15–19, 27, 34 and 36. The fiscal oil comparison excludes unpriced environmental and restart effects.')
-    new(pg,'Q1 & Q6   /   Value of intelligence','Perfect intelligence justifies a $114m bid from this budget',
+    new(pg,'Q1 & Q6   /   Finding 2 of 3   /   Buying better information','A perfect risk report is worth at most $114m from the budget',
         'Before contracts are signed, a report identifies a low- or high-risk future. These two scenarios are equally likely, with half or 1.5 times the central war probabilities.')
     txt(pg,42,154,'Value of a report before the 2027 decision',19,'Times-Roman')
     txt(pg,44,178,'Report accuracy',10.5,'Bold',MUTED)
-    for x,col,lab in [(146,TEAL,'Gross decision value'),(303,RUST,'Fee from 2027 budget')]:
+    for x,col,lab in [(146,TEAL,'Value if the report is free'),(303,RUST,'Maximum fee in 2027')]:
         pg.rect(x,169,10,9,col);txt(pg,x+15,178,lab,10.4,'Body',MUTED)
     xx,span=152,294
     for i,rec in enumerate(funds['results']):
@@ -172,15 +175,15 @@ def mk():
             amount=1000*rec[key];length=span*amount/220
             pg.rect(xx,y+j*17,max(length,1),10,col)
             txt(pg,xx+length+5,y+9+j*17,f'${amount:.0f}m',10.4,'Bold',col)
-    txt(pg,44,409,'Gross value assumes a free signal before any purchases.',10.6,'Body',MUTED)
+    txt(pg,44,409,'The free-report value assumes no purchases have been made.',10.6,'Body',MUTED)
     txt(pg,505,154,'Why the price changes',20,'Times-Roman')
     pg.para(505,182,'At 80% accuracy, even a low signal leaves risk at 70% of central. The plan changes just below 69.9%, so the report changes no purchase.',404,12.9,17)
     pg.para(505,249,'A perfect low signal saves $411m by switching to eight sites. A high signal changes nothing. With equal chances, gross value is $205m.',404,12.9,17)
     pg.para(505,316,'At a $114m fee, the high-risk plan can start 21 sites now and one next year. A higher fee delays another site. The lost protection makes buying the report uneconomic.',404,12.9,17)
     take(pg,'A 90%-accurate report can justify a $23m fee from the existing budget. Even perfect identification of the risk scenario justifies at most $114m from that budget.',450)
     bottom(pg,8,'Hypothetical signal accuracy applies to the risk scenario. Actual war remains uncertain. Each branch pays the fee up front and keeps the hospital allocation.')
-    new(pg,'Q4 & Q6   /   Adaptive procurement','Leaving room in the budget can make later information useful','In 2027 the ministry must make one decision before learning which future it faces. In 2028 it can revise new purchases. Existing instalments remain due in both futures.')
-    txt(pg,42,155,'One adaptive plan that beats signing all 22 now',19,'Times-Roman')
+    new(pg,'Q4 & Q6   /   Finding 3 of 3   /   Keeping options open','Leaving room to buy later can save $41m','In 2027 the ministry must make one decision before learning which future it faces. In 2028 it can revise new purchases. Existing instalments remain due in both futures.')
+    txt(pg,42,155,'What to buy before and after the report',19,'Times-Roman')
     pg.para(42,180,'With a perfect January 2028 signal and later risk at 0.2× or 1.8× central, the model stages the purchases below.',435,12.5,17)
     pg.rect(42,222,432,60,LIGHT)
     txt(pg,54,243,'2027   /   Before the signal',13.5,'Bold')

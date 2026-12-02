@@ -37,28 +37,27 @@ def mk():
     pg.new(INK)
     txt(pg,41,28,'BARTLEY & ASSOCIATES   /   ECONOMICS WORLD CUP FINALS   /   2027–31',10,'Bold','#B9DBCA')
     txt(pg,39,76,'Centerland Decision Desk',45,'Times-Roman',WHITE)
-    pg.para(41,104,'Software built for this case combines five forecasts, 334 official planner regions and five annual budgets. The browser previews 2027 purchases. Python also tests later starts and payment terms.',876,15.2,19,'Body',WHITE)
+    pg.para(41,104,'How should Centerland protect its economy within five annual budgets? Our Python decision system tests when to start civilian works, how to pay and what to do when forecasts or budgets change.',876,15.2,19,'Body',WHITE)
     txt(pg,41,155,'The working application after a Python solve',15,'Bold','#B9DBCA')
     pic(pg,'assets/dashboard-public.png',41,168,446,314)
     for dx,dy,n in [(93,169,'1'),(172,88,'2'),(390,271,'3')]:
         pg.rect(41+dx,168+dy,13,13,GOLD)
         txt(pg,47.5+dx,177.7+dy,n,8.5,'Bold',INK,'center')
     txt(pg,41,499,'1  Set risk and budgets     2  Solve in Python     3  Read the ledger',10.7,'Bold','#D3E5DB')
-    txt(pg,515,155,'Can a simple rule match the software?',19.2,'Times-Roman',WHITE)
-    pg.para(515,179,'Rank sites by expected loss and finance the worthwhile ones up to the annual cap. Compare both methods under the same forecast.',399,12.4,16,'Body',WHITE)
-    low=info['early'][-1]['branches'][0]
-    fixed_half=C['spend']+.5*C['damage']
-    cols=[144,128,121]
+    txt(pg,515,155,'When the first budget falls, timing pays',19.2,'Times-Roman',WHITE)
+    pg.para(515,179,'Stress test: $1.25bn in 2027, then $1.50bn a year. Same risk, same hospital funding, same investment options.',399,12.4,16,'Body',WHITE)
+    shock=json.loads((OUT/'budget_benchmarks.json').read_text())[3]
+    cols=[257,136]
     pg.rect(515,226,sum(cols),70.5,PAPER)
-    pg.table(515,226,['Forecast','Rank + finance','Decision Desk'],[
-        ['Central',cash(info['benchmarks'][-2]['cost']),cash(C['total'])],
-        ['Half risk',cash(info['low_rank_control']['total']),cash(low['total'])]],cols,23.5,12,highlight=(1,),right=(1,2))
+    pg.table(515,226,['Civil policy','Five-year cost'],[
+        ['Best with all site starts in 2027',cash(shock['early']['cost'],3)],
+        ['Decision Desk can start sites later',cash(shock['full']['cost'],3)]],cols,23.5,12,highlight=(1,),right=(1,))
     txt(pg,515,320,'Five-year cost = public spending + expected damage',10.2,'Body','#D3E5DB')
-    txt(pg,514,367,'$120m',36,'Times-Roman',GOLD)
-    pg.para(515,388,'Saved at half risk. Both choose eight sites. Paying cash for four avoids four $30m financing fees. At central risk, both finance 22 and tie.',398,13,17,'Body',WHITE)
-    pg.para(515,448,f'Keeping all 22 at half risk costs {cash(fixed_half)}. Replanning saves ${round((fixed_half-low["total"])*1000)}m. The separate {cash(C["total"]-fixed_half)} drop comes from lower assumed damage.',399,12,16,'Body','#D3E5DB')
+    txt(pg,514,367,f"${round(shock['gain']*1000)}m less",34,'Times-Roman',GOLD)
+    pg.para(515,388,'Start 18 sites now and three next year. The best 2027-only site schedule starts nine and pays for four years of talks. Under the original budget, both approaches tie.',398,12.8,16,'Body',WHITE)
+    pg.para(515,453,'Original budget: finance 22 sites. Save $8.96bn in expected cost against no action and keep the hospital allocation in full.',399,12,16,'Body','#D3E5DB')
     pg.rule(41,509,918,509,'#4D7470',.8)
-    txt(pg,41,527,'EWC case inputs. Entrant directed and reviewed the work. ChatGPT substantially assisted with analysis, code, testing and writing.',9.5,'Body','#D3E5DB')
+    txt(pg,41,527,'EWC case inputs. Entrant set the research priorities and requested revisions. ChatGPT assisted substantially with analysis, code, tests and writing.',9.5,'Body','#D3E5DB')
     txt(pg,920,527,'1 / 10',9,'Bold','#D3E5DB','right')
     new(pg,'Q2 & Q5   /   Investment trade-offs','The last $330m buys $472m of expected protection',
         'At each spending ceiling the software minimises public spending plus expected damage. Every plan must also fit the $1.50bn budget in each year.')

@@ -40,8 +40,8 @@ def run(path):
             if re.fullmatch(r'ppt/slides/_rels/slide\d+\.xml.rels', n):
                 assert b'TargetMode="External"' not in archive.read(n)
     required = {
-        1: ('Centerland Decision Desk', 'built for this case', '334', 'Python also tests later starts',
-            '$120m', '$24.15bn', '$411m', '$31.41bn', '$31.12bn', 'Entrant directed', 'ChatGPT substantially'),
+        1: ('Centerland Decision Desk', '$396m less', '$56.476bn', '$56.080bn',
+            '$8.96bn', 'Entrant set the research priorities', 'ChatGPT assisted substantially'),
         2: ('spending ceiling', '$2.23', '$0.83', '$66m', '16 spending ceilings'),
         3: ('sixth root', '65,536', '13.2–30.5%', '12.88%', '6.75 percentage point'),
         4: ('D13', '$169.10bn', 'same 22 sites', '$1.28bn'),

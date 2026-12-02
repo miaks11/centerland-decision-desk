@@ -39,6 +39,7 @@ def main():
     simulate(r)
     from planner_research import rebuild as rebuild_planner
     rebuild_planner()
+    subprocess.run([sys.executable,str(ROOT/'src/budget_benchmarks.py')],check=True)
     shutil.copyfile(ROOT/'data/planner_regions.csv',files/'Centerland_Planner_Regions.csv')
     render()
     shutil.copyfile(ROOT/'data/regions.csv',files/'Centerland_Regional_Data.csv')

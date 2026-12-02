@@ -1,0 +1,1417 @@
+[
+  {
+    "name": "Case budget",
+    "budgets": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "probabilities": [
+      0.19633187058245866,
+      0.1874708140545942,
+      0.20476956743003671,
+      0.19590851090217226,
+      0.19948445233289094
+    ],
+    "gain": 0.0,
+    "early": {
+      "cost": 55.56039250614441,
+      "cash": [
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008
+      ],
+      "starts": [
+        22,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Case budget",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D9",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 55.56039250614441,
+      "cash": [
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008,
+        1.4520000000000008
+      ],
+      "starts": [
+        22,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Case budget",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D9",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Half risk",
+    "budgets": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "probabilities": [
+      0.09816593529122933,
+      0.0937354070272971,
+      0.10238478371501836,
+      0.09795425545108613,
+      0.09974222616644547
+    ],
+    "gain": 0.0,
+    "early": {
+      "cost": 30.99964320040168,
+      "cash": [
+        1.464,
+        0.264,
+        0.264,
+        0.264,
+        0.264
+      ],
+      "starts": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Half risk",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 30.99964320040168,
+      "cash": [
+        1.464,
+        0.264,
+        0.264,
+        0.264,
+        0.264
+      ],
+      "starts": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Half risk",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "2027 cap falls by $100m",
+    "budgets": [
+      1.4,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "probabilities": [
+      0.19633187058245866,
+      0.1874708140545942,
+      0.20476956743003671,
+      0.19590851090217226,
+      0.19948445233289094
+    ],
+    "gain": 0.04806400546545575,
+    "early": {
+      "cost": 55.702695809489455,
+      "cash": [
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008
+      ],
+      "starts": [
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "2027 cap falls by $100m",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 55.654631804024,
+      "cash": [
+        1.3860000000000008,
+        1.4685000000000008,
+        1.4685000000000008,
+        1.4685000000000008,
+        1.4685000000000008
+      ],
+      "starts": [
+        21,
+        1,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "2027 cap falls by $100m",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D9",
+            "year": 1,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "2027 cap falls by $250m",
+    "budgets": [
+      1.25,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "probabilities": [
+      0.19633187058245866,
+      0.1874708140545942,
+      0.20476956743003671,
+      0.19590851090217226,
+      0.19948445233289094
+    ],
+    "gain": 0.39638967672610903,
+    "early": {
+      "cost": 56.47604267773388,
+      "cash": [
+        1.062,
+        1.462,
+        1.462,
+        1.462,
+        1.462
+      ],
+      "starts": [
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "2027 cap falls by $250m",
+        "diplomacy": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "cash"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "cash"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 56.07965300100777,
+      "cash": [
+        1.1880000000000006,
+        1.4355000000000007,
+        1.4355000000000007,
+        1.4355000000000007,
+        1.4355000000000007
+      ],
+      "starts": [
+        18,
+        3,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "2027 cap falls by $250m",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 1,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 1,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 1,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Flat $1.4bn annual cap",
+    "budgets": [
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4
+    ],
+    "probabilities": [
+      0.19633187058245866,
+      0.1874708140545942,
+      0.20476956743003671,
+      0.19590851090217226,
+      0.19948445233289094
+    ],
+    "gain": 0.0,
+    "early": {
+      "cost": 55.702695809489455,
+      "cash": [
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008
+      ],
+      "starts": [
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Flat $1.4bn annual cap",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 55.702695809489455,
+      "cash": [
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008,
+        1.3860000000000008
+      ],
+      "starts": [
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Flat $1.4bn annual cap",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pass_start": null,
+        "pass_terms": "cash",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "L12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AC3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD3",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "AD4",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E12",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "F13",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "C14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "E14",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "D15",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Risk concentrated later",
+    "budgets": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "probabilities": [
+      0.0937354070272971,
+      0.14693138317662918,
+      0.19633187058245866,
+      0.24935556541611367,
+      0.30715435114505507
+    ],
+    "gain": 0.0,
+    "early": {
+      "cost": 54.54272055287372,
+      "cash": [
+        1.496,
+        1.496,
+        1.496,
+        1.396,
+        1.396
+      ],
+      "starts": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Risk concentrated later",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "pass_start": 0,
+        "pass_terms": "terms",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    },
+    "full": {
+      "cost": 54.54272055287372,
+      "cash": [
+        1.496,
+        1.496,
+        1.496,
+        1.396,
+        1.396
+      ],
+      "starts": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": {
+        "name": "Risk concentrated later",
+        "diplomacy": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "pass_start": 0,
+        "pass_terms": "terms",
+        "sites": [
+          {
+            "cell": "Y5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z5",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "Z6",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "J9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K9",
+            "year": 0,
+            "mode": "terms"
+          },
+          {
+            "cell": "K11",
+            "year": 0,
+            "mode": "terms"
+          }
+        ]
+      }
+    }
+  }
+]

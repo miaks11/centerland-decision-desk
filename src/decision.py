@@ -18,7 +18,11 @@ def validate(x):
 def solve(x):
     a=validate(x);p=np.asarray(x.get('p',m.CENTRAL),float)
     if p.shape!=(5,) or not np.isfinite(p).all() or np.any((p<0)|(p>1)):raise ValueError('Five probabilities in [0,1] required.')
-    core=a['budget']+.35*a['oil'];cap=core+a['health']
+    budget=np.full(m.T,a['budget'])
+    budget[0]-=float(x.get('first_year_cut',0))
+    if not np.isfinite(budget[0]) or not .1 <= budget[0] <= a['budget']:
+        raise ValueError('The 2027 cut must leave at least $0.1bn of core budget.')
+    core=budget+.35*a['oil'];cap=core+a['health']
     # This function executes in a fresh process per HTTP or command-line request.
     m.K['hardening_unit_bn']=a['site'];m.K['hardening_loss_reduction']=a['effect']
     m.B*=a['scale']
@@ -26,7 +30,7 @@ def solve(x):
     paths=(1-a['risk'])*p+a['risk']*m.P if a['risk']>0 else p
     plan,obj=m.optimise('Full annual solver',paths,cap=cap,benchmarks=([0]*5 if a['risk']>0 else None),
         health_price=a['shadow'],stability_price=a['stable'],core_budget=core)
-    f=m.annual(plan,p,fiscal_budget=a['budget'],oil=a['oil'])
+    f=m.annual(plan,p,fiscal_budget=budget,oil=a['oil'])
     return dict(map_basis=m.MAP_BASIS,plan=plan.export(),cash=f['cash'],conditional=f['conditional_damage'],obj=obj,site_count=len(plan.sites))
 if __name__=='__main__':
     print(json.dumps(solve(request),default=plain))

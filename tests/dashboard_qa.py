@@ -60,6 +60,13 @@ def run(browser_path=None,capture=False,capture_exact=False):
                 pg.screenshot(path=str(ROOT/'assets/dashboard-full-python.png'),
                               animations='disabled', full_page=True)
                 pg.set_viewport_size({'width': 1340, 'height': 915})
+            pg.locator('#first_year_cut').fill('.25')
+            pg.locator('#run').click()
+            check(abs(get()['total']-56.47604267773388)<1e-7,'optimised early-start control under a one-year budget cut')
+            pg.locator('#exact').click()
+            pg.get_by_text('Full annual Python solution',exact=True).wait_for(timeout=90000)
+            check(get()['n']==21 and abs(get()['total']-56.07965300100777)<1e-7,'Python schedules later starts under the same one-year budget cut')
+            pg.locator('#reset').click()
             pg.locator('#health').fill('.25');pg.locator('summary',has_text='Investment and risk').click();pg.locator('#risk').fill('.2');pg.locator('#shadow').fill('.4');pg.locator('#stable').fill('.3');pg.locator('#effect').fill('.55');pg.locator('#site').fill('.28');pg.locator('#scale').fill('1.1');pg.locator('#oil').check()
             pg.locator('#run').click();restricted=get()['score'];pg.locator('#exact').click();pg.get_by_text('Full annual Python solution',exact=True).wait_for(timeout=90000)
             check(get()['score']<=restricted+1e-7 and max(r['cash'] for r in get()['year'])<=2.100001,'custom prices, severity, risk preferences, oil and health solve within budget; full model bounds browser menu')

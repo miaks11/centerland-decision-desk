@@ -151,7 +151,7 @@ def cost(plan, p=CENTRAL):
     return float(annual(plan, p)["total"].sum())
 
 def optimise(name, paths, cap=1.5, benchmarks=None, allow_sites=True,
-             allow_pass=True, allow_dip=True, allow_terms=True, max_spend=None, health_price=0., stability_price=0., core_budget=1.5):
+             allow_pass=True, allow_dip=True, allow_terms=True, max_spend=None, health_price=0., stability_price=0., core_budget=1.5, site_years=range(T)):
     """Exact MILP in the documented civilian menu. Minimise expected cost or maximum regret.
 
     Enumerate the single national project's feasible start and financing mode. Group identical
@@ -169,7 +169,7 @@ def optimise(name, paths, cap=1.5, benchmarks=None, allow_sites=True,
         if allow_sites and e > 0 and (stability_price > 0 or e*K["hardening_loss_reduction"]*paths.sum(axis=1).max() >= K["hardening_unit_bn"]-1e-10):
             group.setdefault(e,[]).append(cell["cell"])
     levels = list(group)
-    purchase = [(e,t,m) for e in levels for t in range(T) for m in
+    purchase = [(e,t,m) for e in levels for t in site_years for m in
                 (("cash","terms") if allow_terms and t<T-1 else ("cash",))]
     n = len(purchase)
     ds, zs, obj = n, n+T, n+2*T
@@ -206,7 +206,7 @@ def optimise(name, paths, cap=1.5, benchmarks=None, allow_sites=True,
         rows=list(static)+[(cash,can-pc)]
         if health_price or stability_price:
             for t in range(T):
-                if health_price:rows.append(((cash[t]-eye[hs+t])[None,:],np.array([core_budget-pc[t]])))
+                if health_price:rows.append(((cash[t]-eye[hs+t])[None,:],np.array([np.broadcast_to(core_budget, (T,))[t]-pc[t]])))
                 if stability_price:
                     rows.append(((cash[t]-eye[peak])[None,:],np.array([-pc[t]])))
                     rows.append(((eye[trough]-cash[t])[None,:],np.array([pc[t]])))

@@ -98,4 +98,9 @@ With the Python requirements installed, run `python reproduce.py` from the repos
 
 ## Attribution and AI use
 
-The entrant set the project direction, commissioned the decision tool and reviewed successive submission versions. ChatGPT assisted substantially with the analysis, code, testing and writing. Economic inputs and competition rules are credited to the Economics World Cup 2026 case. SciPy supplies the optimisation interface, and HiGHS supplies the solver. This is a competition entry using the fictional case, separate from the organiser’s map simulator.
+The entrant set the project direction, set the research priorities and requested revisions. ChatGPT assisted substantially with the analysis, code, testing and writing. Economic inputs and competition rules are credited to the Economics World Cup 2026 case. SciPy supplies the optimisation interface, and HiGHS supplies the solver. This is a competition entry using the fictional case, separate from the organiser’s map simulator.
+
+
+## Temporary budget shock
+
+Enter 0.25 in **2027-only budget cut** to test a $1.25bn first-year cap followed by four $1.50bn caps. Recalculate to solve the early-start menu, then run the annual Python optimiser. Both preserve the hospital budget. In the official map the result moves from $56.476043bn to $56.079653bn. Run `python src/budget_benchmarks.py` to reproduce this and the matched scenarios. The scenario is a stress test, not a change to the case appropriation.

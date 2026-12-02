@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "count": 16,
+  "count": 18,
   "checks": [
     "offline schedule and cost match exact central model",
     "live 32-state loss distribution reconciles to the analytical mean",
@@ -16,6 +16,8 @@
     "CSV export contains the five visible ledger rows",
     "mobile viewport has no horizontal page overflow",
     "local exact service reaches the independently reconciled baseline",
+    "optimised early-start control under a one-year budget cut",
+    "Python schedules later starts under the same one-year budget cut",
     "custom prices, severity, risk preferences, oil and health solve within budget; full model bounds browser menu",
     "no JavaScript runtime errors"
   ]

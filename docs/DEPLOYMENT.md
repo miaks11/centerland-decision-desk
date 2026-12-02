@@ -11,6 +11,6 @@ curl -fsS "$CENTERLAND_URL/api/status"
 curl -fsS -H 'Content-Type: application/json' -d '{}' "$CENTERLAND_URL/api/optimise"
 ```
 
-The first response reports Python and SciPy/HiGHS. The second returns `site_count: 22`, five budget-compliant payments and an objective near 54.527229. In the browser, rerunning at multiplier 0.5 returns eight sites and an objective near 30.483061. The status tab must show **Full annual Python solution** after each solve.
+The first response reports Python and SciPy/HiGHS. The second returns `site_count: 22`, five budget-compliant payments and an objective near 55.560393. In the browser, rerunning at multiplier 0.5 returns eight sites and an objective near 30.999643. The status tab must show **Full annual Python solution** after each solve.
 
 The first-party app and API use the same HTTPS origin. The container runs without root privileges and stops searches that exceed the configured time limit. The service does not need user credentials or a database.

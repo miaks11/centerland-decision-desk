@@ -1,5 +1,8 @@
 """One isolated, exact civil optimisation for a user-supplied dashboard scenario."""
-import json,sys
+import json,os,sys
+if __name__ == '__main__':
+    request = json.load(sys.stdin)
+    os.environ['CENTERLAND_MAP_BASIS'] = request.get('map_basis', 'planner')
 import numpy as np
 import model as m
 from forecast import weights,pool
@@ -24,6 +27,6 @@ def solve(x):
     plan,obj=m.optimise('Full annual solver',paths,cap=cap,benchmarks=([0]*5 if a['risk']>0 else None),
         health_price=a['shadow'],stability_price=a['stable'],core_budget=core)
     f=m.annual(plan,p,fiscal_budget=a['budget'],oil=a['oil'])
-    return dict(plan=plan.export(),cash=f['cash'],conditional=f['conditional_damage'],obj=obj,site_count=len(plan.sites))
+    return dict(map_basis=m.MAP_BASIS,plan=plan.export(),cash=f['cash'],conditional=f['conditional_damage'],obj=obj,site_count=len(plan.sites))
 if __name__=='__main__':
-    print(json.dumps(solve(json.load(sys.stdin)),default=plain))
+    print(json.dumps(solve(request),default=plain))

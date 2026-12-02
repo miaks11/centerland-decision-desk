@@ -118,8 +118,8 @@ def run(check_files=True):
         import fitz
         files=ROOT/'files';deck=fitz.open(files/'Centerland_Presentation.pdf');ap=fitz.open(files/'Centerland_Technical_Appendix.pdf');sp=fitz.open(files/'Centerland_Oral_Defence.pdf')
         dt=' '.join(pg.get_text() for pg in deck);at=' '.join(pg.get_text() for pg in ap);st=' '.join(pg.get_text() for pg in sp)
-        test(len(deck)==10 and len(ap)==20 and chr(0) not in dt+at+st,'ten slides, 20 appendix pages and intact text glyphs')
-        test(all(x in dt for x in ['$8.96bn','$1.452bn','$150.16bn','$186.99bn','64.52']) and '54.52723' in at,'key presentation and appendix figures match the solver')
+        test(len(deck)==10 and len(ap)==21 and chr(0) not in dt+at+st,'ten slides, 21 appendix pages and intact text glyphs')
+        test(all(x in dt for x in ['$8.96bn','$1.452bn','$153.22bn','$190.81bn','64.52']) and '55.56039' in at,'key presentation and appendix figures match the solver')
         test('41' in st and 'Why report regret' in st and 'Geometric credibility score' in st and 'entrant’s contribution' in st,'study guide contains ten slide explanations, plain-English methods and 41 judging questions')
         html=(files/'Centerland_Dashboard.html').read_text();embedded=json.loads(re.search('<script id="case" type="application/json">(.*?)</script>',html,re.S)[1])
         test(embedded['mc']==sm and embedded['regions']==r['regions'] and embedded['forecast']==r['forecast'],'embedded dashboard matches canonical results')

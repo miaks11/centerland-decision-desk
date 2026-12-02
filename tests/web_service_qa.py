@@ -54,8 +54,8 @@ class WebApplicationTests(unittest.TestCase):
         forecast = json.loads((ROOT / 'outputs/analysis.json').read_text())['forecast']
         b = self.solve({'p': [v['linear'] / 2 for v in forecast]})
         self.assertEqual((a['site_count'], b['site_count']), (22, 8))
-        self.assertAlmostEqual(a['obj'], 54.527229, places=5)
-        self.assertAlmostEqual(b['obj'], 30.483061, places=5)
+        self.assertAlmostEqual(a['obj'], 55.560393, places=5)
+        self.assertAlmostEqual(b['obj'], 30.999643, places=5)
         self.assertTrue(all(payment <= 1.5 + 1e-8 for payment in a['cash'] + b['cash']))
 
     def test_invalid_forecast(self):

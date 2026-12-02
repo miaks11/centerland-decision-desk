@@ -12,6 +12,7 @@ EVIDENCE = (
     "assets/dashboard-public.png", "assets/dashboard-full-python.png",
     "files/Centerland_Dashboard.html", "files/Centerland_Model.py",
     "files/Centerland_Regional_Data.csv", "files/Centerland_Annual_Finance.csv",
+    "files/Centerland_Planner_Regions.csv", "files/Centerland_Planner_Finance.csv",
 )
 
 

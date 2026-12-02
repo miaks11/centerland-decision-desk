@@ -111,7 +111,9 @@ def generate():
         low=m.B-sum(x['conditional_loss_m']/1000 for x in m.CELLS if x['map_review']!='mapped'),
         all_gray=m.B+sum(.15*float(x['damage_probability_if_war']) for x in m.CELLS if x['land']=='Mountain'),prior=old)
     fin=m.annual(central,p)
-    m.write_csv(m.DATA/'regions.csv',m.CELLS);m.write_csv(out/'forecast.csv',forecasts)
+    if m.MAP_BASIS == 'printed':
+        m.write_csv(m.DATA/'regions.csv',m.CELLS)
+    m.write_csv(out/'forecast.csv',forecasts)
     m.write_csv(out/'annual_finance.csv',({k:(int(v[t]) if k=='year' else round(float(v[t]),12)) for k,v in fin.items()} for t in range(5)))
     m.write_csv(out/'spend_frontier.csv',frontier);m.write_csv(out/'health_frontier.csv',health);m.write_csv(out/'macro_sensitivity.csv',stress)
     m.write_csv(out/'switches.csv',({k:v for k,v in e.items() if k!='plan'} for e in env))

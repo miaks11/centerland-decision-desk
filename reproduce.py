@@ -36,7 +36,11 @@ def main():
     r=generate();compare(r);information()
     write(out/'intelligence_budget.json',price_intelligence())
     print('Simulating paired losses and testing recovery and joint shocks.',flush=True)
-    simulate(r);render()
+    simulate(r)
+    from planner_research import rebuild as rebuild_planner
+    rebuild_planner()
+    shutil.copyfile(ROOT/'data/planner_regions.csv',files/'Centerland_Planner_Regions.csv')
+    render()
     shutil.copyfile(ROOT/'data/regions.csv',files/'Centerland_Regional_Data.csv')
     shutil.copyfile(out/'annual_finance.csv',files/'Centerland_Annual_Finance.csv');build()
     if a.test_browser or a.browser or a.refresh_screenshot:
@@ -52,6 +56,7 @@ def main():
         write(out/'presentation_audit.json',slide_audit(files/'Centerland_Presentation.pptx'))
     from audit import run as audit
     subprocess.run([sys.executable,str(ROOT/'tests/review_qa.py')],check=True)
+    subprocess.run([sys.executable,str(ROOT/'tests/planner_qa.py')],check=True)
     verify=audit();write(out/'audit_results.json',verify)
     print(f"{verify['count']} independent checks passed. See files/ and outputs/.")
 if __name__=='__main__':main()

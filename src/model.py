@@ -2,6 +2,7 @@
 from __future__ import annotations
 import csv
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 import numpy as np
@@ -9,7 +10,8 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-OUT = ROOT / "outputs"
+OUT = Path(os.environ.get("CENTERLAND_RESULTS_DIR", ROOT / "outputs"))
+MAP_BASIS = os.environ.get("CENTERLAND_MAP_BASIS", "printed")
 A = json.loads((DATA / "assumptions.json").read_text())
 K = A["official"]
 J = A["judgement"]
@@ -59,7 +61,23 @@ def digitise():
                                  map_review="thin border / inferred" if cell in KEY["review_edges"] else "mapped"))
     return rows
 
-CELLS = digitise()
+def planner_cells():
+    """Economic values and geographic IDs read from the organiser's published planner."""
+    with (DATA / "planner_regions.csv").open() as stream:
+        rows = list(csv.DictReader(stream))
+    for record in rows:
+        record['row'] = int(record['row'])
+        record['value_m'] = int(record['value_m'])
+        record['conditional_loss_m'] = float(record['conditional_loss_m'])
+        if record['damage_probability_if_war'] != '':
+            record['damage_probability_if_war'] = float(record['damage_probability_if_war'])
+        record.update(prior_land=record['land'], rural_patch_centres=0, map_review='mapped',
+                      valuation_note='EWC planner economic classification and terrain fields')
+    return rows
+
+if MAP_BASIS not in ('printed', 'planner'):
+    raise ValueError('Choose the printed or planner economic map.')
+CELLS = planner_cells() if MAP_BASIS == 'planner' else digitise()
 LOOK = {c["cell"]: c for c in CELLS}
 # Row, then west-to-east column, breaks financially immaterial ties within each value group.
 ORDERED = sorted(CELLS, key=lambda c: (-c["conditional_loss_m"], c["row"], KEY["columns"].index(c["column"])))

@@ -6,8 +6,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'outputs'
 
 
-def screen():
-    study = json.loads((OUT / 'analysis.json').read_text())
+def screen(study=None):
+    if study is None:
+        study = json.loads((OUT / 'analysis.json').read_text())
     reference = study['plans']['Central']
     baseline = study['plans']['No action']['damage']
     # Case pp. 23–27 and 31–32. Price and annual O&M, before support or accessories.

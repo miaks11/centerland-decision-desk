@@ -27,7 +27,10 @@ class Book:
     def __init__(self,name,title):self.path=FILES/name;self.title=title;self.story=[];self.pages=0
     def page(self,tag,title,sub=''):
         if self.pages:self.story.append(PageBreak())
-        self.pages+=1;self.story.extend([para(tag.upper(),'label'),para(title,'title')])
+        self.pages+=1
+        if self.title=='Technical appendix' and 2 <= self.pages <= 17:
+            tag += ' / PRINTED-MAP REPLICATION'
+        self.story.extend([para(tag.upper(),'label'),para(title,'title')])
         if sub:self.story.append(para(sub,'intro'))
     def p(self,t,k='body'):self.story.append(para(t,k))
     def h(self,t):self.p(t,'head')
@@ -46,13 +49,16 @@ class Book:
 def appendix():
     r,mc,x=load();ps=r['plans'];p=ps['Central'];a=p['annual'];f=r['forecast'];h=r['health'];m=r['map'];s=mc['rows'][0];u=r['uncertainty']
     book=Book('Centerland_Technical_Appendix.pdf','Technical appendix');b=book
-    b.page('A1  /  Decision and audit','What the recommendation buys','Five-year direct economic costs in nominal US billions. The benchmark assumes full annual asset replacement, a protected hospital budget and the audited linear forecast.')
-    b.box('Reinforce 22 civilian regions in January 2027. Pay $1.452bn every year through 2031, retain $1bn each year for hospitals and decline Northland’s oil contract.')
-    b.table(['Account','No investment','22 reinforcements'],[['Opening asset stock','169.100','169.100'],['Loss conditional on a war year','64.5175','48.0375'],['Five-year expected physical damage',num(ps['No action']['damage'],5),num(p['damage'],5)],['Five-year cash spending','0.00000','7.26000'],['Cash plus expected loss',num(ps['No action']['total'],5),num(p['total'],5)],['Highest annual defence payment','0.000','1.452']],[240,128,128])
-    b.h('How the original entry changed')
-    b.p('The prior version assigned weights directly and labelled most unmarked contour regions as mountain land. The revision scores six explicit questions about each source and uses a registered rural-fill test before applying the highest-value rule. It retains every prior cell ID, source percentage, confirmed facility and financing rule. The core forecast and map revisions change expected costs, while the selected 22 civilian contracts survive.')
-    b.table(['Result','Original package','Revised package'],[['Asset stock','$163.550bn','$169.100bn'],['Expected damage in a war year','$63.190bn','$64.5175bn'],['No-action cost','$55.03849bn',cash(ps['No action']['total'],5)],['Recommended cost','$47.94441bn',cash(p['total'],5)],['Net expected saving','$7.09408bn',cash(ps['No action']['total']-p['total'],5)]],[230,134,132])
-    b.p('Case inputs are distinguished from transcriptions and choices throughout. The official 41-page viewer and its 31-page screenshot compilation were read in the original analysis. The revision checked those records, map images, catalogue, budget rules and judging pages against the archived source. The main deck contains ten slides.','small')
+    official=json.loads((OUT/'planner_reference.json').read_text())
+    oa=official['analysis'];oc=oa['plans']['Central'];oz=oa['plans']['No action']
+    b.page('A1 / Judged figures','What the 22-site plan buys','Primary results use the organiser’s 334-region Centerland Defence Planner. The independent reading of the printed maps remains available for replication.')
+    b.box('Finance 22 civilian sites in 2027, preserve the annual $1bn hospital budget and decline the refinery contract. The five-year expected net saving is $8.95575bn.')
+    b.table(['Five-year account ($bn)','No investment','22 sites'],[['Opening asset stock','172.100','172.100'],['Loss conditional on war','65.5675','49.0875'],['Expected physical damage',num(oz['damage'],5),num(oc['damage'],5)],['Government spending','0.00000','7.26000'],['Cash plus expected damage',num(oz['total'],5),num(oc['total'],5)],['Largest annual payment','0.000','1.452']],[248,124,124])
+    b.h('Why two sets of figures appear in this appendix')
+    b.p('The organiser released a working planner after the original maps. It classifies 22 more mountainous cells as rural land and omits three thin border cells counted in our independent transcription. Both sources have identical hazards for all 334 common cells. All 22 selected locations and their instalments agree.')
+    b.p('Slides 1–10, the public app default, standalone Python default, and A19–A21 use the official planner. A2–A17 preserve the separately labelled 337-region printed-map replication, including its simulations, benchmark and diagnostic tests. Use the map selector to reproduce either account. A18 contains the permitted supplementary links.')
+    b.h('Where to verify the primary run')
+    b.p('The regional register and annual ledger are Centerland_Planner_Regions.csv and Centerland_Planner_Finance.csv. The complete official solve, frontier, risk experiments and simulated distribution are in outputs/planner_reference.json. Page A21 summarises the source reconciliation, alternatives and fiscal ledger.')
     b.page('A2  /  Q1','Credibility without a forecasting history','Case pp. 10–13 provide five forecasts and the arguments behind them. All grades and weighting rules below are analytical judgements.')
     b.table(['Source','Access','Expertise','Indep.','Evidence','Bias checks','Relevance','Weight'],[[s['source']]+s['scores']+[pct(r['weights'][j],2)] for j,s in enumerate(r['rubric']['sources'])],[83,50,61,48,66,65,67,56])
     b.p('Give each criterion equal importance. Grade 0 means no affirmative support or a direct conflict, 1 weak or indirect, 2 mixed, 3 substantial with qualifications and 4 strong and direct. An independence grade measures distance from financial or institutional incentives. Bias checks measure whether a source acknowledges evidence pointing the other way.')
@@ -146,7 +152,7 @@ def appendix():
         ['Computer scientist: Can the proof or app be reproduced?','Enumerated a small independent instance, checked switch lines, sampled custom runs, compared a real local HTTP solve with the browser and tested CSV export.','Offline search is exact only within its displayed restricted scheduling menu.'],
         ['Policy reviewer: Is a closed asset or hospital transfer automatically justified?','Added a residual-value threshold, preserved the referendum, tested health prices, and flagged the 17 border readings.','An asset survey and a fresh public mandate may change decisions.']],[105,213,178])
     b.h('Seven official criteria and where a judge can see them')
-    b.table(['Criterion','Evidence in the ten-slide entry'],[['Quantitative performance','Slides 4–6 reconcile damage and spending to $54.52723bn.'],['Risk management','Slides 8–10 show signal quality, adaptive finance and downside experiments.'],['Feasibility','Slides 5 and 6 identify the assets, commissioning date and five annual payments.'],['Communication skills','Slides 1 and 4 compare a simple decision rule and work through one region before scaling nationally.'],['Reasoning skills','Slides 2, 6 and 7 explain marginal value, patient opportunity cost, consent and externalities.'],['Technical skills','Slides 3–5 and 8–10 show pooling, registered maps, stochastic optimisation and simulation.'],['Creativity and innovation','Slides 1 and 5–9 show a live counterfactual, comparisons and the value of intelligence.']],[150,346])
+    b.table(['Criterion','Evidence in the ten-slide entry'],[['Quantitative performance','Slides 4–6 reconcile the official planner total of $55.56039bn.'],['Risk management','Slides 8–10 show signal quality, adaptive finance and downside experiments.'],['Feasibility','Slides 5 and 6 identify the assets, commissioning date and five annual payments.'],['Communication skills','Slides 1 and 4 compare a simple decision rule and work through one region before scaling nationally.'],['Reasoning skills','Slides 2, 6 and 7 explain marginal value, patient opportunity cost, consent and externalities.'],['Technical skills','Slides 3–5 and 8–10 show pooling, registered maps, stochastic optimisation and simulation.'],['Creativity and innovation','Slides 1 and 5–9 show a live counterfactual, comparisons and the value of intelligence.']],[150,346])
     b.p('Run python reproduce.py from the project archive after installing the pinned requirements. The tests independently verify the data, full model, constrained decisions, tail outputs, numerical consistency and presentation. The browser suite checks the offline version and the full Python service. The README documents all commands.','small')
     b.page('A13  /  Provenance','Sources, inputs and economic interpretation','Dollar amounts in the regional CSV are millions. Model outputs and charts use billions. Display rounding never enters the optimisation.')
     b.table(['Status','Examples'],[['Official','Source forecasts and statements, mapped asset prices, damage zones, government budgets, catalogue prices and benefit rules, referendum and Northland offer.'],['Reconstructed','337 cell IDs, 37 revised overlaps, 17 edge flags, named asset footprints and conditional regional losses.'],['Policy judgements','Six grades per source, equally weighted dimensions, full hospital floor, referendum treated as a mandate.'],['Structural assumptions','Fully restored annual exposure, full mapped value lost on a hit, no annual budget carryover, zero base discount and completion by 2031.'],['Hypothetical stresses','Log-odds errors, alternative pooling, common damage shocks, persistent tensions, repair prices, recovery and social health valuations.']],[133,363])
@@ -177,7 +183,7 @@ def appendix():
         ['Browser','JavaScript evaluates 2027 starts and their payment choices, rebuilds the ledger and supports forecast, map and risk views. It works offline for that search.'],
         ['Python engine','The full annual endpoint uses SciPy/HiGHS to choose integer purchases while satisfying each year’s cash ceiling. The browser sends JSON and recomputes the returned objective.'],
         ['Simulation and adaptation','The Python research build generates 1,048,576 paired simulation paths and solves shared purchases before a signal plus conditional purchases after it. The web endpoint solves the annual plan.'],
-        ['Validation','16 browser and service checks cover changed assumptions and the exact solver. 41 data and model checks cover valuation, forecasts, fiscal constraints and the experiments.'],
+        ['Validation','Browser and service checks cover changed assumptions and the exact solver. 41 data and model checks cover valuation, forecasts, fiscal constraints and the experiments.'],
     ],[120,376])
     b.h('Actual excerpt from src/information.py')
     b.p("for branch, forecast in enumerate(likelihood):\n    present = np.array([b in (-1, branch) for _, _, _, b in actions])\n    rows.extend(payments * present)\n    limits.extend([K['annual_budget_bn']] * T)","small")
@@ -198,7 +204,7 @@ def appendix():
     b.table(['Spend ($bn)','Central loss limit¹','Avoidance needed²','All-band loss limit¹','Binding risk'],[
         [num(x['spend']),num(x['residual_limit'],3),num(x['avoidance_required'],3),num(x['central_loss_limit_entire_band'],3),f"{x['binding_multiplier']:.1f}×"] for x in audit['thresholds']],[77,113,110,116,80])
     b.p('¹ Maximum D in $bn for a tie. Strict improvement requires lower damage. ² Required central expected damage avoided versus no action. At $5bn the high-risk test binds. At $7.5bn the low-risk test binds. No omitted portfolio’s actual D is estimated.','small')
-    b.page('A18  /  Final review and supplementary material','What a judge can verify from the deck','The competition reply sent on 29 November 2026 Athens time confirms that the public application and source repository may be included as appendix material. The ten-slide main entry stands on its own.')
+    b.page('A18  /  Final review and supplementary material','What a judge can verify from the deck','The written reply from the EWC AI Assistant on 29 November confirms that the public application and source repository may be included as appendix material. The ten-slide main entry stands on its own.')
     b.table(['Official question','Answer location'],[
         ['1. Annual conflict probabilities and evidence','Slide 3'],
         ['2. Procurement, location and timing','Slides 2 and 5'],
@@ -210,8 +216,8 @@ def appendix():
     b.table(['Perspective','Final challenge and result'],[
         ['Economist','Matched the costs across alternatives, separated a fiscal receipt from welfare and checked the opportunity cost of using healthcare funds.'],
         ['Statistician','Verified the arithmetic and uncertainty statements. The scenarios and credibility grades remain conditional judgements.'],
-        ['Software engineer','Recomputed the 337-cell exposure and the treasury from raw fields. The browser and HTTP endpoint verify both central and half-risk cases.'],
-        ['Competition judge','Reviewed each slide alone. Put the signed-out application and fair ranking comparison first, added a common-risk challenge and aligned the private study guide with all ten slides.'],
+        ['Software engineer','Recomputed both the 334-cell official and 337-cell image-based exposures and the treasury from raw fields. The browser and HTTP endpoint verify both central and half-risk cases.'],
+        ['Competition judge','Reviewed each slide alone. Put the working application and fair ranking comparison first, added a common-risk challenge and aligned the private study guide with all ten slides.'],
     ],[123,373])
     link_path=DATA/'verified_public_links.json'
     if link_path.exists():
@@ -221,8 +227,8 @@ def appendix():
                 url=escape(links[key])
                 b.story.append(Paragraph(f'{title} <link href="{url}" color="{TEAL}">{url}</link>',styles['body']))
     b.page('A19  /  Paid intelligence','Why the $205m gross value supports a $114m bid','Experiment only. A single report is bought before the signal in 2027. Both regimes have prior probability one half. The fee comes from the first annual appropriation, with the original hospital floor.')
-    fees=json.loads((OUT/'intelligence_budget.json').read_text())
-    b.p('Let C(p, B) denote the minimum expected civil bill at forecast p and annual spending limits B. Buying a report for F leaves $1.50bn − F for 2027 projects and $1.50bn for projects in each later year. The total is F plus the average of C in the two signal branches. Compare this total with the no-report bill of $54.527229bn. The fee enters the national cost once and the budget of each possible branch once.')
+    fees=official['intelligence_budget']
+    b.p('Let C(p, B) denote the minimum expected civil bill at forecast p and annual spending limits B. Buying a report for F leaves $1.50bn − F for 2027 projects and $1.50bn for projects in each later year. The total is F plus the average of C in the two signal branches. Compare this total with the no-report bill of $55.560393bn. The fee enters the national cost once and the budget of each possible branch once.')
     b.table(['Symmetric accuracy','Gross value with free signal ($m)','Highest worthwhile 2027 bid ($m)'],[
        [pct(row['accuracy'],0),num(1000*row['gross'],3),num(1000*row['ceiling'],3)] for row in fees['results']],[126,188,182])
     b.h('Evidence at the discontinuity')
@@ -234,16 +240,28 @@ def appendix():
     b.box('At 90% accuracy the $23.309m gross value fits the free-signal plans in both states. At 80% both signals leave the original plan intact. The hypothetical report has no additional economic benefit in that experiment.')
     b.page('A20  /  Critical assessment','What could still change a judge’s assessment','Internal review against the seven EWC criteria on case pp. 40–41. Each judgement identifies evidence a reader can see in the ten slides and the strongest remaining objection.')
     b.table(['Official criterion','Strongest visible evidence','Remaining objection'],[
-        ['Quantitative performance','4–6. $63.48bn without action and $54.53bn with protection, including financing.','The civil menu is certified. A feasible mixed catalogue proposal could do better.'],
+        ['Quantitative performance','4–6. $64.52bn without action and $55.56bn with protection, including financing.','The civil menu is certified. A feasible mixed catalogue proposal could do better.'],
         ['Risk management','3, 8–10. Source omissions, switches, simulated tails and signed commitments.','Five sources offer no resolved outcomes. Exact signal skill, recovery and joint shocks are assumed.'],
         ['Feasibility','5–6, 8–9. Commissioning, recurring payments and budget-paid information in each branch.','Only $48m annual margin. Timing and prices use the case rules.'],
         ['Communication skills','1. A working screen and a same-forecast control explain $120m of fee savings.','The ledger and forecast remain dense. Read the central row before the sensitivity rows.'],
         ['Reasoning skills','2, 6–8. Marginal returns, healthcare, consent and paying for information.','Direct physical losses omit lives and service disruption. No patient or pollution values are given.'],
-        ['Technical skills','3–5, 8–10. Traceable maps, exact civil solves, million-path distribution and separate risk stresses.','The exact mean falls just outside the raw simulation’s 95% interval. Tail estimates depend on recovery and correlation.'],
+        ['Technical skills','3–5, 8–10. Traceable maps, exact civil solves, million-path distribution and separate risk stresses.','On the official map the analytic mean lies within the raw interval. Tail estimates still depend on recovery and correlation.'],
         ['Creativity and innovation','1, 8–9. Same-result benchmark, report bids and the value of keeping room for later purchases.','These are case-specific experiments. The app establishes reproducibility, not forecasting superiority.']
     ],[109,190,197])
     b.h('How to read the recommendation')
     b.p('Economic performance is measured against alternatives evaluated on the same forecast. A simple financed ranking ties at the centre. The contribution is determining when that rule changes, how to fund the better decision and what price to pay to learn more. The case supplies no credible basis for a predicted placement among entrants.')
+    b.page('A21 / Official planner cross-check','Two maps, one set of contracts','Sources: EWC Centerland Defence Planner, announced 29 November, and printed case pp. 15–19. The official register is the primary basis for the presentation and live application.')
+    b.table(['Economic measure ($bn unless stated)','Printed map','Official planner'],[
+        ['Regions / gross stock','337 / 169.10','334 / 172.10'],['Expected loss in a war year','64.5175','65.5675'],
+        ['Five-year cost, no action','63.48298','64.51614'],['Five-year cost, central plan','54.52723','55.56039'],
+        ['Five-year cost, half-risk optimum','30.48306','30.99964'],['Same-risk saving vs simple eight-site rule','0.12000','0.12000'],
+        ['Largest worthwhile bid for a perfect report','0.11400','0.11400'],['Value of staged contracts, wide signal','0.04083','0.04083'],
+        ['Oil fiscal opportunity, consent required','0.84','1.02'],['Fixed $5bn rival: damage ceiling across 0.5–1.5× risk','48.77390','49.80706']],[253,118,125])
+    b.p('The planner adds $3.30bn of rural value in 22 cells and omits $0.30bn in three image-only border cells (AB12, M14 and W2). The $3.00bn stock increase adds $1.05bn to loss conditional on war. Expected damage rises by $1.03316bn over five years on either central policy. This cancels in the $8.95575bn net saving.')
+    b.table(['Year','Defence cash','Healthcare kept','Expected damage','Total ($bn)'],[[str(yr),num(oc['annual']['cash'][t],3),'1.000',num(oc['annual']['damage'][t],3),num(oc['annual']['total'][t],3)] for t,yr in enumerate(oa['years'])],[60,96,110,123,107])
+    mcrow=official['simulation']['rows'][0]
+    b.p(f"Over 1,048,576 simulations, the mean is {cash(mcrow['mean'],3)}, with a raw 95% numerical interval of {cash(mcrow['lo'],3)} to {cash(mcrow['hi'],3)}. The analytic expectation is {cash(oc['total'],3)}. The average of the worst 5% is {cash(mcrow['cvar'],2)}. Simulation precision does not establish whether the assumed conflict process or recovery pattern is correct.")
+    b.p('Required to beat the official civil reference: a $5bn rival needs residual central expected damage below $50.56039bn at baseline, or below $49.80706bn for all common risk scales from 0.5 to 1.5. Individual years must remain affordable. A17 gives the derivation with the printed-map comparator.')
     b.save()
 def oral():
     b=Book('Centerland_Oral_Defence.pdf','Student study guide')
@@ -263,11 +281,12 @@ def oral():
     b.save();(ROOT/'src/speaker_notes.json').write_text(json.dumps([v[1] for v in SPEECH],indent=2),encoding='utf-8')
 def instructions():
     b=Book('Centerland_Submission_Instructions.pdf','Submission instructions')
-    b.page('Competitor copy  /  1 December 2026','What to send for the finals','Official case pp. 38–41 and the live finals portal. The main entry is the presentation. The submission deadline is Thursday, 3 December 2026, 12:00 noon UK time, which is 14:00 in Athens.')
-    b.h('1. Select the presentation format');b.p('Use Centerland_Presentation.pptx as the ten-slide presentation if PowerPoint is accepted. Centerland_Presentation.pdf is its matching fixed-layout export. If the organiser requests PDF or a PDF presentation upload, use that version. The case offers one main format per team. The 1,000-word limit applies to the written-report format.')
-    b.h('2. Include the optional appendix where the organiser allows it');b.p('Use Centerland_Technical_Appendix.pdf. Page 39 permits an organised appendix with calculations, methodology, maps and supporting analysis alongside the main entry. Keep the presentation at ten slides. The EWC’s 29 November reply permits the public application and source repository as appendix material. The deck carries the judged argument.')
-    b.h('3. Use the organiser’s submission channel');b.p('Open the submission directions sent to your registered team and use the organiser-specified channel. The case viewer confirms the deadline and the format. Page 39 and the public competition site do not specify the upload address, accepted extensions, size limit or naming convention. The team-specific submission invitation was not included in the source materials. If your email names a channel or format, follow its wording. For a missing submission route, the organiser lists contact@economicsworldcup.org.')
-    b.h('4. Check the file you attached');b.p('Open the uploaded presentation preview and count ten slides. Confirm that slide 1 shows the working application and the central versus half-risk comparison, including the $120m difference between payment strategies. The technical appendix documents the actual implementation. Slide 5 reports $8.96bn of expected net savings. If the channel permits the appendix, preview its first page and check that it gives $54.52723bn for the 22-site plan. Retain any confirmation the organiser provides.')
-    b.box('The complete ZIP, Python source, dashboard and oral-defence handbook are your working materials. The ten-slide primary entry and optional appendix carry the judged argument. Keep supplementary links in the appendix. Open each included link in a private window to confirm that judges can use it without an account.')
-    b.p('Official case viewer and public description: https://economicsworldcup.org/2026casestudy  ·  https://economicsworldcup.org/','small');b.save()
+    b.page('Competitor copy / 2 December 2026','How to submit the final entry','Source: the EWC’s 2 December email “Final Round Submission Information” and its two-page PDF. The detailed cut-off is Thursday 3 December 2026 at 11:59 am GMT, or 13:59 Athens time.')
+    b.h('1. Open the Student Hub');b.p('Sign in at https://economicsworldcup.org/studenthub. On your team page open Submission. One person submits for the team. Allow 20–30 minutes for uploading; a file still uploading at the deadline may be rejected.')
+    b.h('2. Select Presentation and attach one main file');b.p('Upload Centerland_Presentation.pdf for the verified fixed-layout ten slides. The organiser also accepts Centerland_Presentation.pptx. Either is the complete primary entry. Select one.')
+    b.h('3. Attach the supporting appendix');b.p('Upload Centerland_Technical_Appendix.pdf separately. EWC permits a separate optional appendix outside the slide limit. Its A18 contains the supplementary app and repository links allowed by the organiser’s 29 November reply. Optional official simulator screenshots may be uploaded in a clearly organised Word document. The case maps are already shown in the presentation and financial strategy.')
+    b.h('4. Verify the submitted version');b.p('Choose Submit, then view or download the files in the Student Hub. Count ten slides and check that slide 5 gives $8.96bn of net saving. Appendix A1 gives $55.56039bn as the central five-year bill. All team members can inspect submitted files. The Update submission control lets you replace the entry before the deadline. Judges see the most recent version.')
+    b.h('Optional five-point bonus');b.p('The 2 December email offers five points for replying with a clear team-at-work photo and an honest reflection, and for all members following EWC on LinkedIn, Instagram and Facebook. Include substantially different account names. The organiser says students unable to complete tasks because of age or other circumstances can explain this without disadvantage. This is separate from uploading the judged work.')
+    b.box('The archive and personal study guide are for your own use. No speech or live software demonstration accompanies the entry. Slide 1 discloses substantial AI assistance; verify that its description of your own direction and review is accurate before submitting.')
+    b.save()
 if __name__=='__main__':appendix();oral();instructions()

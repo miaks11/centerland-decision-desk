@@ -29,17 +29,15 @@ def grid(pg,regs,x,y,p,mode):
     for j in [0,7,15,23,31]:txt(pg,x+(j+.35)*p,y-3,cols[j],7,'Body',MUTED,'center')
     for j in [0,7,15]:txt(pg,x-3,y+(j+.85)*p,str(j+1),7,'Body',MUTED,'right')
 def mk():
-    R,MC,_=load();P=R['plans'];C=P['Central'];a=C['annual'];F=R['forecast'];L=MC['rows'][0]
-    info=json.loads((OUT/'information.json').read_text())
+    canonical=json.loads((OUT/'planner_reference.json').read_text())
+    R=canonical['analysis'];MC=canonical['simulation'];info=canonical['information']
+    P=R['plans'];C=P['Central'];a=C['annual'];F=R['forecast'];L=MC['rows'][0]
     pg=Page(ROOT/'files/Centerland_Presentation.pdf',960,540,'Centerland | Five-year investment decision',True)
-    with (OUT/'site_schedule.csv').open() as file:
-        chosen=[r for r in csv.DictReader(file) if r['policy']=='Central']
-    funds=json.loads((OUT/'intelligence_budget.json').read_text())
-    catalogue=json.loads((OUT/'catalogue_screen.json').read_text())
+    chosen=C['sites'];funds=canonical['intelligence_budget'];catalogue=canonical['catalogue']
     pg.new(INK)
     txt(pg,41,28,'BARTLEY & ASSOCIATES   /   ECONOMICS WORLD CUP FINALS   /   2027–31',10,'Bold','#B9DBCA')
     txt(pg,39,76,'Centerland Decision Desk',45,'Times-Roman',WHITE)
-    pg.para(41,104,'Software built for this case combines five forecasts, 337 mapped regions and five annual budgets. The browser previews 2027 purchases. Python also tests later starts and payment terms.',876,15.2,19,'Body',WHITE)
+    pg.para(41,104,'Software built for this case combines five forecasts, 334 official planner regions and five annual budgets. The browser previews 2027 purchases. Python also tests later starts and payment terms.',876,15.2,19,'Body',WHITE)
     txt(pg,41,155,'The working application after a Python solve',15,'Bold','#B9DBCA')
     pic(pg,'assets/dashboard-public.png',41,168,446,314)
     for dx,dy,n in [(93,169,'1'),(172,88,'2'),(390,271,'3')]:
@@ -79,7 +77,7 @@ def mk():
     txt(pg,315,420,'Five-year programme spending ($bn)',12,'Body',MUTED,'center')
     txt(pg,573,150,'What the next dollar buys',19,'Times-Roman')
     for y,head,body in [(191,'$2.23 avoided per $1 spent','Across 22 sites, $7.26bn prevents $16.22bn of expected damage. The 22nd site alone prevents $472m for $330m, a $142m net gain.'),
-                         (284,'$0.59 saved per $1 diverted','The $770m hospital transfer saves $458m after programme costs. If one diverted dollar costs more than $0.60 in patient benefit, the transfer reduces public welfare.'),
+                         (284,'$0.83 saved per $1 diverted','Diverting $770m saves $636m after programme costs. If $1 taken from hospitals costs more than $0.83 in patient benefit, this transfer reduces public welfare.'),
                          (387,'$48m annual room left','The next financed site needs $66m each year. The annual cap binds even though some of the five-year appropriation remains.')]:
         txt(pg,573,y,head,17,'Times-Roman',TEAL)
         pg.para(573,y+20,body,342,11.5,15)
@@ -101,16 +99,16 @@ def mk():
     pg.para(489,386,'In 65,536 sensitivity draws, varying grades alone gives a 2029 range of 19.4–21.9%. Adding shared and source-specific forecast error widens it to 13.2–30.5%.',423,12.5,17)
     take(pg,'Excluding the supplier lowers the 2027 estimate from 19.63% to 12.88%, a 6.75 percentage point change. All five single-source omissions still select 22 sites.',451)
     bottom(pg,3,'Case pp. 10–13. The uncertainty ranges use assumed errors. They are sensitivity results, with no historical calibration.')
-    new(pg,'Q5   /   Regional exposure','Two maps turn the case into an economic balance sheet','A region’s exposure is its economic value multiplied by its damage probability in a war year. Partial border cells count at full value.')
+    new(pg,'Q5   /   Regional exposure','Two versions of the map agree on the same 22 sites','The official planner gives the primary figures. We independently read the printed maps and ran both budgets to see whether the differences change what Centerland should buy.')
     txt(pg,45,159,'Economic land use',20,'Times-Roman');txt(pg,490,159,'Damage probability, conditional on war',20,'Times-Roman')
     grid(pg,R['regions'],50,179,12.1,'land');grid(pg,R['regions'],495,179,12.1,'zone')
     for x,c,t in [(50,LAND['Capital'],'Capital'),(111,LAND['Industrial'],'Industry'),(181,LAND['Rural'],'Rural'),(236,LAND['Forest'],'Forest'),(300,LAND['Mountain'],'Mountain')]:legend(pg,x,387,c,t)
     for x,k,v in [(50,'City','City'),(111,'Bridge','Bridge'),(181,'Airport','Airport'),(248,'Reservoir','Reservoir'),(329,'River','River')]:legend(pg,x,399,LAND[k],v)
     for x,k,v in [(495,'Very low','10%'),(552,'Low','15%'),(609,'Medium','25%'),(666,'High','40%'),(724,'Very high','80%'),(782,'Water overlay','Water')]:legend(pg,x,387,ZONES[k],v)
-    pg.para(43,417,'Rural land under mountain contours changes 37 cells. The higher-value rule raises mapped assets from $163.55bn to $169.10bn.',416,11.8,15.2)
+    pg.para(43,417,'The planner treats 22 more mountain cells as rural and omits three thin edges. National asset value rises from $169.10bn on our map to $172.10bn.',416,11.8,15.2)
     pg.para(490,411,'D13 holds $3.2bn of assets. A 40% chance of damage gives $1.28bn of expected loss if war begins. Multiply again by that year’s war probability to obtain annual expected loss.',415,12,15)
-    take(pg,'Across all 337 regions, losses average $64.52bn in a war year. Four plausible map readings all lead the solver to choose 22 sites.',456)
-    bottom(pg,4,'Case pp. 15–19 and 25. Both maps use the same A–AF, 1–16 grid. Seventeen thin-border readings are flagged in the dataset.')
+    take(pg,'Loss in a war year is $65.57bn across 334 official regions. Our 337-cell reading gives $64.52bn. Independent solves choose the same 22 sites and the same payment terms.',456)
+    bottom(pg,4,'EWC Centerland Defence Planner and case pp. 15–19. The two maps shown above use official planner records on the same A–AF, 1–16 grid.')
     new(pg,'Q2 & Q5   /   Procurement and policy checks','The lowest-cost civil plan buys 22 sites in 2027',
         'Reinforcement halves the damage at a site. The search compares where and when to buy, payment terms, diplomacy and the Eastern Mountain Pass project.')
     txt(pg,43,148,'Where the 22 civilian sites go',19,'Times-Roman')
@@ -140,7 +138,7 @@ def mk():
     txt(pg,469,363,'What could beat this plan?',18,'Times-Roman',TEAL)
     hurdle=next(row for row in catalogue['thresholds'] if row['spend']==5.)
     pg.para(469,382,f'A fixed $5bn rival must leave less than {cash(hurdle["residual_limit"])} of central expected damage to win at central risk. Below {cash(hurdle["central_loss_limit_entire_band"])} it wins throughout 0.5–1.5× risk, if its damage scales with risk and it meets each annual cap.',445,11.8,15.5)
-    take(pg,'Expected damage falls from $63.48bn to $47.27bn. With $7.26bn of spending, net expected savings are $8.96bn.',456)
+    take(pg,'Expected damage falls from $64.52bn to $48.30bn. With $7.26bn of spending, net expected savings are $8.96bn.',456)
     bottom(pg,5,'Case pp. 20 and 23–32. The proof covers civil options. Equipment rules are published, but joint protection and support costs have not been optimised.')
     new(pg,'Q4   /   Financing and hospitals','The plan fits every year and protects healthcare','The $6.60bn purchase would breach the $1.50bn first-year cap if paid in cash. Instalments bring all 22 works forward to 2027.')
     pg.table(42,145,['Year','Budget','Instalment','Operations','Hospital kept','Damage','Cash + damage'],[
@@ -154,8 +152,8 @@ def mk():
     take(pg,'Keep the full $1bn annual hospital allocation as a policy choice. The case gives no patient outcomes with which to price the services forgone.',456)
     bottom(pg,6,'Case pp. 27 and 31–34. Ledger in $bn. Slide 2 prices a larger $770m transfer. Its average return differs from the return on the 23rd site.')
     new(pg,'Q3   /   Diplomacy and the refinery','Defer paid talks and decline the oil contract','Talks could pay for themselves with spare funds. Oil receipts could expand the budget, but reopening the refinery would reverse a public mandate.')
-    for x,head,val,lab,body,small in [(43,'Diplomacy','$1.00bn','per year of talks','Talks reduce war probability by 15% of its starting value. After civil works, this pays for itself above 13.88% if there is a spare $1bn. The central forecasts all clear that threshold.','Only $48m a year is free. Substituting talks for sites raises five-year cost. Defer paid talks in every year from 2027 to 2031.'),
-        (492,'Northland’s oil offer','$1.75bn','additional five-year revenue','The $350m annual receipts let the ministry choose a portfolio with $0.84bn lower expected case cost. This quantifies the value of extra budget room.','In 2025, 83% voted to end production. Decline the contract. Reconsider only with fresh consent and evidence that the benefits exceed restart, pollution and production costs.')]:
+    for x,head,val,lab,body,small in [(43,'Diplomacy','$1.00bn','per year of talks','Talks reduce war probability by 15% of its starting value. After civil works, this pays for itself above 13.58% if there is a spare $1bn. The central forecasts all clear that threshold.','Only $48m a year is free. Substituting talks for sites raises five-year cost. Defer paid talks in every year from 2027 to 2031.'),
+        (492,'Northland’s oil offer','$1.75bn','additional five-year revenue','The $350m annual receipts let the ministry choose a portfolio with $1.02bn lower expected case cost. This quantifies the value of extra budget room.','In 2025, 83% voted to end production. Decline the contract. Reconsider only with fresh consent and evidence that the benefits exceed restart, pollution and production costs.')]:
         txt(pg,x,160,head,23,'Times-Roman');txt(pg,x,207,val,37,'Times-Roman',TEAL);txt(pg,x,232,lab,13,'Bold',MUTED)
         pg.para(x,267,body,409,13.5,19);pg.para(x,366,small,409,13.5,19)
     pg.rule(464,145,464,430,LINE,1)
@@ -225,9 +223,9 @@ def mk():
                                         ('Tensions and dearer repairs',stress['Tensions and repair prices'])]):
         y=170+26*idx
         txt(pg,491,y+8,label,9.6,'Bold' if idx in (2,4) else 'Body')
-        pg.rect(648,y,165*value/360,9,RUST if idx==4 else TEAL)
+        pg.rect(648,y,165*value/375,9,RUST if idx==4 else TEAL)
         txt(pg,911,y+8,cash(value),10,'Bold',INK,'right')
-    pg.para(490,319,'No action averages $233.86bn in the worst 5%. Across nine forecasts, 19 sites cut the largest gap to that forecast’s best plan from $4.62bn to $3.88bn. This costs $0.71bn at central risk.',422,11.25,15)
+    pg.para(490,319,'No action averages $237.64bn in the worst 5%. Across nine forecasts, 19 sites cut the largest gap to that forecast’s best plan from $4.62bn to $3.88bn. This costs $0.71bn at central risk.',422,11.25,15)
     pg.rule(40,385,920,385,LINE,.8)
     for x,head,body in [
         (42,'$8.96bn','Expected net saving vs no action. Finance 22 sites in 2027 and keep $1bn a year for hospitals. Defer talks and decline the oil offer.'),

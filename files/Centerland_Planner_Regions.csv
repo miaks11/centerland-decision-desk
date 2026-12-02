@@ -1,0 +1,335 @@
+cell,column,row,land,site,value_m,zone,mountainous,damage_probability_if_war,conditional_loss_m
+J1,J,1,Rural,,200,Very low,No,0.1,20.0
+K1,K,1,Rural,,200,Very low,No,0.1,20.0
+L1,L,1,Rural,,200,Very low,No,0.1,20.0
+M1,M,1,Rural,,200,Low,No,0.15,30.00
+N1,N,1,Rural,,200,Low,No,0.15,30.00
+O1,O,1,Rural,,200,Low,No,0.15,30.00
+AA1,AA,1,Mountain,,50,Very high,Yes,0.8,40.0
+I2,I,2,River,,0,Water overlay,No,,0
+J2,J,2,Forest,,100,Very low,No,0.1,10.0
+K2,K,2,Forest,,100,Very low,Yes,0.1,10.0
+L2,L,2,Forest,,100,Very low,Yes,0.1,10.0
+M2,M,2,Forest,,100,Low,No,0.15,15.00
+N2,N,2,Forest,,100,Low,No,0.15,15.00
+O2,O,2,Rural,,200,Low,No,0.15,30.00
+P2,P,2,Rural,,200,Low,No,0.15,30.00
+S2,S,2,Mountain,,50,Medium,Yes,0.25,12.50
+T2,T,2,Mountain,,50,Medium,Yes,0.25,12.50
+U2,U,2,Mountain,,50,Medium,Yes,0.25,12.50
+V2,V,2,Mountain,,50,Medium,Yes,0.25,12.50
+X2,X,2,Rural,,200,Medium,Yes,0.25,50.00
+Y2,Y,2,Forest,,100,Very high,Yes,0.8,80.0
+Z2,Z,2,Forest,,100,Very high,Yes,0.8,80.0
+AA2,AA,2,Mountain,,50,Very high,Yes,0.8,40.0
+AB2,AB,2,Mountain,,50,Very high,Yes,0.8,40.0
+AC2,AC,2,Mountain,,50,Very high,Yes,0.8,40.0
+H3,H,3,Rural,,200,Very low,No,0.1,20.0
+I3,I,3,River,,0,Water overlay,No,,0
+J3,J,3,Rural,,200,Very low,Yes,0.1,20.0
+K3,K,3,Rural,,200,Very low,Yes,0.1,20.0
+L3,L,3,Rural,,200,Very low,Yes,0.1,20.0
+M3,M,3,Forest,,100,Low,No,0.15,15.00
+N3,N,3,Rural,,200,Low,No,0.15,30.00
+O3,O,3,Rural,,200,Low,No,0.15,30.00
+P3,P,3,Airport,Northern Airstrip,1200,Low,No,0.15,180.00
+Q3,Q,3,Airport,Northern Airstrip,1200,Low,No,0.15,180.00
+R3,R,3,Rural,,200,Low,Yes,0.15,30.00
+S3,S,3,Mountain,,50,Medium,Yes,0.25,12.50
+T3,T,3,Mountain,,50,Medium,Yes,0.25,12.50
+U3,U,3,Mountain,,50,Medium,Yes,0.25,12.50
+V3,V,3,Mountain,,50,Medium,Yes,0.25,12.50
+W3,W,3,Mountain,,50,Medium,Yes,0.25,12.50
+X3,X,3,Rural,,200,Medium,Yes,0.25,50.00
+Y3,Y,3,Forest,,100,Very high,Yes,0.8,80.0
+Z3,Z,3,Forest,,100,Very high,Yes,0.8,80.0
+AA3,AA,3,Mountain,,50,Very high,Yes,0.8,40.0
+AB3,AB,3,Mountain,,50,Very high,Yes,0.8,40.0
+AC3,AC,3,City,Border Town,1600,Very high,No,0.8,1280.0
+AD3,AD,3,City,Border Town,1600,Very high,No,0.8,1280.0
+H4,H,4,Rural,,200,Very low,Yes,0.1,20.0
+I4,I,4,Bridge,North Bridge,2000,High,No,0.4,800.0
+J4,J,4,Forest,,100,Very low,Yes,0.1,10.0
+K4,K,4,Rural,,200,Very low,Yes,0.1,20.0
+L4,L,4,Rural,,200,Very low,Yes,0.1,20.0
+M4,M,4,Rural,,200,Low,Yes,0.15,30.00
+N4,N,4,Rural,,200,Low,No,0.15,30.00
+O4,O,4,Rural,,200,Low,No,0.15,30.00
+P4,P,4,Rural,,200,Low,Yes,0.15,30.00
+Q4,Q,4,Rural,,200,Low,Yes,0.15,30.00
+R4,R,4,Rural,,200,Low,Yes,0.15,30.00
+S4,S,4,Mountain,,50,Medium,Yes,0.25,12.50
+T4,T,4,Mountain,,50,Medium,Yes,0.25,12.50
+U4,U,4,Mountain,,50,Medium,Yes,0.25,12.50
+V4,V,4,Mountain,,50,Medium,Yes,0.25,12.50
+W4,W,4,Mountain,,50,Medium,Yes,0.25,12.50
+X4,X,4,Rural,,200,Medium,Yes,0.25,50.00
+Y4,Y,4,Forest,,100,Very high,Yes,0.8,80.0
+Z4,Z,4,Forest,,100,Very high,Yes,0.8,80.0
+AA4,AA,4,Rural,,200,Very high,Yes,0.8,160.0
+AB4,AB,4,Rural,,200,Very high,Yes,0.8,160.0
+AC4,AC,4,Rural,,200,Very high,Yes,0.8,160.0
+AD4,AD,4,City,Border Town,1600,Very high,No,0.8,1280.0
+AE4,AE,4,Forest,,100,Very high,No,0.8,80.0
+AF4,AF,4,Rural,,200,Very high,No,0.8,160.0
+G5,G,5,Rural,,200,Very low,Yes,0.1,20.0
+H5,H,5,River,,0,Water overlay,No,,0
+I5,I,5,River,,0,Water overlay,No,,0
+J5,J,5,Rural,,200,Very low,Yes,0.1,20.0
+K5,K,5,Rural,,200,Very low,Yes,0.1,20.0
+L5,L,5,Rural,,200,Very low,Yes,0.1,20.0
+M5,M,5,City,University,1600,Low,No,0.15,240.00
+N5,N,5,City,University,1600,Low,No,0.15,240.00
+O5,O,5,Rural,,200,Low,Yes,0.15,30.00
+P5,P,5,Forest,,100,Low,Yes,0.15,15.00
+Q5,Q,5,Forest,,100,Low,Yes,0.15,15.00
+R5,R,5,Mountain,,50,Low,Yes,0.15,7.50
+S5,S,5,Rural,,200,Medium,Yes,0.25,50.00
+T5,T,5,Reservoir,Reservoir,1600,Medium,No,0.25,400.00
+U5,U,5,Reservoir,Reservoir,1600,Medium,No,0.25,400.00
+V5,V,5,Reservoir,Reservoir,1600,Medium,No,0.25,400.00
+W5,W,5,Rural,,200,Medium,Yes,0.25,50.00
+X5,X,5,Rural,,200,Medium,Yes,0.25,50.00
+Y5,Y,5,Industrial,Steel Works,2400,Very high,No,0.8,1920.0
+Z5,Z,5,Industrial,Steel Works,2400,Very high,No,0.8,1920.0
+AA5,AA,5,Forest,,100,Very high,No,0.8,80.0
+AB5,AB,5,Forest,,100,Very high,No,0.8,80.0
+AC5,AC,5,Forest,,100,Very high,No,0.8,80.0
+AD5,AD,5,Forest,,100,Very high,No,0.8,80.0
+AE5,AE,5,Forest,,100,Very high,No,0.8,80.0
+AF5,AF,5,Rural,,200,Very high,No,0.8,160.0
+F6,F,6,Forest,,100,High,Yes,0.4,40.0
+G6,G,6,River,,0,Water overlay,No,,0
+H6,H,6,River,,0,Water overlay,No,,0
+I6,I,6,Rural,,200,Very low,No,0.1,20.0
+J6,J,6,City,Castle,1600,Very low,No,0.1,160.0
+K6,K,6,Rural,,200,Very low,Yes,0.1,20.0
+L6,L,6,Rural,,200,Very low,Yes,0.1,20.0
+M6,M,6,Rural,,200,Low,Yes,0.15,30.00
+N6,N,6,City,University,1600,Low,No,0.15,240.00
+O6,O,6,Rural,,200,Low,Yes,0.15,30.00
+P6,P,6,Rural,,200,Low,Yes,0.15,30.00
+Q6,Q,6,Forest,,100,Low,Yes,0.15,15.00
+R6,R,6,Rural,,200,Low,Yes,0.15,30.00
+S6,S,6,Rural,,200,Medium,Yes,0.25,50.00
+T6,T,6,Industrial,Dam,2400,Medium,No,0.25,600.00
+U6,U,6,Industrial,Dam,2400,Medium,No,0.25,600.00
+V6,V,6,Industrial,Dam,2400,Medium,No,0.25,600.00
+W6,W,6,Rural,,200,Medium,Yes,0.25,50.00
+X6,X,6,Rural,,200,Medium,Yes,0.25,50.00
+Y6,Y,6,Rural,,200,Very high,No,0.8,160.0
+Z6,Z,6,Industrial,Steel Works,2400,Very high,No,0.8,1920.0
+AA6,AA,6,Rural,,200,Very high,Yes,0.8,160.0
+AB6,AB,6,Forest,,100,Very high,Yes,0.8,80.0
+AC6,AC,6,Rural,,200,Very high,Yes,0.8,160.0
+AD6,AD,6,Forest,,100,Very high,Yes,0.8,80.0
+AE6,AE,6,Forest,,100,Very high,Yes,0.8,80.0
+AF6,AF,6,Rural,,200,Very high,No,0.8,160.0
+B7,B,7,Rural,,200,High,No,0.4,80.0
+C7,C,7,Rural,,200,High,No,0.4,80.0
+D7,D,7,Forest,,100,High,No,0.4,40.0
+E7,E,7,Rural,,200,High,No,0.4,80.0
+F7,F,7,Rural,,200,High,Yes,0.4,80.0
+G7,G,7,River,,0,Water overlay,No,,0
+H7,H,7,Rural,,200,Very low,Yes,0.1,20.0
+I7,I,7,Rural,,200,Very low,No,0.1,20.0
+J7,J,7,Rural,,200,Very low,Yes,0.1,20.0
+K7,K,7,Forest,,100,Very low,Yes,0.1,10.0
+L7,L,7,Forest,,100,Very low,Yes,0.1,10.0
+M7,M,7,Rural,,200,Low,Yes,0.15,30.00
+N7,N,7,Rural,,200,Low,No,0.15,30.00
+O7,O,7,Rural,,200,Low,No,0.15,30.00
+P7,P,7,City,Midtown,1600,Low,No,0.15,240.00
+Q7,Q,7,City,Midtown,1600,Low,No,0.15,240.00
+R7,R,7,Rural,,200,Low,Yes,0.15,30.00
+S7,S,7,Rural,,200,Medium,Yes,0.25,50.00
+T7,T,7,Rural,,200,Medium,No,0.25,50.00
+U7,U,7,River,,0,Water overlay,No,,0
+V7,V,7,Rural,,200,Medium,No,0.25,50.00
+W7,W,7,Rural,,200,Medium,No,0.25,50.00
+X7,X,7,Rural,,200,Medium,No,0.25,50.00
+Y7,Y,7,Rural,,200,Very high,No,0.8,160.0
+Z7,Z,7,Rural,,200,Very high,Yes,0.8,160.0
+AA7,AA,7,Rural,,200,Very high,Yes,0.8,160.0
+AB7,AB,7,Mountain,,50,Very high,Yes,0.8,40.0
+AC7,AC,7,Mountain,,50,Very high,Yes,0.8,40.0
+AD7,AD,7,Forest,,100,Very high,Yes,0.8,80.0
+AE7,AE,7,Forest,,100,Very high,Yes,0.8,80.0
+A8,A,8,Rural,,200,High,No,0.4,80.0
+B8,B,8,Forest,,100,High,No,0.4,40.0
+C8,C,8,Rural,,200,High,No,0.4,80.0
+D8,D,8,Rural,,200,High,No,0.4,80.0
+E8,E,8,Rural,,200,High,No,0.4,80.0
+F8,F,8,Rural,,200,High,No,0.4,80.0
+G8,G,8,Bridge,Central Bridge,2000,High,No,0.4,800.0
+H8,H,8,Rural,,200,Very low,No,0.1,20.0
+I8,I,8,Rural,,200,Very low,No,0.1,20.0
+J8,J,8,Rural,,200,Very low,Yes,0.1,20.0
+K8,K,8,Rural,,200,Very low,Yes,0.1,20.0
+L8,L,8,Forest,,100,Very low,Yes,0.1,10.0
+M8,M,8,Rural,,200,Low,Yes,0.15,30.00
+N8,N,8,Rural,,200,Low,No,0.15,30.00
+O8,O,8,City,Midtown,1600,Low,No,0.15,240.00
+P8,P,8,City,Midtown,1600,Low,No,0.15,240.00
+Q8,Q,8,City,Midtown,1600,Low,No,0.15,240.00
+R8,R,8,City,Midtown,1600,Low,No,0.15,240.00
+S8,S,8,Rural,,200,Low,No,0.15,30.00
+T8,T,8,Rural,,200,Low,No,0.15,30.00
+U8,U,8,Bridge,East Bridge,2000,High,No,0.4,800.0
+V8,V,8,Bridge,East Bridge,2000,High,No,0.4,800.0
+W8,W,8,Rural,,200,High,No,0.4,80.0
+X8,X,8,City,East City,1600,High,No,0.4,640.0
+Y8,Y,8,City,East City,1600,High,No,0.4,640.0
+Z8,Z,8,Rural,,200,High,Yes,0.4,80.0
+AA8,AA,8,Rural,,200,High,Yes,0.4,80.0
+AB8,AB,8,Mountain,,50,Medium,Yes,0.25,12.50
+AC8,AC,8,Mountain,,50,Medium,Yes,0.25,12.50
+AD8,AD,8,Mountain,,50,Medium,Yes,0.25,12.50
+AE8,AE,8,Rural,,200,Medium,Yes,0.25,50.00
+A9,A,9,Rural,,200,High,No,0.4,80.0
+B9,B,9,Rural,,200,High,No,0.4,80.0
+C9,C,9,Rural,,200,High,No,0.4,80.0
+D9,D,9,Industrial,Oil Refinery,2400,High,No,0.4,960.0
+E9,E,9,Industrial,Oil Refinery,2400,High,No,0.4,960.0
+F9,F,9,Rural,,200,High,No,0.4,80.0
+G9,G,9,River,,0,Water overlay,No,,0
+H9,H,9,River,,0,Water overlay,No,,0
+I9,I,9,Rural,,200,Very low,No,0.1,20.0
+J9,J,9,Industrial,Data Centre,2400,Very high,No,0.8,1920.0
+K9,K,9,Industrial,Data Centre,2400,Very high,No,0.8,1920.0
+L9,L,9,Rural,,200,Very low,Yes,0.1,20.0
+M9,M,9,Rural,,200,Low,Yes,0.15,30.00
+N9,N,9,Rural,,200,Low,No,0.15,30.00
+O9,O,9,City,Midtown,1600,Low,No,0.15,240.00
+P9,P,9,City,Midtown,1600,Low,No,0.15,240.00
+Q9,Q,9,Rural,,200,Low,No,0.15,30.00
+R9,R,9,Rural,,200,Low,No,0.15,30.00
+S9,S,9,Rural,,200,Low,No,0.15,30.00
+T9,T,9,Rural,,200,Low,No,0.15,30.00
+U9,U,9,Rural,,200,Low,No,0.15,30.00
+V9,V,9,River,,0,Water overlay,No,,0
+W9,W,9,City,East City,1600,High,No,0.4,640.0
+X9,X,9,City,East City,1600,High,No,0.4,640.0
+Y9,Y,9,City,East City,1600,High,No,0.4,640.0
+Z9,Z,9,City,East City,1600,High,No,0.4,640.0
+AA9,AA,9,Rural,,200,High,Yes,0.4,80.0
+AB9,AB,9,Forest,,100,Medium,Yes,0.25,25.00
+AC9,AC,9,Mountain,,50,Medium,Yes,0.25,12.50
+AD9,AD,9,Mountain,,50,Medium,Yes,0.25,12.50
+A10,A,10,Forest,,100,High,No,0.4,40.0
+B10,B,10,Forest,,100,High,No,0.4,40.0
+C10,C,10,Forest,,100,High,No,0.4,40.0
+D10,D,10,Rural,,200,High,No,0.4,80.0
+E10,E,10,Rural,,200,High,No,0.4,80.0
+F10,F,10,Rural,,200,High,No,0.4,80.0
+G10,G,10,Rural,,200,Low,No,0.15,30.00
+H10,H,10,River,,0,Water overlay,No,,0
+I10,I,10,River,,0,Water overlay,No,,0
+J10,J,10,Rural,,200,Low,No,0.15,30.00
+K10,K,10,Rural,,200,Medium,No,0.25,50.00
+L10,L,10,Rural,,200,Medium,No,0.25,50.00
+M10,M,10,Rural,,200,Medium,No,0.25,50.00
+N10,N,10,Rural,,200,Medium,No,0.25,50.00
+O10,O,10,Rural,,200,Medium,No,0.25,50.00
+P10,P,10,Rural,,200,Medium,No,0.25,50.00
+Q10,Q,10,Rural,,200,Medium,No,0.25,50.00
+R10,R,10,Forest,,100,Medium,No,0.25,25.00
+S10,S,10,Forest,,100,Medium,No,0.25,25.00
+T10,T,10,Rural,,200,Medium,No,0.25,50.00
+U10,U,10,Forest,,100,Medium,No,0.25,25.00
+X10,X,10,City,East City,1600,High,No,0.4,640.0
+Y10,Y,10,City,East City,1600,High,No,0.4,640.0
+Z10,Z,10,Rural,,200,High,No,0.4,80.0
+AA10,AA,10,Rural,,200,High,Yes,0.4,80.0
+AB10,AB,10,Forest,,100,Medium,Yes,0.25,25.00
+AC10,AC,10,Forest,,100,Medium,Yes,0.25,25.00
+AD10,AD,10,Mountain,,50,Medium,Yes,0.25,12.50
+A11,A,11,Rural,,200,High,No,0.4,80.0
+B11,B,11,Rural,,200,High,No,0.4,80.0
+C11,C,11,Airport,Capital Airport,1200,High,No,0.4,480.0
+D11,D,11,Airport,Capital Airport,1200,High,No,0.4,480.0
+E11,E,11,Airport,Capital Airport,1200,High,No,0.4,480.0
+F11,F,11,Rural,,200,High,No,0.4,80.0
+G11,G,11,Rural,,200,Low,No,0.15,30.00
+H11,H,11,Rural,,200,Low,No,0.15,30.00
+I11,I,11,River,,0,Water overlay,No,,0
+J11,J,11,Rural,,200,Low,No,0.15,30.00
+K11,K,11,Industrial,Power Station,2400,Very high,No,0.8,1920.0
+L11,L,11,Rural,,200,Medium,No,0.25,50.00
+M11,M,11,Rural,,200,Medium,No,0.25,50.00
+N11,N,11,Rural,,200,Medium,No,0.25,50.00
+O11,O,11,Industrial,Mine,2400,Medium,No,0.25,600.00
+P11,P,11,Industrial,Mine,2400,Medium,No,0.25,600.00
+Q11,Q,11,Rural,,200,Medium,No,0.25,50.00
+R11,R,11,Forest,,100,Medium,No,0.25,25.00
+S11,S,11,Forest,,100,Medium,No,0.25,25.00
+T11,T,11,Forest,,100,Medium,No,0.25,25.00
+Z11,Z,11,Rural,,200,High,No,0.4,80.0
+AA11,AA,11,Forest,,100,High,Yes,0.4,40.0
+AB11,AB,11,Forest,,100,Medium,Yes,0.25,25.00
+AC11,AC,11,Rural,,200,Medium,Yes,0.25,50.00
+AD11,AD,11,Mountain,,50,Medium,Yes,0.25,12.50
+A12,A,12,Rural,,200,High,No,0.4,80.0
+B12,B,12,Rural,,200,High,No,0.4,80.0
+C12,C,12,Rural,,200,High,No,0.4,80.0
+D12,D,12,Capital,Capital,3200,High,No,0.4,1280.0
+E12,E,12,Capital,Capital,3200,High,No,0.4,1280.0
+F12,F,12,Rural,,200,High,No,0.4,80.0
+G12,G,12,Rural,,200,Low,No,0.15,30.00
+H12,H,12,River,,0,Water overlay,No,,0
+I12,I,12,River,,0,Water overlay,No,,0
+J12,J,12,Rural,,200,Low,No,0.15,30.00
+K12,K,12,Industrial,Power Station,2400,Very high,No,0.8,1920.0
+L12,L,12,Industrial,Power Station,2400,Very high,No,0.8,1920.0
+M12,M,12,Rural,,200,Medium,No,0.25,50.00
+N12,N,12,Rural,,200,Medium,No,0.25,50.00
+O12,O,12,Rural,,200,Medium,No,0.25,50.00
+P12,P,12,Industrial,Mine,2400,Medium,No,0.25,600.00
+Q12,Q,12,Industrial,Mine,2400,Medium,No,0.25,600.00
+R12,R,12,Rural,,200,Medium,No,0.25,50.00
+S12,S,12,Rural,,200,Medium,No,0.25,50.00
+AC12,AC,12,Mountain,,50,Medium,No,0.25,12.50
+A13,A,13,Rural,,200,High,No,0.4,80.0
+B13,B,13,Rural,,200,High,No,0.4,80.0
+C13,C,13,Capital,Capital,3200,High,No,0.4,1280.0
+D13,D,13,Capital,Capital,3200,High,No,0.4,1280.0
+E13,E,13,Capital,Capital,3200,High,No,0.4,1280.0
+F13,F,13,Capital,Capital,3200,High,No,0.4,1280.0
+G13,G,13,Bridge,Capital Bridge,2000,High,No,0.4,800.0
+H13,H,13,Bridge,Capital Bridge,2000,High,No,0.4,800.0
+I13,I,13,Rural,,200,Low,No,0.15,30.00
+J13,J,13,Rural,,200,Low,No,0.15,30.00
+K13,K,13,Rural,,200,Medium,No,0.25,50.00
+L13,L,13,Rural,,200,Medium,No,0.25,50.00
+M13,M,13,Rural,,200,Medium,No,0.25,50.00
+N13,N,13,Rural,,200,Medium,No,0.25,50.00
+O13,O,13,Rural,,200,Medium,No,0.25,50.00
+Q13,Q,13,Rural,,200,Medium,No,0.25,50.00
+A14,A,14,Rural,,200,High,No,0.4,80.0
+B14,B,14,Rural,,200,High,Yes,0.4,80.0
+C14,C,14,Capital,Capital,3200,High,No,0.4,1280.0
+D14,D,14,Capital,Capital,3200,High,No,0.4,1280.0
+E14,E,14,Capital,Capital,3200,High,No,0.4,1280.0
+F14,F,14,Rural,,200,High,Yes,0.4,80.0
+G14,G,14,River,,0,Water overlay,No,,0
+H14,H,14,Rural,,200,Low,No,0.15,30.00
+I14,I,14,Rural,,200,Low,No,0.15,30.00
+J14,J,14,Forest,,100,Low,No,0.15,15.00
+K14,K,14,Forest,,100,Medium,No,0.25,25.00
+L14,L,14,Rural,,200,Medium,No,0.25,50.00
+C15,C,15,Rural,,200,High,Yes,0.4,80.0
+D15,D,15,Capital,Capital,3200,High,No,0.4,1280.0
+E15,E,15,Rural,,200,High,Yes,0.4,80.0
+F15,F,15,Rural,,200,High,Yes,0.4,80.0
+G15,G,15,River,,0,Water overlay,No,,0
+H15,H,15,River,,0,Water overlay,No,,0
+I15,I,15,Rural,,200,Low,No,0.15,30.00
+J15,J,15,Rural,,200,Low,No,0.15,30.00
+K15,K,15,Forest,,100,Medium,No,0.25,25.00
+D16,D,16,Mountain,,50,High,Yes,0.4,20.0
+E16,E,16,Mountain,,50,High,Yes,0.4,20.0
+F16,F,16,Mountain,,50,High,Yes,0.4,20.0
+G16,G,16,Rural,,200,Low,Yes,0.15,30.00
+H16,H,16,River,,0,Water overlay,No,,0
+I16,I,16,River,,0,Water overlay,No,,0
+J16,J,16,Rural,,200,Low,No,0.15,30.00

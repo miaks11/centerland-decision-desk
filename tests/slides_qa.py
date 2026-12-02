@@ -40,14 +40,14 @@ def run(path):
             if re.fullmatch(r'ppt/slides/_rels/slide\d+\.xml.rels', n):
                 assert b'TargetMode="External"' not in archive.read(n)
     required = {
-        1: ('Centerland Decision Desk', 'built for this case', '337', 'Python also tests later starts',
-            '$120m', '$23.63bn', '$411m', '$30.89bn', '$30.60bn', 'Entrant directed', 'ChatGPT substantially'),
-        2: ('spending ceiling', '$2.23', '$0.59', '$66m', '16 spending ceilings'),
+        1: ('Centerland Decision Desk', 'built for this case', '334', 'Python also tests later starts',
+            '$120m', '$24.15bn', '$411m', '$31.41bn', '$31.12bn', 'Entrant directed', 'ChatGPT substantially'),
+        2: ('spending ceiling', '$2.23', '$0.83', '$66m', '16 spending ceilings'),
         3: ('sixth root', '65,536', '13.2–30.5%', '12.88%', '6.75 percentage point'),
-        4: ('D13', '$169.10bn', 'Four plausible map readings', '$1.28bn'),
-        5: ('January 2027', '$8.96bn', '$49.53bn', '$48.77bn', 'proof covers civil options'),
+        4: ('D13', '$169.10bn', 'same 22 sites', '$1.28bn'),
+        5: ('January 2027', '$8.96bn', '$50.56bn', '$49.81bn', 'proof covers civil options'),
         6: ('$1.452bn', '$48m', 'Operations', '$90m', '$1.58'),
-        7: ('13.88%', '83% voted', '$0.84bn', '83.3%'),
+        7: ('13.58%', '83% voted', '$1.02bn', '83.3%'),
         8: ('$23m', '$205m', '$114m', '69.9%', '80%', 'Each branch pays the fee up front'),
         9: ('finance 18', '$41m', '$1.436bn', 'all 22 already'),
         10: ('worst 5%', '1,048,576', '69.9%', '$17.06bn', '$8.96bn', '$23m', '$41m', 'decline the oil offer'),

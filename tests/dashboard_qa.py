@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 def run(browser_path=None,capture=False,capture_exact=False):
-    result=json.loads((ROOT/'outputs/analysis.json').read_text());checks=[];errors=[]
+    result=json.loads((ROOT/'outputs/planner_reference.json').read_text())['analysis'];checks=[];errors=[]
     def check(v,name):
         if not v:raise AssertionError(name)
         checks.append(name)
@@ -31,7 +31,7 @@ def run(browser_path=None,capture=False,capture_exact=False):
         pg.locator('#applyEvidence').click();check(get()['n']==0 and abs(get()['total'])<1e-9,'manual zero conflict risk changes choice to no investment')
         pg.locator('#reset').click();pg.locator('[data-tab=evidence]').click();pg.select_option('#pool','log');pg.locator('#applyEvidence').click();check(abs(get()['year'][0]['war']-result['forecast'][0]['log'])<1e-9,'logarithmic pooling reconciles to Python')
         pg.locator('#reset').click();pg.locator('[data-tab=atlas]').click();pg.select_option('#layer','review');pg.select_option('#cell','J3')
-        check(pg.locator('#map [data-cell]').count()==337 and '$200m' in pg.locator('#region').inner_text(),'map includes all regions and corrected rural overlap')
+        check(pg.locator('#map [data-cell]').count()==334 and '$200m' in pg.locator('#region').inner_text(),'map includes all regions and corrected rural overlap')
         pg.locator('#map [data-cell="D13"]').click();check('40.0%' in pg.locator('#region').inner_text(),'clicking the map shows the official D13 hazard')
         pg.locator('[data-tab=stress]').click();check('1,048,576' in pg.locator('#tailnote').inner_text() and '32 war/no-war' in pg.locator('#liveTail').inner_text(),'published and live distributions are labelled and displayed')
         pg.locator('[data-tab=decision]').click()
